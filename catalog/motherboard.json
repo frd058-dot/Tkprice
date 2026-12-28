@@ -4876,7 +4876,8 @@
       "USA",
       "EU",
       "TR"
-    ]
+    ],
+    "image": "assets/mb_images/gigabyte-x870-aorus-elite-wifi7.webp"
   },
   {
     "id": "asus-prime-b650-plus-wifi",
@@ -5771,6 +5772,906 @@
     "maxRamGb": 256,
     "formFactor": "ATX",
     "price_usd": "199.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-b840-gaming-plus-wifi",
+    "brand": "MSI",
+    "model": "B840 GAMING PLUS WIFI",
+    "name": "MSI B840 GAMING PLUS WIFI",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "formFactor": "ATX",
+    "price_usd": "149.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asrock-b650m-pro-rs",
+    "brand": "ASRock",
+    "model": "B650M Pro RS",
+    "name": "ASRock B650M Pro RS",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "formFactor": "Micro ATX",
+    "price_usd": "220.07 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asrock-b650-steel-legend-wifi",
+    "brand": "ASRock",
+    "model": "B650 Steel Legend WiFi",
+    "name": "ASRock B650 Steel Legend WiFi",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "formFactor": "ATX",
+    "price_usd": "280.35 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gigabyte-b650-aorus-elite-ax-ice",
+    "brand": "Gigabyte",
+    "model": "B650 AORUS ELITE AX ICE",
+    "name": "Gigabyte B650 AORUS ELITE AX ICE",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 192,
+    "formFactor": "ATX",
+    "price_usd": "199.74 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-x670e-gaming-plus-wifi",
+    "brand": "MSI",
+    "model": "X670E GAMING PLUS WIFI",
+    "name": "MSI X670E GAMING PLUS WIFI",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 192,
+    "formFactor": "ATX",
+    "price_usd": "189.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gigabyte-b650-aorus-elite-ax-v2",
+    "brand": "Gigabyte",
+    "model": "B650 AORUS ELITE AX V2",
+    "name": "Gigabyte B650 AORUS ELITE AX V2",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 192,
+    "formFactor": "ATX",
+    "price_usd": "199.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-rog-strix-x870-i-gaming-wifi",
+    "brand": "Asus",
+    "model": "ROG STRIX X870-I GAMING WIFI",
+    "name": "Asus ROG STRIX X870-I GAMING WIFI",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 2,
+    "maxRamGb": 128,
+    "formFactor": "Mini ITX",
+    "price_usd": "448.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asrock-b850m-steel-legend-wifi",
+    "brand": "ASRock",
+    "model": "B850M Steel Legend WiFi",
+    "name": "ASRock B850M Steel Legend WiFi",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "formFactor": "Micro ATX",
+    "price_usd": "179.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-tuf-gaming-b650m-plus-wifi",
+    "brand": "Asus",
+    "model": "TUF GAMING B650M-PLUS WIFI",
+    "name": "Asus TUF GAMING B650M-PLUS WIFI",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 192,
+    "formFactor": "Micro ATX",
+    "price_usd": "259.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gigabyte-b650m-gaming-wifi6e",
+    "brand": "Gigabyte",
+    "model": "B650M GAMING WIFI6E",
+    "name": "Gigabyte B650M GAMING WIFI6E",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 2,
+    "maxRamGb": 128,
+    "formFactor": "Micro ATX",
+    "price_usd": "177.17 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gigabyte-b650-eagle",
+    "brand": "Gigabyte",
+    "model": "B650 EAGLE",
+    "name": "Gigabyte B650 EAGLE",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 192,
+    "formFactor": "ATX",
+    "price_usd": "212.19 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-x870-gaming-plus-wifi",
+    "brand": "MSI",
+    "model": "X870 GAMING PLUS WIFI",
+    "name": "MSI X870 GAMING PLUS WIFI",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "formFactor": "ATX",
+    "price_usd": "249.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gigabyte-b850i-aorus-pro",
+    "brand": "Gigabyte",
+    "model": "B850I AORUS PRO",
+    "name": "Gigabyte B850I AORUS PRO",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 2,
+    "maxRamGb": 128,
+    "formFactor": "Mini ITX",
+    "price_usd": "259.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-mag-b850m-mortar-wifi",
+    "brand": "MSI",
+    "model": "MAG B850M MORTAR WIFI",
+    "name": "MSI MAG B850M MORTAR WIFI",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "formFactor": "Micro ATX",
+    "price_usd": "239.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asrock-b850-steel-legend-wifi",
+    "brand": "ASRock",
+    "model": "B850 Steel Legend WiFi",
+    "name": "ASRock B850 Steel Legend WiFi",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "formFactor": "ATX",
+    "price_usd": "209.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-mpg-b650i-edge-wifi",
+    "brand": "MSI",
+    "model": "MPG B650I EDGE WIFI",
+    "name": "MSI MPG B650I EDGE WIFI",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 2,
+    "maxRamGb": 128,
+    "formFactor": "Mini ITX",
+    "price_usd": "289.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gigabyte-x870e-aorus-pro",
+    "brand": "Gigabyte",
+    "model": "X870E AORUS PRO",
+    "name": "Gigabyte X870E AORUS PRO",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "formFactor": "ATX",
+    "price_usd": "349.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-mpg-b850i-edge-ti-wifi",
+    "brand": "MSI",
+    "model": "MPG B850I EDGE TI WIFI",
+    "name": "MSI MPG B850I EDGE TI WIFI",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 2,
+    "maxRamGb": 128,
+    "formFactor": "Mini ITX",
+    "price_usd": "249.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asrock-b650-pro-rs",
+    "brand": "ASRock",
+    "model": "B650 PRO RS",
+    "name": "ASRock B650 PRO RS",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "formFactor": "ATX",
+    "price_usd": "147.02 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gigabyte-b650e-aorus-elite-x-ax-ice",
+    "brand": "Gigabyte",
+    "model": "B650E AORUS ELITE X AX ICE",
+    "name": "Gigabyte B650E AORUS ELITE X AX ICE",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 192,
+    "formFactor": "ATX",
+    "price_usd": "209.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gigabyte-x870e-aorus-master",
+    "brand": "Gigabyte",
+    "model": "X870E AORUS MASTER",
+    "name": "Gigabyte X870E AORUS MASTER",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "formFactor": "ATX",
+    "price_usd": "499.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asrock-b850-pro-a",
+    "brand": "ASRock",
+    "model": "B850 Pro-A",
+    "name": "ASRock B850 Pro-A",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "formFactor": "ATX",
+    "price_usd": "139.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-rog-strix-b850-e-gaming-wifi",
+    "brand": "Asus",
+    "model": "ROG STRIX B850-E GAMING WIFI",
+    "name": "Asus ROG STRIX B850-E GAMING WIFI",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "formFactor": "ATX",
+    "price_usd": "339.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-mag-b650m-mortar-wifi",
+    "brand": "MSI",
+    "model": "MAG B650M MORTAR WIFI",
+    "name": "MSI MAG B650M MORTAR WIFI",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 192,
+    "formFactor": "Micro ATX",
+    "price_usd": "198.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asrock-b650m-pro-x3d-wifi",
+    "brand": "ASRock",
+    "model": "B650M Pro X3D WiFi",
+    "name": "ASRock B650M Pro X3D WiFi",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "formFactor": "Micro ATX",
+    "price_usd": "139.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-pro-x870-p-wifi",
+    "brand": "MSI",
+    "model": "PRO X870-P WIFI",
+    "name": "MSI PRO X870-P WIFI",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "formFactor": "ATX",
+    "price_usd": "273.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-prime-x870-p-wifi",
+    "brand": "Asus",
+    "model": "PRIME X870-P WIFI",
+    "name": "Asus PRIME X870-P WIFI",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 192,
+    "formFactor": "ATX",
+    "price_usd": "219.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gigabyte-b650m-aorus-elite-ax",
+    "brand": "Gigabyte",
+    "model": "B650M AORUS ELITE AX",
+    "name": "Gigabyte B650M AORUS ELITE AX",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 192,
+    "formFactor": "Micro ATX",
+    "price_usd": "199.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asrock-b850m-riptide-wifi",
+    "brand": "ASRock",
+    "model": "B850M Riptide WiFi",
+    "name": "ASRock B850M Riptide WiFi",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "formFactor": "Micro ATX",
+    "price_usd": "169.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gigabyte-b650m-aorus-elite-ax-ice",
+    "brand": "Gigabyte",
+    "model": "B650M AORUS ELITE AX ICE",
+    "name": "Gigabyte B650M AORUS ELITE AX ICE",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 192,
+    "formFactor": "Micro ATX",
+    "price_usd": "199.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-pro-b650-p-wifi",
+    "brand": "MSI",
+    "model": "PRO B650-P WIFI",
+    "name": "MSI PRO B650-P WIFI",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 192,
+    "formFactor": "ATX",
+    "price_usd": "169.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asrock-b650m-h-m-2",
+    "brand": "ASRock",
+    "model": "B650M-H/M.2+",
+    "name": "ASRock B650M-H/M.2+",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 2,
+    "maxRamGb": 96,
+    "formFactor": "Micro ATX",
+    "price_usd": "99.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asrock-x870-steel-legend-wifi",
+    "brand": "ASRock",
+    "model": "X870 Steel Legend WiFi",
+    "name": "ASRock X870 Steel Legend WiFi",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "formFactor": "ATX",
+    "price_usd": "259.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gigabyte-b650i-aorus-ultra",
+    "brand": "Gigabyte",
+    "model": "B650I AORUS ULTRA",
+    "name": "Gigabyte B650I AORUS ULTRA",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 2,
+    "maxRamGb": 96,
+    "formFactor": "Mini ITX",
+    "price_usd": "237.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gigabyte-a620m-s2h",
+    "brand": "Gigabyte",
+    "model": "A620M S2H",
+    "name": "Gigabyte A620M S2H",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 2,
+    "maxRamGb": 96,
+    "formFactor": "Micro ATX",
+    "price_usd": "110.82 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gigabyte-z890-eagle-wifi7",
+    "brand": "Gigabyte",
+    "model": "Z890 EAGLE WIFI7",
+    "name": "Gigabyte Z890 EAGLE WIFI7",
+    "socket": "LGA1851",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "formFactor": "ATX",
+    "price_usd": "224.27 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-rog-strix-x870-f-gaming-wifi",
+    "brand": "Asus",
+    "model": "ROG STRIX X870-F GAMING WIFI",
+    "name": "Asus ROG STRIX X870-F GAMING WIFI",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 192,
+    "formFactor": "ATX",
+    "price_usd": "419.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-prime-b840-plus-wifi",
+    "brand": "Asus",
+    "model": "PRIME B840-PLUS WIFI",
+    "name": "Asus PRIME B840-PLUS WIFI",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 192,
+    "formFactor": "ATX",
+    "price_usd": "149.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asrock-b850-livemixer-wifi",
+    "brand": "ASRock",
+    "model": "B850 LiveMixer WiFi",
+    "name": "ASRock B850 LiveMixer WiFi",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "formFactor": "ATX",
+    "price_usd": "189.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asrock-a620m-pro-rs-wifi",
+    "brand": "ASRock",
+    "model": "A620M Pro RS WiFi",
+    "name": "ASRock A620M Pro RS WiFi",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "formFactor": "Micro ATX",
+    "price_usd": "148.93 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-rog-strix-x670e-e-gaming-wifi",
+    "brand": "Asus",
+    "model": "ROG STRIX X670E-E GAMING WIFI",
+    "name": "Asus ROG STRIX X670E-E GAMING WIFI",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 192,
+    "formFactor": "ATX",
+    "price_usd": "384.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-pro-b650-a-wifi",
+    "brand": "MSI",
+    "model": "PRO B650-A WIFI",
+    "name": "MSI PRO B650-A WIFI",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "formFactor": "ATX",
+    "price_usd": "169.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asrock-b850m-x-wifi",
+    "brand": "ASRock",
+    "model": "B850M-X WiFi",
+    "name": "ASRock B850M-X WiFi",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 2,
+    "maxRamGb": 128,
+    "formFactor": "Micro ATX",
+    "price_usd": "124.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asrock-phantom-gaming-x870-riptide-wifi",
+    "brand": "ASRock",
+    "model": "Phantom Gaming X870 Riptide WiFi",
+    "name": "ASRock Phantom Gaming X870 Riptide WiFi",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "formFactor": "ATX",
+    "price_usd": "249.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-prime-b650m-a-wifi-ii",
+    "brand": "Asus",
+    "model": "PRIME B650M-A WIFI II",
+    "name": "Asus PRIME B650M-A WIFI II",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 192,
+    "formFactor": "Micro ATX",
+    "price_usd": "237.07 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-mpg-b850-edge-ti-wifi",
+    "brand": "MSI",
+    "model": "MPG B850 EDGE TI WIFI",
+    "name": "MSI MPG B850 EDGE TI WIFI",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "formFactor": "ATX",
+    "price_usd": "309.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-b650m-project-zero",
+    "brand": "MSI",
+    "model": "B650M PROJECT ZERO",
+    "name": "MSI B650M PROJECT ZERO",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "formFactor": "Micro ATX",
+    "price_usd": "229.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asrock-x870e-taichi-lite",
+    "brand": "ASRock",
+    "model": "X870E Taichi Lite",
+    "name": "ASRock X870E Taichi Lite",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "formFactor": "EATX",
+    "price_usd": "299.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "nzxt-n9-x870e",
+    "brand": "NZXT",
+    "model": "N9 X870E",
+    "name": "NZXT N9 X870E",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 192,
+    "formFactor": "ATX",
+    "price_usd": "459.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-rog-crosshair-x870e-apex",
+    "brand": "Asus",
+    "model": "ROG CROSSHAIR X870E APEX",
+    "name": "Asus ROG CROSSHAIR X870E APEX",
+    "socket": "AM5",
+    "ramType": "DDR5",
+    "ramSlots": 2,
+    "maxRamGb": 128,
+    "formFactor": "ATX",
+    "price_usd": "749.99 $",
     "regions": [
       "USA",
       "EU",

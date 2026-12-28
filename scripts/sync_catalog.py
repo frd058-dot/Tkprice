@@ -521,7 +521,7 @@ def main():
     args = parser.parse_args()
 
     os.makedirs(CATALOG_DIR, exist_ok=True)
-    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     counts = {}
     catalog_files = {}

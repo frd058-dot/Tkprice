@@ -2592,5 +2592,943 @@
       "TR"
     ],
     "source": "pc-part-dataset"
+  },
+  {
+    "id": "cooler-master-elite-301",
+    "brand": "Cooler Master",
+    "model": "Elite 301",
+    "case_type": "MicroATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "49.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "jonsbo-jonsplus-z20",
+    "brand": "Jonsbo",
+    "model": "Jonsplus Z20",
+    "case_type": "MicroATX Desktop",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "99.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "fractal-design-pop-mini-air",
+    "brand": "Fractal Design",
+    "model": "Pop Mini Air",
+    "case_type": "MicroATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "99.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "azza-fighter",
+    "brand": "Azza",
+    "model": "Fighter",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "59.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-mag-forge-321r-airflow",
+    "brand": "MSI",
+    "model": "MAG FORGE 321R AIRFLOW",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "89.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "jonsbo-d32-pro",
+    "brand": "Jonsbo",
+    "model": "D32 PRO",
+    "case_type": "MicroATX Desktop",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "71.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lian-li-a4-h20-x4",
+    "brand": "Lian Li",
+    "model": "A4-H20 X4",
+    "case_type": "Mini ITX Desktop",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "154.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "okinos-cypress-3",
+    "brand": "Okinos",
+    "model": "Cypress 3",
+    "case_type": "MicroATX Mini Tower",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black / Brown",
+    "price_usd": "64.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "fractal-design-focus-g",
+    "brand": "Fractal Design",
+    "model": "Focus G",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "59.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "thermaltake-view-170-argb",
+    "brand": "Thermaltake",
+    "model": "View 170 ARGB",
+    "case_type": "MicroATX Mini Tower",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "62.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "nzxt-h5-flow-rgb-2024",
+    "brand": "NZXT",
+    "model": "H5 Flow RGB (2024)",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "119.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "nzxt-h9-flow-rgb-2025",
+    "brand": "NZXT",
+    "model": "H9 Flow RGB+ (2025)",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "289.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lian-li-odyssey-x",
+    "brand": "Lian Li",
+    "model": "ODYSSEY X",
+    "case_type": "ATX Full Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "1468.05 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lian-li-lancool-216",
+    "brand": "Lian Li",
+    "model": "LANCOOL 216",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "111.97 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "thermaltake-view-270-plus-tg-argb",
+    "brand": "Thermaltake",
+    "model": "View 270 Plus TG ARGB",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "78.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "antec-flux",
+    "brand": "Antec",
+    "model": "FLUX",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black / Brown",
+    "price_usd": "104.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "cooler-master-masterbox-nr200p-v2",
+    "brand": "Cooler Master",
+    "model": "MasterBox NR200P V2",
+    "case_type": "Mini ITX Desktop",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "109.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-9000d-rgb-airflow",
+    "brand": "Corsair",
+    "model": "9000D RGB AIRFLOW",
+    "case_type": "ATX Full Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "519.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "thermaltake-v100-perforated",
+    "brand": "Thermaltake",
+    "model": "V100 Perforated",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "49.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "mars-gaming-mc-s2",
+    "brand": "Mars",
+    "model": "Gaming MC-S2",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "White",
+    "price_usd": "79.34 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-frame-4000d-rs",
+    "brand": "Corsair",
+    "model": "FRAME 4000D RS",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "94.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "fractal-design-focus-2",
+    "brand": "Fractal Design",
+    "model": "Focus 2",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "74.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "fractal-design-pop-air-rgb",
+    "brand": "Fractal Design",
+    "model": "Pop Air RGB",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "99.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "zalman-cubix",
+    "brand": "Zalman",
+    "model": "CUBIX",
+    "case_type": "MicroATX Mini Tower",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "37.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "nzxt-h9-flow-2025",
+    "brand": "NZXT",
+    "model": "H9 Flow (2025)",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "164.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "montech-king-65-pro",
+    "brand": "Montech",
+    "model": "KING 65 PRO",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "94.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "fractal-design-define-r5",
+    "brand": "Fractal Design",
+    "model": "Define R5",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "124.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "cooler-master-q300l-v2",
+    "brand": "Cooler Master",
+    "model": "Q300L V2",
+    "case_type": "MicroATX Mini Tower",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "55.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "antec-c8-wood",
+    "brand": "Antec",
+    "model": "C8 Wood",
+    "case_type": "ATX Full Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black / Brown",
+    "price_usd": "119.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lian-li-o11-dynamic-mini",
+    "brand": "Lian Li",
+    "model": "O11 Dynamic Mini",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "229.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "hyte-y60",
+    "brand": "HYTE",
+    "model": "Y60",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "179.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "musetex-k2",
+    "brand": "MUSETEX",
+    "model": "K2",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "74.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "zalman-s2",
+    "brand": "Zalman",
+    "model": "S2",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "49.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "zalman-t8",
+    "brand": "Zalman",
+    "model": "T8",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "42.95 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "jonsbo-c6-itx",
+    "brand": "Jonsbo",
+    "model": "C6-ITX",
+    "case_type": "Mini ITX Desktop",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "62.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lian-li-a4-h20-a4",
+    "brand": "Lian Li",
+    "model": "A4-H20 A4",
+    "case_type": "Mini ITX Desktop",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Silver / Black",
+    "price_usd": "154.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gamemax-nova-n5",
+    "brand": "GameMax",
+    "model": "Nova N5",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "50.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "sama-sv01",
+    "brand": "SAMA",
+    "model": "SV01",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "79.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "be-quiet-pure-base-500dx",
+    "brand": "be quiet!",
+    "model": "Pure Base 500DX",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "109.90 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "fractal-design-torrent",
+    "brand": "Fractal Design",
+    "model": "Torrent",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "204.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "montech-air-100-lite",
+    "brand": "Montech",
+    "model": "AIR 100 LITE",
+    "case_type": "MicroATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "79.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "thermaltake-versa-h16-argb",
+    "brand": "Thermaltake",
+    "model": "Versa H16 ARGB",
+    "case_type": "MicroATX Mini Tower",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "54.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gamemax-vista-m",
+    "brand": "GameMax",
+    "model": "Vista M",
+    "case_type": "MicroATX Mini Tower",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "53.90 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "phanteks-eclipse-g370a",
+    "brand": "Phanteks",
+    "model": "Eclipse G370A",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "56.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-mag-pano-100r-pz",
+    "brand": "MSI",
+    "model": "MAG PANO 100R PZ",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "159.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "antec-nx200m",
+    "brand": "Antec",
+    "model": "NX200M",
+    "case_type": "MicroATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "92.97 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "fractal-design-meshify-2",
+    "brand": "Fractal Design",
+    "model": "Meshify 2",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "164.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "fractal-design-node-804",
+    "brand": "Fractal Design",
+    "model": "Node 804",
+    "case_type": "MicroATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "134.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "phanteks-nv5-mkii",
+    "brand": "Phanteks",
+    "model": "NV5 MKII",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "120.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "phanteks-evolv-x2",
+    "brand": "Phanteks",
+    "model": "EVOLV X2",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "174.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
   }
 ]

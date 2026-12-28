@@ -8,7 +8,11 @@
     "price_tr": 11850,
     "price_usd": 269,
     "price_eur": 289,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 240,
       "slot_thickness": 2.0,
@@ -32,7 +36,11 @@
     "price_tr": 44150,
     "price_usd": 849,
     "price_eur": 899,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 280,
       "slot_thickness": 2.5,
@@ -56,7 +64,11 @@
     "price_tr": 47250,
     "price_usd": 899,
     "price_eur": 949,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 320,
       "slot_thickness": 2.5,
@@ -80,7 +92,11 @@
     "price_tr": 39500,
     "price_usd": 749,
     "price_eur": 799,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 280,
       "slot_thickness": 2.2,
@@ -104,7 +120,11 @@
     "price_tr": 54500,
     "price_usd": 1049,
     "price_eur": 1099,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 335,
       "slot_thickness": 3.0,
@@ -128,7 +148,11 @@
     "price_tr": "16.099 ₺",
     "price_usd": "259.99 $",
     "price_eur": "273.00 €",
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 249.0,
       "slot_thickness": "2-Slot (41.0 mm)",
@@ -143,7 +167,6 @@
     },
     "asset_path": "assets/gpu_images/asrock-arc-b570-challenger-10go.webp"
   },
-
   {
     "id": "asrock_rx_9070_steel_legend_oc_16gb",
     "brand": "ASRock",
@@ -153,7 +176,11 @@
     "price_tr": 43500,
     "price_usd": 829,
     "price_eur": 879,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 315,
       "slot_thickness": 2.8,
@@ -177,7 +204,11 @@
     "price_tr": 41250,
     "price_usd": 789,
     "price_eur": 839,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 269,
       "slot_thickness": 2.5,
@@ -201,7 +232,11 @@
     "price_tr": 48750,
     "price_usd": 929,
     "price_eur": 979,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 269,
       "slot_thickness": 2.5,
@@ -225,7 +260,11 @@
     "price_tr": 40500,
     "price_usd": 769,
     "price_eur": 819,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 332,
       "slot_thickness": 2.5,
@@ -249,7 +288,11 @@
     "price_tr": 47900,
     "price_usd": 919,
     "price_eur": 969,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 332,
       "slot_thickness": 2.5,
@@ -273,7 +316,11 @@
     "price_tr": 21500,
     "price_usd": 499,
     "price_eur": 529,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 335,
       "slot_thickness": 2.5,
@@ -297,7 +344,11 @@
     "price_tr": 16750,
     "price_usd": 329,
     "price_eur": 359,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 281,
       "slot_thickness": 2.2,
@@ -321,7 +372,11 @@
     "price_tr": 23500,
     "price_usd": 449,
     "price_eur": 479,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 269,
       "slot_thickness": 2.5,
@@ -345,7 +400,11 @@
     "price_tr": 18250,
     "price_usd": 349,
     "price_eur": 379,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 227,
       "slot_thickness": 2.5,
@@ -369,7 +428,11 @@
     "price_tr": 19500,
     "price_usd": 369,
     "price_eur": 399,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 269,
       "slot_thickness": 2.5,
@@ -393,7 +456,11 @@
     "price_tr": "21.999 ₺",
     "price_usd": "349.99 $",
     "price_eur": "329.00 €",
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 240,
       "slot_thickness": 2.2,
@@ -417,7 +484,11 @@
     "price_tr": 24750,
     "price_usd": 469,
     "price_eur": 499,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 320,
       "slot_thickness": 2.5,
@@ -441,7 +512,11 @@
     "price_tr": 17950,
     "price_usd": 339,
     "price_eur": 369,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 240,
       "slot_thickness": 2.2,
@@ -454,7 +529,7 @@
       "fps_tier": "High",
       "ray_tracing_performance": "Mid-Low"
     },
-    "asset_path": "assets/gpu_images/.webp"
+    "asset_path": "assets/gpu_images/sapphire-rx-9060-xt-pulse-8gb.webp"
   },
   {
     "id": "xfx_swift_rx_9060_xt_dual_oc_16gb",
@@ -465,7 +540,11 @@
     "price_tr": 22400,
     "price_usd": 429,
     "price_eur": 459,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 251,
       "slot_thickness": 2.4,
@@ -489,7 +568,11 @@
     "price_tr": 51250,
     "price_usd": 969,
     "price_eur": 1019,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 334,
       "slot_thickness": 2.8,
@@ -513,7 +596,11 @@
     "price_tr": 49950,
     "price_usd": 949,
     "price_eur": 999,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 334,
       "slot_thickness": 2.8,
@@ -537,7 +624,11 @@
     "price_tr": 56750,
     "price_usd": 1099,
     "price_eur": 1149,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 340,
       "slot_thickness": 3.0,
@@ -561,7 +652,11 @@
     "price_tr": 58250,
     "price_usd": 1129,
     "price_eur": 1179,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 340,
       "slot_thickness": 3.0,
@@ -585,7 +680,11 @@
     "price_tr": 48250,
     "price_usd": 919,
     "price_eur": 969,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 332,
       "slot_thickness": 2.5,
@@ -609,7 +708,11 @@
     "price_tr": 49750,
     "price_usd": 949,
     "price_eur": 999,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 332,
       "slot_thickness": 2.5,
@@ -633,7 +736,11 @@
     "price_tr": 22950,
     "price_usd": 439,
     "price_eur": 469,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 227,
       "slot_thickness": 2.5,
@@ -657,7 +764,11 @@
     "price_tr": 23850,
     "price_usd": 459,
     "price_eur": 489,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 227,
       "slot_thickness": 2.5,
@@ -681,7 +792,11 @@
     "price_tr": 14950,
     "price_usd": 289,
     "price_eur": 319,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 241,
       "slot_thickness": 2.2,
@@ -705,7 +820,11 @@
     "price_tr": 10950,
     "price_usd": 259,
     "price_eur": 279,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 241,
       "slot_thickness": 2.0,
@@ -729,7 +848,11 @@
     "price_tr": 42750,
     "price_usd": 819,
     "price_eur": 869,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 267,
       "slot_thickness": 2.4,
@@ -753,7 +876,11 @@
     "price_tr": 45500,
     "price_usd": 869,
     "price_eur": 919,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 315,
       "slot_thickness": 2.8,
@@ -777,7 +904,11 @@
     "price_tr": 11250,
     "price_usd": 269,
     "price_eur": 289,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 228,
       "slot_thickness": 2.0,
@@ -801,7 +932,11 @@
     "price_tr": 17250,
     "price_usd": 329,
     "price_eur": 359,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 267,
       "slot_thickness": 2.4,
@@ -825,7 +960,11 @@
     "price_tr": 19750,
     "price_usd": 399,
     "price_eur": 429,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 267,
       "slot_thickness": 2.4,
@@ -849,7 +988,11 @@
     "price_tr": 11250,
     "price_usd": 259,
     "price_eur": 279,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 228,
       "slot_thickness": 2.0,
@@ -873,7 +1016,11 @@
     "price_tr": 41500,
     "price_usd": 749,
     "price_eur": 799,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 322,
       "slot_thickness": 2.5,
@@ -897,7 +1044,11 @@
     "price_tr": 54500,
     "price_usd": 949,
     "price_eur": 999,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 330,
       "slot_thickness": 2.8,
@@ -921,7 +1072,11 @@
     "price_tr": 21500,
     "price_usd": 429,
     "price_eur": 459,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 216,
       "slot_thickness": 1.0,
@@ -945,7 +1100,11 @@
     "price_tr": 62750,
     "price_usd": 1099,
     "price_eur": 1149,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 320,
       "slot_thickness": 3.5,
@@ -969,7 +1128,11 @@
     "price_tr": 12500,
     "price_usd": 249,
     "price_eur": 269,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 241,
       "slot_thickness": 1.0,
@@ -992,7 +1155,11 @@
     "price_tr": "18.499 ₺",
     "price_usd": "549.99 $",
     "price_eur": "515.00 €",
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 280,
       "slot_thickness": 2.5,
@@ -1015,7 +1182,11 @@
     "price_tr": "28.999 ₺",
     "price_usd": "899.99 $",
     "price_eur": "845.00 €",
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 332,
       "slot_thickness": 3.5,
@@ -1038,7 +1209,11 @@
     "price_tr": "25.499 ₺",
     "price_usd": "799.99 $",
     "price_eur": "745.00 €",
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 322,
       "slot_thickness": 3.0,
@@ -1062,7 +1237,11 @@
     "price_tr": 43900,
     "price_usd": 799,
     "price_eur": 849,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 330,
       "slot_thickness": 2.8,
@@ -1086,7 +1265,11 @@
     "price_tr": 1650,
     "price_usd": 49,
     "price_eur": 45,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 146,
       "slot_thickness": 1.0,
@@ -1110,7 +1293,11 @@
     "price_tr": 1850,
     "price_usd": 55,
     "price_eur": 50,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 170,
       "slot_thickness": 1.0,
@@ -1134,7 +1321,11 @@
     "price_tr": 2150,
     "price_usd": 65,
     "price_eur": 60,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 165,
       "slot_thickness": 1.0,
@@ -1158,7 +1349,11 @@
     "price_tr": 15750,
     "price_usd": 299,
     "price_eur": 329,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 247,
       "slot_thickness": 2.2,
@@ -1182,7 +1377,11 @@
     "price_tr": 8950,
     "price_usd": 179,
     "price_eur": 189,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 201,
       "slot_thickness": 2.0,
@@ -1206,7 +1405,11 @@
     "price_tr": 8450,
     "price_usd": 169,
     "price_eur": 179,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 174,
       "slot_thickness": 2.0,
@@ -1229,7 +1432,11 @@
     "price_tr": "15.999 ₺",
     "price_usd": "449.99 $",
     "price_eur": "425.00 €",
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 221,
       "slot_thickness": 2.0,
@@ -1253,7 +1460,11 @@
     "price_tr": 19250,
     "price_usd": 399,
     "price_eur": 429,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 221,
       "slot_thickness": 2.0,
@@ -1261,7 +1472,6 @@
       "recommended_psu_watt": 500,
       "power_pins": "1 x 8-pin (veya 12VHPWR adaptör)"
     },
-
     "performance": {
       "sweet_spot_resolution": "1080p Ultra / 1440p High (DLSS 4)",
       "fps_tier": "Ultra High (Mid-Range)",
@@ -1277,7 +1487,11 @@
     "price_tr": "22.149 ₺",
     "price_usd": "479.99 $",
     "price_eur": "455.00 €",
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 221,
       "slot_thickness": 2.0,
@@ -1290,7 +1504,7 @@
       "fps_tier": "Mid-Range (OC White Edition)",
       "ray_tracing_performance": "Excellent (Blackwell Architecture)"
     },
-    "asset_path": "assets/gpu_images/zotac-rtx-5060-twin-edge-white.webp"
+    "asset_path": "assets/gpu_images/zotac-rtx-5060-twin-edge-oc-white.webp"
   },
   {
     "id": "zotac_rtx_5050_gaming_solo_8gb",
@@ -1301,7 +1515,11 @@
     "price_tr": 14250,
     "price_usd": 269,
     "price_eur": 289,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 163,
       "slot_thickness": 2.0,
@@ -1325,7 +1543,11 @@
     "price_tr": 14950,
     "price_usd": 279,
     "price_eur": 299,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 225,
       "slot_thickness": 2.0,
@@ -1349,7 +1571,11 @@
     "price_tr": 16450,
     "price_usd": 319,
     "price_eur": 339,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 235,
       "slot_thickness": 2.2,
@@ -1373,7 +1599,10 @@
     "price_tr": 9450,
     "price_usd": 199,
     "price_eur": 209,
-    "regions": ["TR", "EU"],
+    "regions": [
+      "TR",
+      "EU"
+    ],
     "specs": {
       "length_mm": 205,
       "slot_thickness": 2.0,
@@ -1397,7 +1626,11 @@
     "price_tr": 15150,
     "price_usd": 289,
     "price_eur": 309,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 221,
       "slot_thickness": 2.0,
@@ -1421,7 +1654,11 @@
     "price_tr": 20989,
     "price_usd": 419,
     "price_eur": 449,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 235,
       "slot_thickness": 2.2,
@@ -1445,7 +1682,11 @@
     "price_tr": 20499,
     "price_usd": 379,
     "price_eur": 399,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 164.5,
       "slot_thickness": 2.0,
@@ -1469,7 +1710,11 @@
     "price_tr": 18999,
     "price_usd": 379,
     "price_eur": 399,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 225,
       "slot_thickness": 2.0,
@@ -1493,7 +1738,11 @@
     "price_tr": 21499,
     "price_usd": 439,
     "price_eur": 469,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 308,
       "slot_thickness": 2.2,
@@ -1517,7 +1766,11 @@
     "price_tr": 19499,
     "price_usd": 389,
     "price_eur": 409,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 235,
       "slot_thickness": 2.2,
@@ -1541,7 +1794,11 @@
     "price_tr": 19250,
     "price_usd": 385,
     "price_eur": 405,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 225,
       "slot_thickness": 2.0,
@@ -1565,7 +1822,11 @@
     "price_tr": 19999,
     "price_usd": 399,
     "price_eur": 419,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 221,
       "slot_thickness": 2.0,
@@ -1589,7 +1850,11 @@
     "price_tr": 18499,
     "price_usd": 369,
     "price_eur": 389,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 221,
       "slot_thickness": 2.0,
@@ -1613,7 +1878,11 @@
     "price_tr": 16750,
     "price_usd": 329,
     "price_eur": 349,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 227,
       "slot_thickness": 2.5,
@@ -1637,7 +1906,11 @@
     "price_tr": 20999,
     "price_usd": 429,
     "price_eur": 449,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 232,
       "slot_thickness": 2.2,
@@ -1661,7 +1934,11 @@
     "price_tr": 19850,
     "price_usd": 399,
     "price_eur": 419,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 235,
       "slot_thickness": 2.2,
@@ -1685,7 +1962,11 @@
     "price_tr": 15999,
     "price_usd": 299,
     "price_eur": 319,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 202,
       "slot_thickness": 2.0,
@@ -1709,7 +1990,11 @@
     "price_tr": 18450,
     "price_usd": 419,
     "price_eur": 399,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 227,
       "slot_thickness": 2.5,
@@ -1733,7 +2018,11 @@
     "price_tr": 19150,
     "price_usd": 385,
     "price_eur": 405,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 225,
       "slot_thickness": 2.0,
@@ -1757,7 +2046,11 @@
     "price_tr": 21850,
     "price_usd": 449,
     "price_eur": 479,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 247,
       "slot_thickness": 2.2,
@@ -1781,7 +2074,11 @@
     "price_tr": 23999,
     "price_usd": 499,
     "price_eur": 529,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 225,
       "slot_thickness": 2.0,
@@ -1805,7 +2102,11 @@
     "price_tr": 21250,
     "price_usd": 429,
     "price_eur": 459,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 227,
       "slot_thickness": 2.5,
@@ -1829,7 +2130,11 @@
     "price_tr": 24850,
     "price_usd": 529,
     "price_eur": 549,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 225,
       "slot_thickness": 2.0,
@@ -1853,7 +2158,11 @@
     "price_tr": 26499,
     "price_usd": 549,
     "price_eur": 579,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 232,
       "slot_thickness": 2.2,
@@ -1877,7 +2186,11 @@
     "price_tr": 21999,
     "price_usd": 449,
     "price_eur": 469,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 227,
       "slot_thickness": 2.5,
@@ -1901,7 +2214,11 @@
     "price_tr": 25750,
     "price_usd": 539,
     "price_eur": 559,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 225,
       "slot_thickness": 2.0,
@@ -1925,7 +2242,11 @@
     "price_tr": 25250,
     "price_usd": 519,
     "price_eur": 539,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 192,
       "slot_thickness": 2.0,
@@ -1949,7 +2270,11 @@
     "price_tr": 17999,
     "price_usd": 399,
     "price_eur": 389,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 272,
       "slot_thickness": 2.0,
@@ -1973,7 +2298,11 @@
     "price_tr": 20450,
     "price_usd": 419,
     "price_eur": 439,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 202,
       "slot_thickness": 2.0,
@@ -1997,7 +2326,11 @@
     "price_tr": 24999,
     "price_usd": 519,
     "price_eur": 539,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 221,
       "slot_thickness": 2.0,
@@ -2021,7 +2354,11 @@
     "price_tr": 25850,
     "price_usd": 539,
     "price_eur": 559,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 235,
       "slot_thickness": 2.2,
@@ -2045,7 +2382,11 @@
     "price_tr": 26150,
     "price_usd": 545,
     "price_eur": 565,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 235,
       "slot_thickness": 2.2,
@@ -2069,7 +2410,11 @@
     "price_tr": 28950,
     "price_usd": 599,
     "price_eur": 629,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 225,
       "slot_thickness": 2.0,
@@ -2093,7 +2438,11 @@
     "price_tr": 19250,
     "price_usd": 439,
     "price_eur": 419,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 281,
       "slot_thickness": 2.5,
@@ -2117,7 +2466,11 @@
     "price_tr": 26750,
     "price_usd": 549,
     "price_eur": 569,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 272,
       "slot_thickness": 2.0,
@@ -2141,7 +2494,11 @@
     "price_tr": 23450,
     "price_usd": 479,
     "price_eur": 499,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 300,
       "slot_thickness": 2.8,
@@ -2165,7 +2522,11 @@
     "price_tr": 27499,
     "price_usd": 569,
     "price_eur": 589,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 281,
       "slot_thickness": 2.5,
@@ -2189,7 +2550,11 @@
     "price_tr": 27499,
     "price_usd": 569,
     "price_eur": 589,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 225,
       "slot_thickness": 2.0,
@@ -2213,7 +2578,11 @@
     "price_tr": 26999,
     "price_usd": 559,
     "price_eur": 579,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 235,
       "slot_thickness": 2.2,
@@ -2237,7 +2606,11 @@
     "price_tr": 27999,
     "price_usd": 579,
     "price_eur": 599,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 221,
       "slot_thickness": 2.0,
@@ -2261,7 +2634,11 @@
     "price_tr": 28450,
     "price_usd": 589,
     "price_eur": 609,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 225,
       "slot_thickness": 2.0,
@@ -2285,7 +2662,11 @@
     "price_tr": 25499,
     "price_usd": 529,
     "price_eur": 549,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 227,
       "slot_thickness": 2.5,
@@ -2309,7 +2690,11 @@
     "price_tr": 20450,
     "price_usd": 469,
     "price_eur": 449,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 199,
       "slot_thickness": 2.0,
@@ -2333,7 +2718,11 @@
     "price_tr": 29850,
     "price_usd": 619,
     "price_eur": 639,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 235,
       "slot_thickness": 2.2,
@@ -2357,7 +2746,11 @@
     "price_tr": 30499,
     "price_usd": 629,
     "price_eur": 649,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 232,
       "slot_thickness": 2.2,
@@ -2381,7 +2774,11 @@
     "price_tr": 28750,
     "price_usd": 589,
     "price_eur": 619,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 192,
       "slot_thickness": 2.0,
@@ -2405,7 +2802,11 @@
     "price_tr": 24999,
     "price_usd": 519,
     "price_eur": 539,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 202,
       "slot_thickness": 2.0,
@@ -2429,7 +2830,11 @@
     "price_tr": 29250,
     "price_usd": 599,
     "price_eur": 619,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 272,
       "slot_thickness": 2.0,
@@ -2453,7 +2858,11 @@
     "price_tr": 28999,
     "price_usd": 589,
     "price_eur": 609,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 221,
       "slot_thickness": 2.0,
@@ -2477,7 +2886,11 @@
     "price_tr": 31499,
     "price_usd": 649,
     "price_eur": 669,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 308,
       "slot_thickness": 2.2,
@@ -2501,7 +2914,11 @@
     "price_tr": 34999,
     "price_usd": 699,
     "price_eur": 729,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 250,
       "slot_thickness": 2.0,
@@ -2525,7 +2942,11 @@
     "price_tr": 32999,
     "price_usd": 679,
     "price_eur": 699,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 247,
       "slot_thickness": 2.2,
@@ -2549,7 +2970,11 @@
     "price_tr": 36499,
     "price_usd": 729,
     "price_eur": 759,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 250,
       "slot_thickness": 2.0,
@@ -2573,7 +2998,11 @@
     "price_tr": 35850,
     "price_usd": 719,
     "price_eur": 749,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 250,
       "slot_thickness": 2.0,
@@ -2597,7 +3026,11 @@
     "price_tr": 36999,
     "price_usd": 739,
     "price_eur": 769,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 242,
       "slot_thickness": 2.2,
@@ -2621,7 +3054,11 @@
     "price_tr": 37450,
     "price_usd": 749,
     "price_eur": 779,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 242,
       "slot_thickness": 2.2,
@@ -2645,7 +3082,11 @@
     "price_tr": 38999,
     "price_usd": 779,
     "price_eur": 809,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 297,
       "slot_thickness": 2.0,
@@ -2669,7 +3110,11 @@
     "price_tr": 29499,
     "price_usd": 599,
     "price_eur": 629,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 227,
       "slot_thickness": 2.5,
@@ -2693,7 +3138,11 @@
     "price_tr": 34499,
     "price_usd": 689,
     "price_eur": 719,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 231,
       "slot_thickness": 2.2,
@@ -2717,7 +3166,11 @@
     "price_tr": 35999,
     "price_usd": 719,
     "price_eur": 749,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 245,
       "slot_thickness": 2.5,
@@ -2741,7 +3194,11 @@
     "price_tr": 30999,
     "price_usd": 619,
     "price_eur": 639,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 227,
       "slot_thickness": 2.5,
@@ -2765,7 +3222,11 @@
     "price_tr": 37250,
     "price_usd": 745,
     "price_eur": 765,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 201,
       "slot_thickness": 2.0,
@@ -2789,7 +3250,11 @@
     "price_tr": 38450,
     "price_usd": 769,
     "price_eur": 799,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 242,
       "slot_thickness": 2.2,
@@ -2813,7 +3278,11 @@
     "price_tr": 39999,
     "price_usd": 799,
     "price_eur": 829,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 307,
       "slot_thickness": 2.2,
@@ -2837,7 +3306,11 @@
     "price_tr": 39999,
     "price_usd": 799,
     "price_eur": 829,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 307,
       "slot_thickness": 2.2,
@@ -2861,7 +3334,11 @@
     "price_tr": 29999,
     "price_usd": 615,
     "price_eur": 635,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 202,
       "slot_thickness": 2.0,
@@ -2885,7 +3362,11 @@
     "price_tr": 37999,
     "price_usd": 759,
     "price_eur": 789,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 232,
       "slot_thickness": 2.2,
@@ -2909,7 +3390,11 @@
     "price_tr": 40999,
     "price_usd": 819,
     "price_eur": 849,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 308,
       "slot_thickness": 2.5,
@@ -2933,7 +3418,11 @@
     "price_tr": 42450,
     "price_usd": 849,
     "price_eur": 879,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 325,
       "slot_thickness": 2.8,
@@ -2957,7 +3446,11 @@
     "price_tr": 37499,
     "price_usd": 749,
     "price_eur": 779,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 245,
       "slot_thickness": 2.5,
@@ -2981,7 +3474,11 @@
     "price_tr": 38499,
     "price_usd": 759,
     "price_eur": 779,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 267,
       "slot_thickness": 2.56,
@@ -3005,7 +3502,11 @@
     "price_tr": 41250,
     "price_usd": 819,
     "price_eur": 839,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 300,
       "slot_thickness": 2.5,
@@ -3029,7 +3530,11 @@
     "price_tr": 39999,
     "price_usd": 789,
     "price_eur": 815,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 269,
       "slot_thickness": 2.5,
@@ -3053,7 +3558,11 @@
     "price_tr": 32999,
     "price_usd": 669,
     "price_eur": 689,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 300,
       "slot_thickness": 3.12,
@@ -3077,7 +3586,11 @@
     "price_tr": 44999,
     "price_usd": 899,
     "price_eur": 929,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 297,
       "slot_thickness": 2.0,
@@ -3101,7 +3614,11 @@
     "price_tr": 46450,
     "price_usd": 929,
     "price_eur": 959,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 297,
       "slot_thickness": 2.0,
@@ -3125,7 +3642,11 @@
     "price_tr": 47250,
     "price_usd": 945,
     "price_eur": 975,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 297,
       "slot_thickness": 2.0,
@@ -3149,7 +3670,11 @@
     "price_tr": 49999,
     "price_usd": 999,
     "price_eur": 1029,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 308,
       "slot_thickness": 2.5,
@@ -3173,7 +3698,11 @@
     "price_tr": 52450,
     "price_usd": 1049,
     "price_eur": 1079,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 300,
       "slot_thickness": 2.5,
@@ -3197,7 +3726,11 @@
     "price_tr": 48999,
     "price_usd": 979,
     "price_eur": 1009,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 234,
       "slot_thickness": 2.2,
@@ -3221,7 +3754,11 @@
     "price_tr": 50450,
     "price_usd": 1009,
     "price_eur": 1039,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 306,
       "slot_thickness": 2.8,
@@ -3245,7 +3782,11 @@
     "price_tr": 49250,
     "price_usd": 985,
     "price_eur": 1015,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 307,
       "slot_thickness": 2.5,
@@ -3269,7 +3810,11 @@
     "price_tr": 50999,
     "price_usd": 1019,
     "price_eur": 1049,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 308,
       "slot_thickness": 2.5,
@@ -3293,7 +3838,11 @@
     "price_tr": 51999,
     "price_usd": 1029,
     "price_eur": 1059,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 269,
       "slot_thickness": 2.5,
@@ -3317,7 +3866,11 @@
     "price_tr": 68499,
     "price_usd": 1399,
     "price_eur": 1449,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 332,
       "slot_thickness": 3.5,
@@ -3341,7 +3894,11 @@
     "price_tr": 54999,
     "price_usd": 1099,
     "price_eur": 1129,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 305,
       "slot_thickness": 3.25,
@@ -3365,7 +3922,11 @@
     "price_tr": 64999,
     "price_usd": 1299,
     "price_eur": 1349,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 337,
       "slot_thickness": 3.0,
@@ -3389,7 +3950,11 @@
     "price_tr": 66450,
     "price_usd": 1329,
     "price_eur": 1379,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 337,
       "slot_thickness": 3.0,
@@ -3413,7 +3978,11 @@
     "price_tr": 72999,
     "price_usd": 1499,
     "price_eur": 1549,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 308,
       "slot_thickness": 3.0,
@@ -3437,7 +4006,11 @@
     "price_tr": 66999,
     "price_usd": 1369,
     "price_eur": 1419,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 332,
       "slot_thickness": 3.5,
@@ -3461,7 +4034,11 @@
     "price_tr": 71499,
     "price_usd": 1469,
     "price_eur": 1519,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 307,
       "slot_thickness": 3.0,
@@ -3485,7 +4062,11 @@
     "price_tr": 74499,
     "price_usd": 1529,
     "price_eur": 1579,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 308,
       "slot_thickness": 3.0,
@@ -3509,7 +4090,11 @@
     "price_tr": 76499,
     "price_usd": 1549,
     "price_eur": 1599,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 308,
       "slot_thickness": 3.0,
@@ -3533,7 +4118,11 @@
     "price_tr": 82999,
     "price_usd": 1699,
     "price_eur": 1749,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 300,
       "slot_thickness": 2.5,
@@ -3557,7 +4146,11 @@
     "price_tr": 89999,
     "price_usd": 1849,
     "price_eur": 1899,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 352,
       "slot_thickness": 3.5,
@@ -3581,7 +4174,11 @@
     "price_tr": 94450,
     "price_usd": 1949,
     "price_eur": 1999,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 345,
       "slot_thickness": 3.2,
@@ -3605,7 +4202,11 @@
     "price_tr": 78999,
     "price_usd": 1599,
     "price_eur": 1649,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 337,
       "slot_thickness": 3.2,
@@ -3629,7 +4230,11 @@
     "price_tr": 98999,
     "price_usd": 2049,
     "price_eur": 2099,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 345,
       "slot_thickness": 3.2,
@@ -3653,7 +4258,11 @@
     "price_tr": 98999,
     "price_usd": 2049,
     "price_eur": 2099,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 345,
       "slot_thickness": 3.2,
@@ -3677,7 +4286,11 @@
     "price_tr": 92450,
     "price_usd": 1899,
     "price_eur": 1949,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 310,
       "slot_thickness": 4.3,
@@ -3701,7 +4314,11 @@
     "price_tr": 96999,
     "price_usd": 1999,
     "price_eur": 2049,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 280,
       "slot_thickness": 2.0,
@@ -3726,7 +4343,11 @@
     "price_tr": 92999,
     "price_usd": 1899,
     "price_eur": 1949,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 352,
       "slot_thickness": 3.5,
@@ -3750,7 +4371,11 @@
     "price_tr": 104999,
     "price_usd": 2199,
     "price_eur": 2249,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 352,
       "slot_thickness": 3.5,
@@ -3774,7 +4399,11 @@
     "price_tr": 78450,
     "price_usd": 1599,
     "price_eur": 1649,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 348,
       "slot_thickness": 3.5,
@@ -3798,7 +4427,11 @@
     "price_tr": 23499,
     "price_usd": 499,
     "price_eur": 515,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 230,
       "slot_thickness": 2.0,
@@ -3822,7 +4455,11 @@
     "price_tr": 6899,
     "price_usd": 179,
     "price_eur": 185,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 162,
       "slot_thickness": 2.0,
@@ -3846,7 +4483,11 @@
     "price_tr": 18499,
     "price_usd": 399,
     "price_eur": 415,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 245,
       "slot_thickness": 2.0,
@@ -3870,7 +4511,11 @@
     "price_tr": 22999,
     "price_usd": 489,
     "price_eur": 505,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 245,
       "slot_thickness": 2.0,
@@ -3894,7 +4539,11 @@
     "price_tr": 27499,
     "price_usd": 579,
     "price_eur": 599,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 245,
       "slot_thickness": 2.0,
@@ -3918,7 +4567,11 @@
     "price_tr": 34999,
     "price_usd": 699,
     "price_eur": 725,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 240,
       "slot_thickness": 2.2,
@@ -3942,7 +4595,11 @@
     "price_tr": 36499,
     "price_usd": 729,
     "price_eur": 755,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 240,
       "slot_thickness": 2.2,
@@ -3966,7 +4623,11 @@
     "price_tr": 69999,
     "price_usd": 1399,
     "price_eur": 1449,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 328,
       "slot_thickness": 3.1,
@@ -3990,7 +4651,11 @@
     "price_tr": 17999,
     "price_usd": 389,
     "price_eur": 399,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 210,
       "slot_thickness": 2.0,
@@ -4014,7 +4679,11 @@
     "price_tr": 33999,
     "price_usd": 679,
     "price_eur": 699,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 247,
       "slot_thickness": 2.0,
@@ -4038,7 +4707,11 @@
     "price_tr": 35499,
     "price_usd": 709,
     "price_eur": 729,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 247,
       "slot_thickness": 2.0,
@@ -4062,7 +4735,11 @@
     "price_tr": 21999,
     "price_usd": 469,
     "price_eur": 485,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 251,
       "slot_thickness": 2.0,
@@ -4086,7 +4763,11 @@
     "price_tr": 12499,
     "price_usd": 279,
     "price_eur": 289,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 208,
       "slot_thickness": 2.0,
@@ -4110,7 +4791,11 @@
     "price_tr": 71999,
     "price_usd": 1459,
     "price_eur": 1499,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 330,
       "slot_thickness": 3.2,
@@ -4134,7 +4819,11 @@
     "price_tr": 74499,
     "price_usd": 1499,
     "price_eur": 1549,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 336,
       "slot_thickness": 3.3,
@@ -4158,7 +4847,11 @@
     "price_tr": 74499,
     "price_usd": 1499,
     "price_eur": 1549,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 336,
       "slot_thickness": 3.3,
@@ -4182,7 +4875,11 @@
     "price_tr": 75999,
     "price_usd": 1529,
     "price_eur": 1579,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 336,
       "slot_thickness": 3.3,
@@ -4206,7 +4903,11 @@
     "price_tr": 39999,
     "price_usd": 799,
     "price_eur": 825,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 323,
       "slot_thickness": 2.5,
@@ -4230,7 +4931,11 @@
     "price_tr": 11999,
     "price_usd": 299,
     "price_eur": 310,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 241,
       "slot_thickness": 2.0,
@@ -4254,7 +4959,11 @@
     "price_tr": 16499,
     "price_usd": 379,
     "price_eur": 389,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 251,
       "slot_thickness": 2.0,
@@ -4278,7 +4987,11 @@
     "price_tr": 26499,
     "price_usd": 549,
     "price_eur": 565,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 251,
       "slot_thickness": 2.0,
@@ -4302,7 +5015,11 @@
     "price_tr": 26499,
     "price_usd": 549,
     "price_eur": 565,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 251,
       "slot_thickness": 2.0,
@@ -4326,7 +5043,11 @@
     "price_tr": 37999,
     "price_usd": 759,
     "price_eur": 779,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 323,
       "slot_thickness": 2.5,
@@ -4350,7 +5071,11 @@
     "price_tr": 43999,
     "price_usd": 879,
     "price_eur": 899,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 300,
       "slot_thickness": 2.5,
@@ -4374,7 +5099,11 @@
     "price_tr": 42499,
     "price_usd": 849,
     "price_eur": 869,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 251,
       "slot_thickness": 2.2,
@@ -4398,7 +5127,11 @@
     "price_tr": 44999,
     "price_usd": 899,
     "price_eur": 929,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 300,
       "slot_thickness": 2.5,
@@ -4422,7 +5155,11 @@
     "price_tr": 46999,
     "price_usd": 939,
     "price_eur": 969,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 323,
       "slot_thickness": 2.8,
@@ -4446,7 +5183,11 @@
     "price_tr": 47999,
     "price_usd": 959,
     "price_eur": 989,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 323,
       "slot_thickness": 2.8,
@@ -4470,7 +5211,11 @@
     "price_tr": 54499,
     "price_usd": 1089,
     "price_eur": 1125,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 344,
       "slot_thickness": 3.2,
@@ -4494,7 +5239,11 @@
     "price_tr": 55999,
     "price_usd": 1119,
     "price_eur": 1149,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 344,
       "slot_thickness": 3.2,
@@ -4518,7 +5267,11 @@
     "price_tr": 69499,
     "price_usd": 1389,
     "price_eur": 1429,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 330,
       "slot_thickness": 3.2,
@@ -4542,7 +5295,11 @@
     "price_tr": 124999,
     "price_usd": 2499,
     "price_eur": 2549,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 352,
       "slot_thickness": 3.8,
@@ -4566,7 +5323,11 @@
     "price_tr": 118499,
     "price_usd": 2369,
     "price_eur": 2419,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 352,
       "slot_thickness": 3.8,
@@ -4590,7 +5351,11 @@
     "price_tr": 174999,
     "price_usd": 3499,
     "price_eur": 3599,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 280,
       "slot_thickness": 2.5,
@@ -4615,7 +5380,11 @@
     "price_tr": 159999,
     "price_usd": 3199,
     "price_eur": 3299,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 285,
       "slot_thickness": 2.0,
@@ -4640,7 +5409,11 @@
     "price_tr": 149450,
     "price_usd": 2999,
     "price_eur": 3099,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 293,
       "slot_thickness": 2.5,
@@ -4665,7 +5438,11 @@
     "price_tr": 114999,
     "price_usd": 2299,
     "price_eur": 2349,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 348,
       "slot_thickness": 3.7,
@@ -4689,7 +5466,11 @@
     "price_tr": 122450,
     "price_usd": 2449,
     "price_eur": 2499,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 348,
       "slot_thickness": 3.7,
@@ -4713,7 +5494,11 @@
     "price_tr": 126999,
     "price_usd": 2549,
     "price_eur": 2599,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 337,
       "slot_thickness": 3.5,
@@ -4737,7 +5522,11 @@
     "price_tr": 144999,
     "price_usd": 2899,
     "price_eur": 2999,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 358,
       "slot_thickness": 3.8,
@@ -4761,7 +5550,11 @@
     "price_tr": 112999,
     "price_usd": 2249,
     "price_eur": 2299,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 322,
       "slot_thickness": 3.0,
@@ -4774,9 +5567,8 @@
       "fps_tier": "Ultimate Powerhouse",
       "ray_tracing_performance": "Titan-Tier Plus"
     },
-    "asset_path": "assets/gpu_images/msi-rtx-5090-ventus-3x.webp"
+    "asset_path": "assets/gpu_images/msi-rtx-5090-ventus-3x-oc.webp"
   },
-
   {
     "id": "msi_rtx_5090_suprim_liquid_soc_32gb_gddr7",
     "brand": "MSI",
@@ -4786,7 +5578,11 @@
     "price_tr": 149999,
     "price_usd": 2999,
     "price_eur": 3099,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 280,
       "slot_thickness": 2.0,
@@ -4811,7 +5607,11 @@
     "price_tr": 139999,
     "price_usd": 2799,
     "price_eur": 2849,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 342,
       "slot_thickness": 3.7,
@@ -4835,7 +5635,11 @@
     "price_tr": 154999,
     "price_usd": 3099,
     "price_eur": 3149,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 348,
       "slot_thickness": 3.8,
@@ -4859,7 +5663,11 @@
     "price_tr": 162999,
     "price_usd": 3249,
     "price_eur": 3299,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 348,
       "slot_thickness": 3.8,
@@ -4883,7 +5691,11 @@
     "price_tr": 136999,
     "price_usd": 2749,
     "price_eur": 2799,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 358,
       "slot_thickness": 3.8,
@@ -4896,7 +5708,7 @@
       "fps_tier": "God-Tier Performance",
       "ray_tracing_performance": "Top-Tier Blackwell"
     },
-    "asset_path": "assets/gpu_images/asus-rog-astral-rtx-5090.webp"
+    "asset_path": "assets/gpu_images/asus-rog-astral-rtx-5090-oc.webp"
   },
   {
     "id": "gpu_msi_rtx_5090_ventus_3x_oc_32gb_gddr7",
@@ -4907,7 +5719,11 @@
     "price_tr": 118999,
     "price_usd": 2399,
     "price_eur": 2449,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 322,
       "slot_thickness": 3.0,
@@ -4931,7 +5747,11 @@
     "price_tr": 158450,
     "price_usd": 3199,
     "price_eur": 3249,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 358,
       "slot_thickness": 3.8,
@@ -4955,7 +5775,11 @@
     "price_tr": 189999,
     "price_usd": 3899,
     "price_eur": 3999,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 358,
       "slot_thickness": 3.8,
@@ -4979,7 +5803,11 @@
     "price_tr": 141450,
     "price_usd": 2849,
     "price_eur": 2899,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 293,
       "slot_thickness": 2.5,
@@ -5003,7 +5831,11 @@
     "price_tr": "199.280 ₺",
     "price_usd": "2.499,99 $",
     "price_eur": "2.395,00 €",
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 356,
       "slot_thickness": 3.5,
@@ -5027,7 +5859,11 @@
     "price_tr": 134999,
     "price_usd": 2699,
     "price_eur": 2749,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 342,
       "slot_thickness": 3.7,
@@ -5051,7 +5887,11 @@
     "price_tr": "16.083 ₺",
     "price_usd": "259.99 $",
     "price_eur": "259.95 €",
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 249.0,
       "slot_thickness": "2-Slot (41.0 mm)",
@@ -5064,7 +5904,7 @@
       "fps_tier": "Mid-Range Gaming",
       "ray_tracing_performance": "Entry-to-Mid (18 Xe2 RT Cores)"
     },
-    "asset_path": "assets/gpu_images/asrock-arc-b570-challenger.webp"
+    "asset_path": "assets/gpu_images/asrock-arc-b570-challenger-10go.webp"
   },
   {
     "id": "asrock_challenger_intel_arc_a380_itx_6gb_oc",
@@ -5075,7 +5915,10 @@
     "price_tr": "N/A (Stok Yok)",
     "price_usd": "140.99 $",
     "price_eur": "156.00 €",
-    "regions": ["USA", "EU"],
+    "regions": [
+      "USA",
+      "EU"
+    ],
     "specs": {
       "length_mm": 190.0,
       "slot_thickness": "2-Slot (39.0 mm)",
@@ -5090,7 +5933,6 @@
     },
     "asset_path": "assets/gpu_images/asrock-arc-a380-challenger-itx.webp"
   },
-
   {
     "id": "sparkle_intel_arc_b570_guardian_oc_10gb",
     "brand": "Sparkle",
@@ -5100,7 +5942,11 @@
     "price_tr": "13.500 ₺",
     "price_usd": "289.99 $",
     "price_eur": "250.00 €",
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 305.0,
       "slot_thickness": "2.5-Slot (54.0 mm)",
@@ -5115,7 +5961,6 @@
     },
     "asset_path": "assets/gpu_images/sparkle-arc-b570-guardian-oc.webp"
   },
-
   {
     "id": "asrock_intel_arc_b580_steel_legend_12gb_oc",
     "brand": "ASRock",
@@ -5125,7 +5970,11 @@
     "price_tr": "17.950 ₺",
     "price_usd": "309.99 $",
     "price_eur": "348.00 €",
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 301.0,
       "slot_thickness": "2.5-Slot (51.0 mm)",
@@ -5149,7 +5998,11 @@
     "price_tr": "12.699 ₺",
     "price_usd": "449.99 $",
     "price_eur": "489.00 €",
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 245.0,
       "slot_thickness": "2-Slot (40.0 mm)",
@@ -5173,7 +6026,11 @@
     "price_tr": "15.290 ₺",
     "price_usd": "334.99 $",
     "price_eur": "325.00 €",
-    "regions": ["TR", "USA", "EU"],
+    "regions": [
+      "TR",
+      "USA",
+      "EU"
+    ],
     "specs": {
       "length_mm": 305,
       "slot_thickness": 2.5,
@@ -5197,7 +6054,9 @@
     "price_tr": "N/A (Stok yok)",
     "price_usd": "N/A (Stock out)",
     "price_eur": "356.90 €",
-    "regions": ["EU"],
+    "regions": [
+      "EU"
+    ],
     "specs": {
       "length_mm": 245,
       "slot_thickness": 2.0,
@@ -5221,7 +6080,10 @@
     "price_tr": "N/A (Stok yok)",
     "price_usd": "345.99 $",
     "price_eur": "265.00 €",
-    "regions": ["USA", "EU"],
+    "regions": [
+      "USA",
+      "EU"
+    ],
     "specs": {
       "length_mm": 305.0,
       "slot_thickness": "2.5-Slot (54.0 mm)",
@@ -5245,7 +6107,10 @@
     "price_tr": "N/A (Stok yok)",
     "price_usd": "384.99 $",
     "price_eur": "344.00 €",
-    "regions": ["USA", "EU"],
+    "regions": [
+      "USA",
+      "EU"
+    ],
     "specs": {
       "length_mm": 268.0,
       "slot_thickness": "2-Slot (40.0 mm)",
@@ -5269,7 +6134,11 @@
     "price_tr": "3.450 ₺",
     "price_usd": "182.00 $",
     "price_eur": "125.00 €",
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 169.0,
       "slot_thickness": "2-Slot (39.0 mm)",
@@ -5293,7 +6162,11 @@
     "price_tr": "66.850 ₺",
     "price_usd": "1.099,00 $",
     "price_eur": "1.229,00 €",
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 267.0,
       "slot_thickness": "2-Slot (40.0 mm)",
@@ -5317,7 +6190,11 @@
     "price_tr": "45.750 ₺",
     "price_usd": "1.299,00 $",
     "price_eur": "1.245,00 €",
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 267.0,
       "slot_thickness": "2-Slot (Blower Design)",
@@ -5341,7 +6218,11 @@
     "price_tr": 42500,
     "price_usd": 899,
     "price_eur": 949,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 320,
       "slot_thickness": 3.0,
@@ -5355,7 +6236,7 @@
       "fps_tier": "Enthusiast / 4K Gaming",
       "ray_tracing_performance": "High-End (RDNA 4)"
     },
-    "asset_path": "assets/gpu_images/sapphire-pulse-rx-9070-xt.webp"
+    "asset_path": "assets/gpu_images/sapphire-rx-9070-xt-pulse.webp"
   },
   {
     "id": "amd_radeon_rx_9080_xt_16gb",
@@ -5366,7 +6247,11 @@
     "price_tr": 54500,
     "price_usd": 1099,
     "price_eur": 1149,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 280,
       "slot_thickness": 2.5,
@@ -5390,7 +6275,11 @@
     "price_tr": 78500,
     "price_usd": 1599,
     "price_eur": 1649,
-    "regions": ["USA", "EU", "TR"],
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
     "specs": {
       "length_mm": 300,
       "slot_thickness": 3.0,

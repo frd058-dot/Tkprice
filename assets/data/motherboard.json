@@ -20,7 +20,11 @@
     "price_usd": "94.99 $",
     "price_eur": "89.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asrock-a620i-lightning-wifi",
@@ -43,7 +47,11 @@
     "price_usd": "139.99 $",
     "price_eur": "130.00 €",
     "segment": "Ekonomik",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asrock-a620m-x",
@@ -66,7 +74,11 @@
     "price_usd": "89.99 $",
     "price_eur": "84.00 €",
     "segment": "Ekonomik",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asrock-b550-phantom-gaming-4-ac",
@@ -89,7 +101,11 @@
     "price_usd": "99.99 $",
     "price_eur": "95.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asrock-b550m-hdv",
@@ -112,7 +128,11 @@
     "price_usd": "74.99 $",
     "price_eur": "69.00 €",
     "segment": "Ekonomik",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asrock-b550m-itx-ac",
@@ -135,7 +155,11 @@
     "price_usd": "129.99 $",
     "price_eur": "118.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asrock-b650-pg-lightning",
@@ -158,7 +182,11 @@
     "price_usd": "169.99 $",
     "price_eur": "160.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asrock-b650i-lightning-wifi-v2",
@@ -181,7 +209,11 @@
     "price_usd": "199.99 $",
     "price_eur": "185.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asrock-b650m-pg-riptide",
@@ -204,7 +236,11 @@
     "price_usd": "149.99 $",
     "price_eur": "140.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asrock-b650m-hdv-m2",
@@ -227,7 +263,11 @@
     "price_usd": "109.99 $",
     "price_eur": "102.00 €",
     "segment": "Ekonomik",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asrock-b850-pg-lightning-wifi",
@@ -250,7 +290,11 @@
     "price_usd": "159.99 $",
     "price_eur": "149.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asrock-b850m-challenger-wifi-v2",
@@ -273,7 +317,11 @@
     "price_usd": "134.99 $",
     "price_eur": "125.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asrock-b850m-x-r2-0",
@@ -296,7 +344,11 @@
     "price_usd": "104.99 $",
     "price_eur": "98.00 €",
     "segment": "Ekonomik",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asrock-rack-x570d4u",
@@ -319,7 +371,11 @@
     "price_usd": "389.99 $",
     "price_eur": "365.00 €",
     "segment": "Premium",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asrock-x870e-taichi",
@@ -342,7 +398,11 @@
     "price_usd": "499.99 $",
     "price_eur": "470.00 €",
     "segment": "Ultra-Premium",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-prime-b650-plus",
@@ -365,7 +425,11 @@
     "price_usd": "159.99 $",
     "price_eur": "148.00 €",
     "segment": "Ekonomik",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-prime-b840-plus-ax-wifi",
@@ -388,7 +452,11 @@
     "price_usd": "159.99 $",
     "price_eur": "150.00 €",
     "segment": "Ekonomik",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-prime-b840m-a-wifi-csm",
@@ -411,7 +479,11 @@
     "price_usd": "139.99 $",
     "price_eur": "130.00 €",
     "segment": "Workstation / Enterprise",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-pro-ws-b850m-ace-se",
@@ -434,7 +506,11 @@
     "price_usd": "279.99 $",
     "price_eur": "265.00 €",
     "segment": "Workstation",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-proart-x870e-creator-wifi",
@@ -457,7 +533,11 @@
     "price_usd": "479.99 $",
     "price_eur": "450.00 €",
     "segment": "Workstation",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-rog-strix-b550-a-gaming",
@@ -480,7 +560,11 @@
     "price_usd": "164.99 $",
     "price_eur": "155.00 €",
     "segment": "Premium",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-rog-strix-b550-f-gaming-wifi-ii",
@@ -503,7 +587,11 @@
     "price_usd": "179.99 $",
     "price_eur": "165.00 €",
     "segment": "Premium",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-rog-strix-b650-a-gaming-wifi",
@@ -526,7 +614,11 @@
     "price_usd": "209.99 $",
     "price_eur": "195.00 €",
     "segment": "Premium",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-rog-strix-b650e-i-gaming-wifi",
@@ -549,7 +641,11 @@
     "price_usd": "299.99 $",
     "price_eur": "280.00 €",
     "segment": "Premium",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-rog-strix-x670e-f-gaming-wifi",
@@ -572,7 +668,11 @@
     "price_usd": "349.99 $",
     "price_eur": "325.00 €",
     "segment": "Premium",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-rog-strix-x870-a-gaming-wifi",
@@ -595,7 +695,11 @@
     "price_usd": "349.99 $",
     "price_eur": "325.00 €",
     "segment": "Premium",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-rog-strix-x870e-a-gaming-wifi",
@@ -618,7 +722,11 @@
     "price_usd": "479.99 $",
     "price_eur": "455.00 €",
     "segment": "Ultra-Premium",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-rog-strix-x870e-e-gaming-wifi",
@@ -641,7 +749,11 @@
     "price_usd": "499.99 $",
     "price_eur": "475.00 €",
     "segment": "Ultra-Premium",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-tuf-gaming-a520m-plus-wifi",
@@ -664,7 +776,11 @@
     "price_usd": "99.99 $",
     "price_eur": "92.00 €",
     "segment": "Ekonomik",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-tuf-gaming-a620m-plus",
@@ -687,7 +803,11 @@
     "price_usd": "119.99 $",
     "price_eur": "110.00 €",
     "segment": "Ekonomik",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-tuf-gaming-b650-plus-v2",
@@ -710,7 +830,11 @@
     "price_usd": "169.99 $",
     "price_eur": "160.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-tuf-gaming-b650-plus-wifi",
@@ -733,7 +857,11 @@
     "price_usd": "169.99 $",
     "price_eur": "160.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-tuf-gaming-b650m-e-wifi",
@@ -756,7 +884,11 @@
     "price_usd": "139.99 $",
     "price_eur": "132.00 €",
     "segment": "Ekonomik",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-tuf-gaming-b850-plus",
@@ -779,7 +911,11 @@
     "price_usd": "189.99 $",
     "price_eur": "175.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-tuf-gaming-x870-plus-wifi",
@@ -802,7 +938,11 @@
     "price_usd": "329.99 $",
     "price_eur": "310.00 €",
     "segment": "Premium",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "gigabyte-a520i-ac",
@@ -825,7 +965,11 @@
     "price_usd": "109.99 $",
     "price_eur": "105.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "gigabyte-a520m-k-v2",
@@ -848,7 +992,11 @@
     "price_usd": "74.99 $",
     "price_eur": "68.00 €",
     "segment": "Ekonomik",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "gigabyte-b550-ud-ac-wifi",
@@ -871,7 +1019,11 @@
     "price_usd": "109.99 $",
     "price_eur": "102.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "gigabyte-b550m-aorus-elite-ax-rev13",
@@ -894,7 +1046,11 @@
     "price_usd": "119.99 $",
     "price_eur": "115.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "gigabyte-b550m-ds3h-ac",
@@ -917,7 +1073,11 @@
     "price_usd": "89.99 $",
     "price_eur": "85.00 €",
     "segment": "Ekonomik",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "gigabyte-b550m-k-v2",
@@ -940,7 +1100,11 @@
     "price_usd": "84.99 $",
     "price_eur": "79.00 €",
     "segment": "Ekonomik",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "gigabyte-b650m-d3hp",
@@ -963,7 +1127,11 @@
     "price_usd": "129.99 $",
     "price_eur": "122.00 €",
     "segment": "Ekonomik",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "gigabyte-b850-aorus-elite-wifi7",
@@ -986,7 +1154,11 @@
     "price_usd": "219.99 $",
     "price_eur": "205.00 €",
     "segment": "Premium",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "gigabyte-b850-eagle-wifi6e",
@@ -1009,7 +1181,11 @@
     "price_usd": "169.99 $",
     "price_eur": "158.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "gigabyte-b850m-gaming-x-wifi6e",
@@ -1032,7 +1208,11 @@
     "price_usd": "189.99 $",
     "price_eur": "179.00 €",
     "segment": "Mid-Range Gaming",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "gigabyte-x870-aorus-elite-wifi7",
@@ -1055,7 +1235,11 @@
     "price_usd": "259.99 $",
     "price_eur": "245.00 €",
     "segment": "Premium",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "gigabyte-x870e-aorus-pro-ice",
@@ -1078,7 +1262,11 @@
     "price_usd": "359.99 $",
     "price_eur": "340.00 €",
     "segment": "Premium",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-b450m-pro-vdh-max",
@@ -1101,7 +1289,11 @@
     "price_usd": "79.99 $",
     "price_eur": "75.00 €",
     "segment": "Ekonomik",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-b550-gaming-gen3",
@@ -1124,7 +1316,11 @@
     "price_usd": "99.99 $",
     "price_eur": "95.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-b550-a-pro",
@@ -1147,7 +1343,11 @@
     "price_usd": "139.99 $",
     "price_eur": "130.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-b550m-pro-vdh-wifi",
@@ -1170,7 +1370,11 @@
     "price_usd": "109.99 $",
     "price_eur": "99.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-b840-gaming-plus",
@@ -1193,7 +1397,11 @@
     "price_usd": "129.99 $",
     "price_eur": "120.00 €",
     "segment": "Ekonomik",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-b850-gaming-plus-wifi",
@@ -1216,7 +1424,11 @@
     "price_usd": "179.99 $",
     "price_eur": "168.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-b850-gaming-pro-wifi",
@@ -1239,7 +1451,11 @@
     "price_usd": "169.99 $",
     "price_eur": "158.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-b850m-gaming-plus-wifi",
@@ -1262,7 +1478,11 @@
     "price_usd": "159.99 $",
     "price_eur": "150.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-mag-a520m-vector-wifi",
@@ -1285,7 +1505,11 @@
     "price_usd": "89.99 $",
     "price_eur": "82.00 €",
     "segment": "Ekonomik",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-mag-b550-tomahawk",
@@ -1308,7 +1532,11 @@
     "price_usd": "139.99 $",
     "price_eur": "135.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-mag-b850-tomahawk-wifi",
@@ -1331,7 +1559,11 @@
     "price_usd": "199.99 $",
     "price_eur": "185.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-mag-x670e-tomahawk-wifi",
@@ -1354,7 +1586,11 @@
     "price_usd": "259.99 $",
     "price_eur": "245.00 €",
     "segment": "Premium",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-mag-x870-tomahawk-wifi",
@@ -1377,7 +1613,11 @@
     "price_usd": "289.99 $",
     "price_eur": "275.00 €",
     "segment": "Premium",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-mpg-x670e-carbon-wifi",
@@ -1400,7 +1640,11 @@
     "price_usd": "399.99 $",
     "price_eur": "380.00 €",
     "segment": "Ultra-Premium",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-mpg-x870e-carbon-wifi",
@@ -1423,7 +1667,11 @@
     "price_usd": "499.99 $",
     "price_eur": "475.00 €",
     "segment": "Ultra-Premium",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-mpg-x870e-edge-wifi-silver",
@@ -1446,7 +1694,11 @@
     "price_usd": "429.99 $",
     "price_eur": "395.00 €",
     "segment": "Ultra-Premium",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-mpg-x870i-edge-wifi",
@@ -1469,7 +1721,11 @@
     "price_usd": "369.99 $",
     "price_eur": "345.00 €",
     "segment": "Premium",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-pro-a620m-b-evo",
@@ -1492,7 +1748,11 @@
     "price_usd": "89.99 $",
     "price_eur": "85.00 €",
     "segment": "Ekonomik",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-pro-b550m-vc-wifi",
@@ -1515,7 +1775,11 @@
     "price_usd": "119.99 $",
     "price_eur": "110.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-pro-b650-s-wifi",
@@ -1538,7 +1802,11 @@
     "price_usd": "149.99 $",
     "price_eur": "140.00 €",
     "segment": "Ekonomik",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-pro-b650m-p",
@@ -1561,7 +1829,11 @@
     "price_usd": "119.99 $",
     "price_eur": "112.00 €",
     "segment": "Ekonomik",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-pro-b840-p-wifi",
@@ -1584,7 +1856,11 @@
     "price_usd": "149.99 $",
     "price_eur": "140.00 €",
     "segment": "İş / Ofis",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-pro-b840m-b",
@@ -1607,7 +1883,11 @@
     "price_usd": "99.99 $",
     "price_eur": "92.00 €",
     "segment": "Ekonomik",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-pro-b850-p-wifi",
@@ -1630,7 +1910,11 @@
     "price_usd": "154.99 $",
     "price_eur": "145.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-pro-b850-s-wifi",
@@ -1653,7 +1937,11 @@
     "price_usd": "164.99 $",
     "price_eur": "155.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-x870e-gaming-plus-max-wifi",
@@ -1676,7 +1964,11 @@
     "price_usd": "269.99 $",
     "price_eur": "250.00 €",
     "segment": "Premium",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-x870e-gaming-plus-wifi",
@@ -1699,7 +1991,11 @@
     "price_usd": "299.99 $",
     "price_eur": "285.00 €",
     "segment": "Fiyat/Performans (Üst Segment)",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "nzxt-n7-b650e",
@@ -1722,7 +2018,11 @@
     "price_usd": "279.99 $",
     "price_eur": "265.00 €",
     "segment": "Premium",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "sapphire-b650m-e-wifi",
@@ -1745,7 +2045,11 @@
     "price_usd": "179.99 $",
     "price_eur": "165.00 €",
     "segment": "Fiyat/Performans (Budget Gaming)",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "sapphire-nitro-plus-b850a",
@@ -1768,7 +2072,11 @@
     "price_usd": "249.99 $",
     "price_eur": "235.00 €",
     "segment": "Premium / Estetik",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "sapphire-nitro-plus-b850a-gaming-wifi",
@@ -1791,7 +2099,11 @@
     "price_usd": "259.99 $",
     "price_eur": "245.00 €",
     "segment": "Premium Enthusiast",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "sapphire-pulse-a520m-itx-wifi",
@@ -1814,7 +2126,11 @@
     "price_usd": "89.99 $",
     "price_eur": "85.00 €",
     "segment": "SFF (Small Form Factor) / Budget",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "sapphire-pulse-a620am-wifi",
@@ -1837,7 +2153,11 @@
     "price_usd": "145.00 $",
     "price_eur": "135.00 €",
     "segment": "Giriş Seviyesi / Fiyat-Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "sapphire-pulse-b850m-wifi",
@@ -1860,7 +2180,11 @@
     "price_usd": "169.99 $",
     "price_eur": "160.00 €",
     "segment": "Fiyat/Performans",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "sapphire-pure-b850m-wifi",
@@ -1883,7 +2207,11 @@
     "price_usd": "189.99 $",
     "price_eur": "175.00 €",
     "segment": "Premium / Beyaz Tema / mATX",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "sapphire-pure-x870a-wifi-7",
@@ -1906,7 +2234,11 @@
     "price_usd": "369.99 $",
     "price_eur": "345.00 €",
     "segment": "Ultra-Premium / Beyaz Tema",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-pro-h810m-b-lga1851",
@@ -1929,7 +2261,11 @@
     "price_usd": "119.99 $",
     "price_eur": "115.00 €",
     "segment": "Business / Entry-Level",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-pro-h610m-e-ddr4-lga1700",
@@ -1952,7 +2288,10 @@
     "price_usd": "89.99 $",
     "price_eur": "82.00 €",
     "segment": "Budget / Office",
-    "regions": ["TR", "EU"]
+    "regions": [
+      "TR",
+      "EU"
+    ]
   },
   {
     "id": "msi-pro-z790-p-wifi-lga1700",
@@ -1975,7 +2314,11 @@
     "price_usd": "219.99 $",
     "price_eur": "205.00 €",
     "segment": "Professional / High-End",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-prime-z890m-plus-wifi-lga1851",
@@ -1998,7 +2341,11 @@
     "price_usd": "249.99 $",
     "price_eur": "239.00 €",
     "segment": "Professional / Next-Gen mATX",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-prime-h610m-k-d4-argb-lga1700",
@@ -2021,7 +2368,10 @@
     "price_usd": "74.99 $",
     "price_eur": "79.00 €",
     "segment": "Budget / Office",
-    "regions": ["EU", "TR"]
+    "regions": [
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-pro-h610m-g-ddr4-lga1700",
@@ -2044,7 +2394,11 @@
     "price_usd": "79.99 $",
     "price_eur": "74.00 €",
     "segment": "Entry-Level / Professional",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asrock-h610m-hvs-m2-r2-lga1700",
@@ -2067,7 +2421,11 @@
     "price_usd": "79.99 $",
     "price_eur": "72.00 €",
     "segment": "Budget / Entry-Level",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-mag-z790-tomahawk-wifi-lga1700",
@@ -2090,7 +2448,11 @@
     "price_usd": "269.99 $",
     "price_eur": "255.00 €",
     "segment": "High-End / Performance Gaming",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-pro-h610m-e-ddr5-lga1700",
@@ -2113,7 +2475,11 @@
     "price_usd": "109.99 $",
     "price_eur": "102.00 €",
     "segment": "Budget / Office DDR5",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-pro-z890-s-wifi-lga1851",
@@ -2136,7 +2502,11 @@
     "price_usd": "289.99 $",
     "price_eur": "275.00 €",
     "segment": "High-End / Next-Gen Professional",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-b760-gaming-plus-wifi-lga1700",
@@ -2159,7 +2529,11 @@
     "price_usd": "179.99 $",
     "price_eur": "165.00 €",
     "segment": "Mid-Range Gaming",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-prime-h610m-k-argb-ddr5-lga1700",
@@ -2182,7 +2556,11 @@
     "price_usd": "115.00 $",
     "price_eur": "108.00 €",
     "segment": "Budget / Entry Gaming DDR5",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-mag-z890-tomahawk-max-wifi-lga1851",
@@ -2205,7 +2583,11 @@
     "price_usd": "359.99 $",
     "price_eur": "345.00 €",
     "segment": "Ultra High-End Gaming",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-pro-b760m-p-ddr5-lga1700",
@@ -2228,7 +2610,11 @@
     "price_usd": "129.99 $",
     "price_eur": "120.00 €",
     "segment": "Business / Mid-Range Office",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-mag-b760-tomahawk-wifi-lga1700",
@@ -2251,7 +2637,11 @@
     "price_usd": "199.99 $",
     "price_eur": "189.00 €",
     "segment": "Performance Gaming / Mid-High",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-pro-b760-p-ii-ddr5-lga1700",
@@ -2274,7 +2664,11 @@
     "price_usd": "164.99 $",
     "price_eur": "155.00 €",
     "segment": "Professional / Content Creation",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-tuf-gaming-z890-plus-wifi-lga1851",
@@ -2297,7 +2691,11 @@
     "price_usd": "329.99 $",
     "price_eur": "315.00 €",
     "segment": "Military Grade / High-End Gaming",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-tuf-gaming-z790-plus-wifi-lga1700",
@@ -2320,7 +2718,11 @@
     "price_usd": "249.99 $",
     "price_eur": "235.00 €",
     "segment": "Performance Gaming / Enthusiast",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-b860-gaming-plus-wifi-lga1851",
@@ -2343,7 +2745,11 @@
     "price_usd": "199.99 $",
     "price_eur": "189.00 €",
     "segment": "Mainstream Gaming / Next-Gen",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-z890-gaming-plus-wifi-lga1851",
@@ -2366,7 +2772,11 @@
     "price_usd": "289.99 $",
     "price_eur": "279.00 €",
     "segment": "High-End Gaming / Enthusiast",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-tuf-gaming-z890-pro-wifi-lga1851",
@@ -2389,7 +2799,11 @@
     "price_usd": "369.99 $",
     "price_eur": "345.00 €",
     "segment": "High-End Gaming / Professional",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-pro-b860m-b-lga1851",
@@ -2412,7 +2826,11 @@
     "price_usd": "145.00 $",
     "price_eur": "135.00 €",
     "segment": "Business / Entry-Level Next-Gen",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-pro-b860m-a-wifi-lga1851",
@@ -2435,7 +2853,11 @@
     "price_usd": "179.99 $",
     "price_eur": "169.00 €",
     "segment": "Mainstream Business / Gaming",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "gigabyte-h810m-s2h-lga1851",
@@ -2458,7 +2880,11 @@
     "price_usd": "109.99 $",
     "price_eur": "99.00 €",
     "segment": "Budget / Office Next-Gen",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-rog-strix-b860-g-gaming-wifi-lga1851",
@@ -2481,7 +2907,11 @@
     "price_usd": "279.99 $",
     "price_eur": "265.00 €",
     "segment": "Premium mATX Gaming",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-prime-b860m-k-lga1851",
@@ -2504,7 +2934,11 @@
     "price_usd": "135.00 $",
     "price_eur": "125.00 €",
     "segment": "Business / Entry-Level Next-Gen",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-b760m-project-zero-lga1700",
@@ -2527,7 +2961,11 @@
     "price_usd": "229.99 $",
     "price_eur": "215.00 €",
     "segment": "Enthusiast / Aesthetic Build",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-pro-h610m-g-ddr5-lga1700",
@@ -2550,7 +2988,11 @@
     "price_usd": "99.99 $",
     "price_eur": "95.00 €",
     "segment": "Budget / Office DDR5",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-prime-h610m-d-d4-lga1700",
@@ -2573,7 +3015,11 @@
     "price_usd": "85.00 $",
     "price_eur": "80.00 €",
     "segment": "Budget / Legacy DDR4",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-prime-h810m-k-lga1851",
@@ -2596,7 +3042,11 @@
     "price_usd": "115.00 $",
     "price_eur": "105.00 €",
     "segment": "Budget / Office Next-Gen",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-rog-strix-z890-h-gaming-wifi-lga1851",
@@ -2619,7 +3069,11 @@
     "price_usd": "449.99 $",
     "price_eur": "425.00 €",
     "segment": "Ultra-Premium Gaming / Enthusiast",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "gigabyte-b860m-eagle-lga1851",
@@ -2642,7 +3096,11 @@
     "price_usd": "155.00 $",
     "price_eur": "145.00 €",
     "segment": "Mainstream Gaming / Performance",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-tuf-gaming-b860-plus-wifi-lga1851",
@@ -2665,7 +3123,11 @@
     "price_usd": "239.99 $",
     "price_eur": "225.00 €",
     "segment": "Reliable Gaming / High-End B-Series",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-tuf-gaming-b860m-plus-wifi-lga1851",
@@ -2688,7 +3150,11 @@
     "price_usd": "215.00 $",
     "price_eur": "199.00 €",
     "segment": "Reliable mATX Gaming",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-prime-h810m-k-lga1851",
@@ -2711,7 +3177,11 @@
     "price_usd": "115.00 $",
     "price_eur": "105.00 €",
     "segment": "Budget / Office Next-Gen",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-rog-strix-z890-h-gaming-wifi-lga1851",
@@ -2734,7 +3204,11 @@
     "price_usd": "449.99 $",
     "price_eur": "425.00 €",
     "segment": "Ultra-Premium Gaming / Enthusiast",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "gigabyte-b860m-eagle-lga1851",
@@ -2757,7 +3231,11 @@
     "price_usd": "155.00 $",
     "price_eur": "145.00 €",
     "segment": "Mainstream Gaming / Performance",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-tuf-gaming-b860-plus-wifi-lga1851",
@@ -2780,7 +3258,11 @@
     "price_usd": "239.99 $",
     "price_eur": "225.00 €",
     "segment": "Reliable Gaming / High-End B-Series",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-tuf-gaming-b860m-plus-wifi-lga1851",
@@ -2803,7 +3285,11 @@
     "price_usd": "215.00 $",
     "price_eur": "199.00 €",
     "segment": "Reliable mATX Gaming",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-prime-b860-plus-wifi-lga1851",
@@ -2826,7 +3312,11 @@
     "price_usd": "199.99 $",
     "price_eur": "185.00 €",
     "segment": "Professional / Productivity ATX",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-prime-b860m-a-wifi-lga1851",
@@ -2849,7 +3339,11 @@
     "price_usd": "169.99 $",
     "price_eur": "159.00 €",
     "segment": "Professional / Mainstream mATX",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-prime-h810m-a-wifi-lga1851",
@@ -2872,7 +3366,11 @@
     "price_usd": "125.00 $",
     "price_eur": "115.00 €",
     "segment": "Budget / Connected Office",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-pro-z890-p-wifi-lga1851",
@@ -2895,7 +3393,11 @@
     "price_usd": "269.99 $",
     "price_eur": "255.00 €",
     "segment": "Professional High-End",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-prime-z890-p-wifi-lga1851",
@@ -2918,7 +3420,11 @@
     "price_usd": "279.99 $",
     "price_eur": "260.00 €",
     "segment": "Professional High-End",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "gigabyte-h610m-h-v2-ddr5-lga1700",
@@ -2941,7 +3447,11 @@
     "price_usd": "94.99 $",
     "price_eur": "89.00 €",
     "segment": "Budget / Office DDR5",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asrock-z790-steel-legend-wifi-lga1700",
@@ -2964,7 +3474,11 @@
     "price_usd": "259.99 $",
     "price_eur": "245.00 €",
     "segment": "High-End / Enthusiast Design",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asrock-b760m-hdv-m2-d4-lga1700",
@@ -2987,7 +3501,11 @@
     "price_usd": "109.99 $",
     "price_eur": "102.00 €",
     "segment": "Mainstream Budget / DDR4 Legacy",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-pro-z790-a-max-wifi-lga1700",
@@ -3010,7 +3528,11 @@
     "price_usd": "239.99 $",
     "price_eur": "225.00 €",
     "segment": "Professional / Content Creation",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asrock-h610m-hdv-m2-ddr5-lga1700",
@@ -3033,7 +3555,11 @@
     "price_usd": "89.99 $",
     "price_eur": "84.00 €",
     "segment": "Budget / Office Productivity",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "gigabyte-h810m-h-lga1851",
@@ -3056,7 +3582,11 @@
     "price_usd": "109.99 $",
     "price_eur": "99.00 €",
     "segment": "Budget / Office Next-Gen",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-pro-b860-p-lga1851",
@@ -3079,7 +3609,11 @@
     "price_usd": "189.99 $",
     "price_eur": "175.00 €",
     "segment": "Professional / Productivity ATX",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-tuf-gaming-b860m-plus-lga1851",
@@ -3102,7 +3636,11 @@
     "price_usd": "199.99 $",
     "price_eur": "185.00 €",
     "segment": "Reliable mATX Gaming",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-mag-b860-tomahawk-wifi-lga1851",
@@ -3125,7 +3663,11 @@
     "price_usd": "259.99 $",
     "price_eur": "245.00 €",
     "segment": "Performance Gaming / Mid-High",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-rog-strix-b860-f-gaming-wifi-lga1851",
@@ -3148,7 +3690,11 @@
     "price_usd": "309.99 $",
     "price_eur": "295.00 €",
     "segment": "Premium Gaming",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-rog-strix-b860-a-gaming-wifi-lga1851",
@@ -3171,7 +3717,11 @@
     "price_usd": "299.99 $",
     "price_eur": "285.00 €",
     "segment": "Premium Gaming / White Aesthetic",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-proart-z890-creator-wifi-lga1851",
@@ -3194,7 +3744,11 @@
     "price_usd": "549.99 $",
     "price_eur": "520.00 €",
     "segment": "Workstation / Content Creation",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-mpg-z890-carbon-wifi-lga1851",
@@ -3217,7 +3771,11 @@
     "price_usd": "479.99 $",
     "price_eur": "455.00 €",
     "segment": "High-End Gaming / Enthusiast",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-prime-z890-p-lga1851",
@@ -3240,7 +3798,11 @@
     "price_usd": "239.99 $",
     "price_eur": "225.00 €",
     "segment": "Professional High-End",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-rog-strix-z890-a-gaming-wifi-lga1851",
@@ -3263,7 +3825,11 @@
     "price_usd": "399.99 $",
     "price_eur": "385.00 €",
     "segment": "Ultra-Premium Gaming / White Aesthetic",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asrock-z790-taichi-lite-lga1700",
@@ -3286,7 +3852,11 @@
     "price_usd": "349.99 $",
     "price_eur": "330.00 €",
     "segment": "Enthusiast / High-End",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-rog-maximus-z890-apex-wifi-lga1851",
@@ -3309,7 +3879,11 @@
     "price_usd": "749.99 $",
     "price_eur": "710.00 €",
     "segment": "Extreme Overclocking / God Tier",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-prime-h610m-r-si-lga1700",
@@ -3332,7 +3906,11 @@
     "price_usd": "89.99 $",
     "price_eur": "85.00 €",
     "segment": "Business / SI (System Integrator)",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-prime-h610m-d-ddr5-lga1700",
@@ -3355,7 +3933,11 @@
     "price_usd": "95.00 $",
     "price_eur": "90.00 €",
     "segment": "Budget / Home Office",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asrock-z890-livemixer-lga1851",
@@ -3378,7 +3960,11 @@
     "price_usd": "289.99 $",
     "price_eur": "275.00 €",
     "segment": "Streaming / Content Creation",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asrock-h810m-x-lga1851",
@@ -3401,7 +3987,11 @@
     "price_usd": "99.99 $",
     "price_eur": "92.00 €",
     "segment": "Budget / Office Next-Gen",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asrock-z890-steel-legend-wifi-lga1851",
@@ -3424,7 +4014,11 @@
     "price_usd": "269.99 $",
     "price_eur": "255.00 €",
     "segment": "Performance Gaming / White Aesthetic",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asrock-h810m-x-wifi-lga1851",
@@ -3447,7 +4041,11 @@
     "price_usd": "119.99 $",
     "price_eur": "110.00 €",
     "segment": "Budget / Connected Office",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-b860m-max-gaming-ax-lga1851",
@@ -3470,7 +4068,11 @@
     "price_usd": "189.99 $",
     "price_eur": "175.00 €",
     "segment": "Mainstream Gaming / Value Choice",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-prime-j4005i-c-integrated",
@@ -3493,7 +4095,11 @@
     "price_usd": "85.00 $",
     "price_eur": "79.00 €",
     "segment": "Thin Client / Industrial / Silent PC",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "gigabyte-h810m-gaming-wifi6-lga1851",
@@ -3516,7 +4122,11 @@
     "price_usd": "119.99 $",
     "price_eur": "110.00 €",
     "segment": "Entry-Level Gaming / Home Office",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asrock-b860-pro-rs-lga1851",
@@ -3539,7 +4149,11 @@
     "price_usd": "174.99 $",
     "price_eur": "165.00 €",
     "segment": "Performance / Productivity ATX",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-pro-b860-p-wifi-lga1851",
@@ -3562,7 +4176,11 @@
     "price_usd": "219.99 $",
     "price_eur": "205.00 €",
     "segment": "Professional / Productivity ATX",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-rog-strix-b860-i-gaming-wifi-lga1851",
@@ -3585,7 +4203,11 @@
     "price_usd": "289.99 $",
     "price_eur": "275.00 €",
     "segment": "Premium SFF Gaming",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-mpg-z890i-edge-ti-wifi-lga1851",
@@ -3608,7 +4230,11 @@
     "price_usd": "359.99 $",
     "price_eur": "340.00 €",
     "segment": "Enthusiast SFF / White Aesthetic",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-mpg-z890-edge-ti-wifi-lga1851",
@@ -3631,7 +4257,11 @@
     "price_usd": "399.99 $",
     "price_eur": "385.00 €",
     "segment": "High-End Gaming / White Aesthetic",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-meg-z890-ace-lga1851",
@@ -3654,7 +4284,11 @@
     "price_usd": "649.99 $",
     "price_eur": "620.00 €",
     "segment": "Extreme Performance / Enthusiast",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-rog-strix-z890-f-gaming-wifi-lga1851",
@@ -3677,7 +4311,11 @@
     "price_usd": "429.99 $",
     "price_eur": "410.00 €",
     "segment": "High-End Gaming",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-rog-strix-z890-e-gaming-wifi-lga1851",
@@ -3700,7 +4338,11 @@
     "price_usd": "499.99 $",
     "price_eur": "475.00 €",
     "segment": "Ultra-Premium Gaming",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-rog-maximus-z890-hero-wifi-lga1851",
@@ -3723,7 +4365,11 @@
     "price_usd": "699.99 $",
     "price_eur": "660.00 €",
     "segment": "Enthusiast / High-End",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-rog-maximus-z890-extreme-wifi-lga1851",
@@ -3746,7 +4392,11 @@
     "price_usd": "1099.99 $",
     "price_eur": "1040.00 €",
     "segment": "God-Tier / Extreme Performance",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-prime-h610m-k-ddr5-lga1700",
@@ -3769,7 +4419,11 @@
     "price_usd": "89.99 $",
     "price_eur": "85.00 €",
     "segment": "Budget / Home Office",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "biostar-h610mhp-2-0-lga1700",
@@ -3792,7 +4446,11 @@
     "price_usd": "75.00 $",
     "price_eur": "70.00 €",
     "segment": "Ultra-Budget / Office",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "biostar-b760mz-e-pro-lga1700",
@@ -3815,7 +4473,11 @@
     "price_usd": "125.00 $",
     "price_eur": "115.00 €",
     "segment": "Mainstream / Workstation",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "biostar-b760mx2-e-d4-lga1700",
@@ -3838,7 +4500,11 @@
     "price_usd": "95.00 $",
     "price_eur": "89.00 €",
     "segment": "Budget Gaming / Legacy RAM",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "nzxt-n7-z890-white-lga1851",
@@ -3861,7 +4527,11 @@
     "price_usd": "349.99 $",
     "price_eur": "330.00 €",
     "segment": "Premium Minimalist / Designer",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "colorful-cvn-z890-ark-frozen-lga1851",
@@ -3884,7 +4554,11 @@
     "price_usd": "279.99 $",
     "price_eur": "265.00 €",
     "segment": "High-End / Full White Aesthetic",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "nzxt-n5-z690-black-lga1700",
@@ -3907,7 +4581,11 @@
     "price_usd": "199.99 $",
     "price_eur": "185.00 €",
     "segment": "Mainstream Aesthetic / Legacy RAM",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "colorful-cvn-b760m-frozen-wifi-lga1700",
@@ -3930,7 +4608,11 @@
     "price_usd": "149.99 $",
     "price_eur": "140.00 €",
     "segment": "Budget-Friendly White Gaming",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "colorful-igame-z890-vulcan-w-v20-lga1851",
@@ -3953,7 +4635,11 @@
     "price_usd": "449.99 $",
     "price_eur": "425.00 €",
     "segment": "Enthusiast / Flagship White",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "colorful-battle-ax-b860m-p-wifi-v20-lga1851",
@@ -3976,7 +4662,11 @@
     "price_usd": "129.99 $",
     "price_eur": "120.00 €",
     "segment": "Budget Gaming / Value Next-Gen",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "colorful-cvn-b850i-gaming-frozen-lga1851",
@@ -3999,7 +4689,11 @@
     "price_usd": "199.99 $",
     "price_eur": "185.00 €",
     "segment": "SFF / White Aesthetic ITX",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "nzxt-n5-z790-black-lga1700",
@@ -4022,7 +4716,11 @@
     "price_usd": "249.99 $",
     "price_eur": "235.00 €",
     "segment": "Mid-Range / Minimalist ATX",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "colorful-battle-ax-h610m-m-2-v20-lga1700",
@@ -4045,7 +4743,11 @@
     "price_usd": "79.00 $",
     "price_eur": "75.00 €",
     "segment": "Ultra-Budget / Office",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "colorful-cvn-b760i-frozen-v20-lga1700",
@@ -4068,7 +4770,11 @@
     "price_usd": "165.00 $",
     "price_eur": "155.00 €",
     "segment": "Mid-Range / SFF White",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "colorful-battle-ax-b760m-f-v20-lga1700",
@@ -4091,7 +4797,11 @@
     "price_usd": "105.00 $",
     "price_eur": "99.00 €",
     "segment": "Budget / Mainstream DDR5",
-    "regions": ["USA", "EU", "TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "asus-rog-strix-x870e-e-gaming-wifi",
@@ -4114,7 +4824,11 @@
     "price_usd": "499.99 $",
     "price_eur": "485.00 €",
     "segment": "Enthusiast / Premium",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "msi-mpg-x870e-carbon-wifi",
@@ -4134,7 +4848,11 @@
     "price_usd": "459.99 $",
     "price_eur": "449.00 €",
     "segment": "Enthusiast / Content Creation",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
   },
   {
     "id": "gigabyte-x870-aorus-elite-wifi",
@@ -4154,6 +4872,11 @@
     "price_usd": "329.99 $",
     "price_eur": "315.00 €",
     "segment": "Performance / Gaming",
-    "regions": ["USA","EU","TR"]
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "image": "assets/mb_images/gigabyte-x870-aorus-elite-wifi7.webp"
   }
 ]

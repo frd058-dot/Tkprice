@@ -1579,5 +1579,1105 @@
       "TR"
     ],
     "source": "pc-part-dataset"
+  },
+  {
+    "id": "thermalright-peerless-assassin-120-black",
+    "brand": "Thermalright",
+    "model": "Peerless Assassin 120 Black",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "48.69 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "noctua-nh-u12s-chromax-black",
+    "brand": "Noctua",
+    "model": "NH-U12S chromax.black",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "99.95 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "thermalright-assassin-x-120-r-digital-argb",
+    "brand": "Thermalright",
+    "model": "Assassin X 120 R Digital ARGB",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "24.90 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "thermalright-peerless-assassin-120-white",
+    "brand": "Thermalright",
+    "model": "Peerless Assassin 120 White",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "47.59 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "noctua-nh-d15-g2",
+    "brand": "Noctua",
+    "model": "NH-D15 G2",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "179.95 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-nautilus-360-rs",
+    "brand": "Corsair",
+    "model": "NAUTILUS 360 RS",
+    "type": "liquid",
+    "tdpW": 300,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": 360,
+    "price_usd": "104.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "id-cooling-frozn-a410-black",
+    "brand": "ID-COOLING",
+    "model": "FROZN A410 BLACK",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "26.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "be-quiet-dark-rock-5",
+    "brand": "be quiet!",
+    "model": "Dark Rock 5",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "72.90 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "nzxt-kraken-elite-360-2024",
+    "brand": "NZXT",
+    "model": "Kraken Elite 360 (2024)",
+    "type": "liquid",
+    "tdpW": 300,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": 360,
+    "price_usd": "269.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "be-quiet-pure-rock-3",
+    "brand": "be quiet!",
+    "model": "Pure Rock 3",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "34.90 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "arctic-liquid-freezer-iii-280",
+    "brand": "ARCTIC",
+    "model": "Liquid Freezer III 280",
+    "type": "liquid",
+    "tdpW": 300,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": 280,
+    "price_usd": "129.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "intel-e97379-001",
+    "brand": "Intel",
+    "model": "E97379-001",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "19.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "noctua-nh-d9l",
+    "brand": "Noctua",
+    "model": "NH-D9L",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "84.95 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "arctic-liquid-freezer-iii-240-a-rgb",
+    "brand": "ARCTIC",
+    "model": "Liquid Freezer III 240 A-RGB",
+    "type": "liquid",
+    "tdpW": 300,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": 240,
+    "price_usd": "119.91 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "noctua-nh-l12s",
+    "brand": "Noctua",
+    "model": "NH-L12S",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "74.95 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "thermalright-assassin-x-refined-se-rgb-v2",
+    "brand": "Thermalright",
+    "model": "Assassin X Refined SE RGB V2",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "17.29 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "arctic-liquid-freezer-iii-420-a-rgb",
+    "brand": "ARCTIC",
+    "model": "Liquid Freezer III 420 A-RGB",
+    "type": "liquid",
+    "tdpW": 300,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": 420,
+    "price_usd": "159.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "montech-hyperflow-argb-360",
+    "brand": "Montech",
+    "model": "HyperFlow ARGB 360",
+    "type": "liquid",
+    "tdpW": 300,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": 360,
+    "price_usd": "97.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lian-li-galahad-ii-lcd-sl-inf",
+    "brand": "Lian Li",
+    "model": "Galahad II LCD SL-INF",
+    "type": "liquid",
+    "tdpW": 300,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": 360,
+    "price_usd": "259.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "noctua-nh-d15s-chromax-black",
+    "brand": "Noctua",
+    "model": "NH-D15S chromax.black",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "129.94 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "thermalright-peerless-assassin-120-se-v3",
+    "brand": "Thermalright",
+    "model": "Peerless Assassin 120 SE V3",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "34.90 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "nzxt-kraken-elite-rgb-2025",
+    "brand": "NZXT",
+    "model": "Kraken Elite RGB (2025)",
+    "type": "liquid",
+    "tdpW": 300,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": 420,
+    "price_usd": "334.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "cooler-master-hyper-212-rgb-black-edition",
+    "brand": "Cooler Master",
+    "model": "Hyper 212 RGB Black Edition",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "27.88 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "arctic-liquid-freezer-iii-360",
+    "brand": "ARCTIC",
+    "model": "Liquid Freezer III 360",
+    "type": "liquid",
+    "tdpW": 300,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": 360,
+    "price_usd": "200.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "be-quiet-pure-rock-pro-3",
+    "brand": "be quiet!",
+    "model": "Pure Rock Pro 3",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "54.90 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "tryx-panorama-argb-2025",
+    "brand": "TRYX",
+    "model": "PANORAMA ARGB (2025)",
+    "type": "liquid",
+    "tdpW": 300,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": 360,
+    "price_usd": "358.44 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "be-quiet-silent-loop-3",
+    "brand": "be quiet!",
+    "model": "Silent Loop 3",
+    "type": "liquid",
+    "tdpW": 300,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": 360,
+    "price_usd": "154.94 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "thermalright-assassin-x-refined-se-plus",
+    "brand": "Thermalright",
+    "model": "Assassin X Refined SE PLUS",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "19.79 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "arctic-alpine-23",
+    "brand": "ARCTIC",
+    "model": "Alpine 23",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "11.89 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "id-cooling-fx360-pro",
+    "brand": "ID-COOLING",
+    "model": "FX360 PRO",
+    "type": "liquid",
+    "tdpW": 300,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": 360,
+    "price_usd": "59.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "thermalright-frozen-warframe-argb",
+    "brand": "Thermalright",
+    "model": "Frozen Warframe ARGB",
+    "type": "liquid",
+    "tdpW": 300,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": 360,
+    "price_usd": "81.09 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "cooler-master-masterliquid-ml240l-rgb-v2",
+    "brand": "Cooler Master",
+    "model": "MASTERLIQUID ML240L RGB V2",
+    "type": "liquid",
+    "tdpW": 300,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": 240,
+    "price_usd": "86.62 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-icue-link-h100i-rgb",
+    "brand": "Corsair",
+    "model": "iCUE LINK H100i RGB",
+    "type": "liquid",
+    "tdpW": 300,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": 240,
+    "price_usd": "119.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "thermalright-frozen-infinity-360-argb",
+    "brand": "Thermalright",
+    "model": "Frozen Infinity 360 ARGB",
+    "type": "liquid",
+    "tdpW": 300,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": 360,
+    "price_usd": "52.59 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "thermalright-phantom-spirit",
+    "brand": "Thermalright",
+    "model": "Phantom Spirit",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "37.90 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "noctua-nh-u12s-redux",
+    "brand": "Noctua",
+    "model": "NH-U12S redux",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "54.95 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "thermalright-axp90-x53-full",
+    "brand": "Thermalright",
+    "model": "AXP90-X53 FULL",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "35.90 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-nautilus-240-rs",
+    "brand": "Corsair",
+    "model": "NAUTILUS 240 RS",
+    "type": "liquid",
+    "tdpW": 300,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": 240,
+    "price_usd": "89.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "be-quiet-pure-rock-slim-2",
+    "brand": "be quiet!",
+    "model": "Pure Rock Slim 2",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "36.77 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "thermalright-peerless-assassin-120-digital-argb",
+    "brand": "Thermalright",
+    "model": "Peerless Assassin 120 Digital ARGB",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "45.90 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "vetroo-v5",
+    "brand": "Vetroo",
+    "model": "V5",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "29.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "noctua-nh-d15-g2-lbc",
+    "brand": "Noctua",
+    "model": "NH-D15 G2 LBC",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "179.95 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "noctua-nh-u9s-chromax-black",
+    "brand": "Noctua",
+    "model": "NH-U9S chromax.black",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "74.95 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "thermalright-assassin-x-refined-se",
+    "brand": "Thermalright",
+    "model": "Assassin X Refined SE",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "17.89 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "arctic-freezer-36-a-rgb",
+    "brand": "ARCTIC",
+    "model": "Freezer 36 A-RGB",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "48.37 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-rog-ryujin-iii-argb-extreme",
+    "brand": "Asus",
+    "model": "ROG Ryujin III ARGB Extreme",
+    "type": "liquid",
+    "tdpW": 300,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": 360,
+    "price_usd": "389.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "arctic-liquid-freezer-iii-420",
+    "brand": "ARCTIC",
+    "model": "Liquid Freezer III 420",
+    "type": "liquid",
+    "tdpW": 300,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": 420,
+    "price_usd": "190.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "thermalright-peerless-assassin-140",
+    "brand": "Thermalright",
+    "model": "Peerless Assassin 140",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "43.29 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "cooler-master-hyper-212-halo",
+    "brand": "Cooler Master",
+    "model": "Hyper 212 Halo",
+    "type": "air",
+    "tdpW": 180,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": null,
+    "price_usd": "28.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-icue-h150i-elite-capellix-xt",
+    "brand": "Corsair",
+    "model": "iCUE H150i ELITE CAPELLIX XT",
+    "type": "liquid",
+    "tdpW": 300,
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "fanPin": "4-pin PWM",
+    "radiatorSizeMm": 360,
+    "price_usd": "368.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
   }
 ]

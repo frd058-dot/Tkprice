@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "catalog_version": "2026-12-28",
+  "catalog_version": "2026-12-28T22:49:27Z",
   "catalog_source": "docyx/pc-part-dataset (MIT License)",
   "catalog_files": {
     "cpu.json": "https://raw.githubusercontent.com/frd058-dot/Tkprice/main/catalog/cpu.json",
@@ -22,15 +22,15 @@
     "hdds.json": "https://raw.githubusercontent.com/frd058-dot/Tkprice/main/catalog/hdds.json"
   },
   "catalog_counts": {
-    "cpu.json": 139,
-    "gpus.json": 275,
-    "motherboard.json": 231,
-    "rams.json": 206,
-    "psus.json": 125,
-    "cases.json": 105,
-    "coolers.json": 70,
-    "storages.json": 88,
-    "monitors.json": 56,
+    "cpu.json": 155,
+    "gpus.json": 325,
+    "motherboard.json": 281,
+    "rams.json": 256,
+    "psus.json": 175,
+    "cases.json": 155,
+    "coolers.json": 120,
+    "storages.json": 138,
+    "monitors.json": 106,
     "notebooks.json": 47,
     "notebook_configs.json": 119,
     "macbooks.json": 8,
@@ -42,8 +42,8 @@
   },
   "prices_url": "https://raw.githubusercontent.com/frd058-dot/Tkprice/main/prices.json",
   "legacy_updates_url": "https://raw.githubusercontent.com/frd058-dot/Tkprice/main/updates.json",
-  "prices_version": "2026-12-28T22:27:46Z",
-  "prices_updated_at": "2026-12-28T22:27:46Z",
+  "prices_version": "2026-12-28T22:49:31Z",
+  "prices_updated_at": "2026-12-28T22:49:31Z",
   "fx": {
     "usd_try": 51.648,
     "usd_eur": 0.9366,
@@ -51,5 +51,5 @@
     "date": "2026-12-28",
     "source": "frankfurter"
   },
-  "prices_count": 1395
+  "prices_count": 1812
 }

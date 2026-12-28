@@ -2150,5 +2150,805 @@
       "TR"
     ],
     "source": "pc-part-dataset"
+  },
+  {
+    "id": "lian-li-edge-gold",
+    "brand": "Lian Li",
+    "model": "EDGE GOLD",
+    "watt": 850,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "120.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "apevia-captain",
+    "brand": "Apevia",
+    "model": "CAPTAIN",
+    "watt": 550,
+    "efficiency": "80+ Bronze",
+    "modular": "Non-Modular",
+    "type": "ATX",
+    "price_usd": "31.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-a1000g-pcie5",
+    "brand": "MSI",
+    "model": "A1000G PCIE5",
+    "watt": 1000,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "191.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "silverstone-hela",
+    "brand": "Silverstone",
+    "model": "HELA",
+    "watt": 2050,
+    "efficiency": "80+ Bronze",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "540.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-mpg-a850g-pcie5",
+    "brand": "MSI",
+    "model": "MPG A850G PCIE5",
+    "watt": 850,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "164.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-tuf-gaming-850g",
+    "brand": "Asus",
+    "model": "TUF Gaming 850G",
+    "watt": 850,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "133.96 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "cooler-master-mwe-gold-750-v2-full-modular",
+    "brand": "Cooler Master",
+    "model": "MWE GOLD 750 V2 FULL MODULAR",
+    "watt": 750,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "103.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-rog-loki",
+    "brand": "Asus",
+    "model": "ROG LOKI",
+    "watt": 1200,
+    "efficiency": "80+ Titanium",
+    "modular": "Full-Modular",
+    "type": "SFX",
+    "price_usd": "309.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "be-quiet-dark-power-pro-13",
+    "brand": "be quiet!",
+    "model": "Dark Power Pro 13",
+    "watt": 1600,
+    "efficiency": "80+ Titanium",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "449.90 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-mag-a650be",
+    "brand": "MSI",
+    "model": "MAG A650BE",
+    "watt": 650,
+    "efficiency": "80+ Bronze",
+    "modular": "Semi-Modular",
+    "type": "ATX",
+    "price_usd": "69.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-mag-a1000gl-pcie5",
+    "brand": "MSI",
+    "model": "MAG A1000GL PCIE5",
+    "watt": 1000,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "179.69 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "evga-400-n1",
+    "brand": "EVGA",
+    "model": "400 N1",
+    "watt": 400,
+    "efficiency": "80+ Bronze",
+    "modular": "Non-Modular",
+    "type": "ATX",
+    "price_usd": "46.25 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "vetroo-50315153244479",
+    "brand": "Vetroo",
+    "model": "50315153244479",
+    "watt": 850,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "89.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "thermaltake-toughpower-gf-a3-snow",
+    "brand": "Thermaltake",
+    "model": "Toughpower GF A3 Snow",
+    "watt": 850,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "129.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-hx1500i-2025",
+    "brand": "Corsair",
+    "model": "HX1500i (2025)",
+    "watt": 1500,
+    "efficiency": "80+ Platinum",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "348.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "nzxt-c1000-2024",
+    "brand": "NZXT",
+    "model": "C1000 (2024)",
+    "watt": 1000,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "164.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "vetroo-50315153277247",
+    "brand": "Vetroo",
+    "model": "50315153277247",
+    "watt": 850,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "89.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "nzxt-c1200-2024",
+    "brand": "NZXT",
+    "model": "C1200 (2024)",
+    "watt": 1200,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "199.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "thermaltake-smart-bm3",
+    "brand": "Thermaltake",
+    "model": "Smart BM3",
+    "watt": 650,
+    "efficiency": "80+ Bronze",
+    "modular": "Semi-Modular",
+    "type": "ATX",
+    "price_usd": "69.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "be-quiet-power-zone-2",
+    "brand": "be quiet!",
+    "model": "Power Zone 2",
+    "watt": 850,
+    "efficiency": "80+ Platinum",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "163.41 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "be-quiet-pure-power-11",
+    "brand": "be quiet!",
+    "model": "Pure Power 11",
+    "watt": 400,
+    "efficiency": "80+ Gold",
+    "modular": "Non-Modular",
+    "type": "ATX",
+    "price_usd": "136.76 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lian-li-sp850",
+    "brand": "Lian Li",
+    "model": "SP850",
+    "watt": 850,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "SFX",
+    "price_usd": "138.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asrock-challenger-cl-750g",
+    "brand": "ASRock",
+    "model": "Challenger CL-750G",
+    "watt": 750,
+    "efficiency": "80+ Gold",
+    "modular": "Non-Modular",
+    "type": "ATX",
+    "price_usd": "69.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-rog-strix",
+    "brand": "Asus",
+    "model": "ROG Strix",
+    "watt": 1000,
+    "efficiency": "80+ Platinum",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "229.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "seasonic-prime-tx-1600-atx-3-1",
+    "brand": "SeaSonic",
+    "model": "PRIME TX-1600 ATX 3.1",
+    "watt": 1600,
+    "efficiency": "80+ Titanium",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "550.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-meg-ai1300p-pcie5",
+    "brand": "MSI",
+    "model": "MEG Ai1300P PCIE5",
+    "watt": 1300,
+    "efficiency": "80+ Platinum",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "386.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "evga-supernova-1000-p5",
+    "brand": "EVGA",
+    "model": "SuperNOVA 1000 P5",
+    "watt": 1000,
+    "efficiency": "80+ Platinum",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "175.41 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "be-quiet-straight-power-12",
+    "brand": "be quiet!",
+    "model": "Straight Power 12",
+    "watt": 1000,
+    "efficiency": "80+ Platinum",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "199.90 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "montech-apx",
+    "brand": "Montech",
+    "model": "APX",
+    "watt": 650,
+    "efficiency": "80+ Plus",
+    "modular": "Non-Modular",
+    "type": "ATX",
+    "price_usd": "49.80 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "evga-750-n1",
+    "brand": "EVGA",
+    "model": "750 N1",
+    "watt": 750,
+    "efficiency": "80+ Bronze",
+    "modular": "Non-Modular",
+    "type": "ATX",
+    "price_usd": "69.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-hx1000i-2023",
+    "brand": "Corsair",
+    "model": "HX1000i (2023)",
+    "watt": 1000,
+    "efficiency": "80+ Platinum",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "259.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-rm1200x-shift",
+    "brand": "Corsair",
+    "model": "RM1200x SHIFT",
+    "watt": 1200,
+    "efficiency": "80+ Gold",
+    "modular": "Full / Side",
+    "type": "ATX",
+    "price_usd": "229.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "cooler-master-mwe-gold-750-v3",
+    "brand": "Cooler Master",
+    "model": "MWE Gold 750 V3",
+    "watt": 750,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "99.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "super-flower-leadex-titanium",
+    "brand": "Super",
+    "model": "Flower Leadex Titanium",
+    "watt": 2800,
+    "efficiency": "80+ Titanium",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "849.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "evga-supernova-850-gt",
+    "brand": "EVGA",
+    "model": "SuperNOVA 850 GT",
+    "watt": 850,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "129.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-hx1200i-2025",
+    "brand": "Corsair",
+    "model": "HX1200i (2025)",
+    "watt": 1200,
+    "efficiency": "80+ Platinum",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "344.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "cooler-master-mwe-gold-850-v3",
+    "brand": "Cooler Master",
+    "model": "MWE Gold 850 V3",
+    "watt": 850,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "107.50 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-tuf-gaming-750g",
+    "brand": "Asus",
+    "model": "TUF Gaming 750G",
+    "watt": 750,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "126.49 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "evga-500-w1",
+    "brand": "EVGA",
+    "model": "500 W1",
+    "watt": 500,
+    "efficiency": "80+ Plus",
+    "modular": "Non-Modular",
+    "type": "ATX",
+    "price_usd": "72.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-meg-ai-t-pcie5",
+    "brand": "MSI",
+    "model": "MEG Ai-T PCIE5",
+    "watt": 1600,
+    "efficiency": "80+ Titanium",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "687.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "evga-1000-gq",
+    "brand": "EVGA",
+    "model": "1000 GQ",
+    "watt": 1000,
+    "efficiency": "80+ Gold",
+    "modular": "Semi-Modular",
+    "type": "ATX",
+    "price_usd": "128.94 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-rm1200e",
+    "brand": "Corsair",
+    "model": "RM1200e",
+    "watt": 1200,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "199.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-rm750x-2018",
+    "brand": "Corsair",
+    "model": "RM750x (2018)",
+    "watt": 750,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "183.88 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "apevia-premier",
+    "brand": "Apevia",
+    "model": "Premier",
+    "watt": 650,
+    "efficiency": "80+ Gold",
+    "modular": "Semi-Modular",
+    "type": "ATX",
+    "price_usd": "54.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-rm1000x-shift",
+    "brand": "Corsair",
+    "model": "RM1000x SHIFT",
+    "watt": 1000,
+    "efficiency": "80+ Gold",
+    "modular": "Full / Side",
+    "type": "ATX",
+    "price_usd": "199.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "seasonic-prime-tx-1600-noctua-edition",
+    "brand": "SeaSonic",
+    "model": "PRIME TX-1600 Noctua Edition",
+    "watt": 1600,
+    "efficiency": "80+ Titanium",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "654.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-prime-ap-750g",
+    "brand": "Asus",
+    "model": "Prime AP-750G",
+    "watt": 750,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "119.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-rm850x-shift",
+    "brand": "Corsair",
+    "model": "RM850x SHIFT",
+    "watt": 850,
+    "efficiency": "80+ Gold",
+    "modular": "Full / Side",
+    "type": "ATX",
+    "price_usd": "179.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-rm1000x",
+    "brand": "Corsair",
+    "model": "RM1000x",
+    "watt": 1000,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "248.97 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asrock-steel-legend-sl-750g",
+    "brand": "ASRock",
+    "model": "Steel Legend SL-750G",
+    "watt": 750,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "89.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
   }
 ]

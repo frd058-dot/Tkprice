@@ -1162,7 +1162,7 @@
     "tdp_w": 125,
     "igpu": "Intel Graphics (4-Core)",
     "ram": "DDR5",
-    "box_image": null,
+    "box_image": "assets/cpu_boxes/intel-core-ultra-5-250k-plus.webp",
     "price_tr": "15.850 ₺",
     "price_usd": "329.00 $",
     "price_eur": "315.00 €",
@@ -1171,7 +1171,8 @@
       "USA",
       "EU",
       "TR"
-    ]
+    ],
+    "id": "intel-core-ultra-5-250k-plus"
   },
   {
     "id": "intel-core-ultra-5-250kf-plus",
@@ -3216,6 +3217,326 @@
     "igpu": null,
     "ram": "DDR4",
     "price_usd": "399.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "intel-core-i5-11600kf",
+    "brand": "Intel",
+    "model": "Core i5-11600KF",
+    "socket": "LGA1200",
+    "cores": 6,
+    "threads": 6,
+    "base_ghz": 3.9,
+    "boost_ghz": 4.9,
+    "tdp_w": 125,
+    "igpu": null,
+    "ram": "DDR4",
+    "price_usd": "169.89 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "intel-core-i3-10105",
+    "brand": "Intel",
+    "model": "Core i3-10105",
+    "socket": "LGA1200",
+    "cores": 4,
+    "threads": 4,
+    "base_ghz": 3.7,
+    "boost_ghz": 4.4,
+    "tdp_w": 65,
+    "igpu": "Intel UHD Graphics 630",
+    "ram": "DDR4",
+    "price_usd": "99.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "intel-core-i5-10600kf",
+    "brand": "Intel",
+    "model": "Core i5-10600KF",
+    "socket": "LGA1200",
+    "cores": 6,
+    "threads": 6,
+    "base_ghz": 4.1,
+    "boost_ghz": 4.8,
+    "tdp_w": 125,
+    "igpu": null,
+    "ram": "DDR4",
+    "price_usd": "236.92 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "intel-core-i5-10500",
+    "brand": "Intel",
+    "model": "Core i5-10500",
+    "socket": "LGA1200",
+    "cores": 6,
+    "threads": 6,
+    "base_ghz": 3.1,
+    "boost_ghz": 4.5,
+    "tdp_w": 65,
+    "igpu": "Intel UHD Graphics 630",
+    "ram": "DDR4",
+    "price_usd": "229.95 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "intel-core-i9-10980xe",
+    "brand": "Intel",
+    "model": "Core i9-10980XE",
+    "socket": "LGA1200",
+    "cores": 18,
+    "threads": 18,
+    "base_ghz": 3,
+    "boost_ghz": 4.8,
+    "tdp_w": 165,
+    "igpu": null,
+    "ram": "DDR4",
+    "price_usd": "1004.04 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "intel-core-i9-10900",
+    "brand": "Intel",
+    "model": "Core i9-10900",
+    "socket": "LGA1200",
+    "cores": 10,
+    "threads": 10,
+    "base_ghz": 2.8,
+    "boost_ghz": 5.2,
+    "tdp_w": 65,
+    "igpu": "Intel UHD Graphics 630",
+    "ram": "DDR4",
+    "price_usd": "390.77 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "intel-core-i9-10900x",
+    "brand": "Intel",
+    "model": "Core i9-10900X",
+    "socket": "LGA1200",
+    "cores": 10,
+    "threads": 10,
+    "base_ghz": 3.7,
+    "boost_ghz": 4.7,
+    "tdp_w": 165,
+    "igpu": null,
+    "ram": "DDR4",
+    "price_usd": "479.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "intel-core-i5-11600",
+    "brand": "Intel",
+    "model": "Core i5-11600",
+    "socket": "LGA1200",
+    "cores": 6,
+    "threads": 6,
+    "base_ghz": 2.8,
+    "boost_ghz": 4.8,
+    "tdp_w": 65,
+    "igpu": "Intel UHD Graphics 750",
+    "ram": "DDR4",
+    "price_usd": "140.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "intel-core-i5-11500",
+    "brand": "Intel",
+    "model": "Core i5-11500",
+    "socket": "LGA1200",
+    "cores": 6,
+    "threads": 6,
+    "base_ghz": 2.7,
+    "boost_ghz": 4.6,
+    "tdp_w": 65,
+    "igpu": "Intel UHD Graphics 750",
+    "ram": "DDR4",
+    "price_usd": "160.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "intel-core-i9-11900f",
+    "brand": "Intel",
+    "model": "Core i9-11900F",
+    "socket": "LGA1200",
+    "cores": 8,
+    "threads": 8,
+    "base_ghz": 2.5,
+    "boost_ghz": 5.2,
+    "tdp_w": 65,
+    "igpu": null,
+    "ram": "DDR4",
+    "price_usd": "329.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "intel-core-i5-10600",
+    "brand": "Intel",
+    "model": "Core i5-10600",
+    "socket": "LGA1200",
+    "cores": 6,
+    "threads": 6,
+    "base_ghz": 3.3,
+    "boost_ghz": 4.8,
+    "tdp_w": 65,
+    "igpu": "Intel UHD Graphics 630",
+    "ram": "DDR4",
+    "price_usd": "529.95 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "intel-core-i9-10920x",
+    "brand": "Intel",
+    "model": "Core i9-10920X",
+    "socket": "LGA1200",
+    "cores": 12,
+    "threads": 12,
+    "base_ghz": 3.5,
+    "boost_ghz": 4.8,
+    "tdp_w": 165,
+    "igpu": null,
+    "ram": "DDR4",
+    "price_usd": "769.87 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "intel-core-i9-11900",
+    "brand": "Intel",
+    "model": "Core i9-11900",
+    "socket": "LGA1200",
+    "cores": 8,
+    "threads": 8,
+    "base_ghz": 2.5,
+    "boost_ghz": 5.2,
+    "tdp_w": 65,
+    "igpu": "Intel UHD Graphics 750",
+    "ram": "DDR4",
+    "price_usd": "390.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "intel-core-i9-10940x",
+    "brand": "Intel",
+    "model": "Core i9-10940X",
+    "socket": "LGA1200",
+    "cores": 14,
+    "threads": 14,
+    "base_ghz": 3.3,
+    "boost_ghz": 4.8,
+    "tdp_w": 165,
+    "igpu": null,
+    "ram": "DDR4",
+    "price_usd": "699.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "intel-core-i7-10700k-avengers-collector-s-edition",
+    "brand": "Intel",
+    "model": "Core i7-10700K Avengers Collector's Edition",
+    "socket": "LGA1200",
+    "cores": 8,
+    "threads": 8,
+    "base_ghz": 3.8,
+    "boost_ghz": 5.1,
+    "tdp_w": 125,
+    "igpu": "Intel UHD Graphics 630",
+    "ram": "DDR4",
+    "price_usd": "741.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "intel-core-i3-10320",
+    "brand": "Intel",
+    "model": "Core i3-10320",
+    "socket": "LGA1200",
+    "cores": 4,
+    "threads": 4,
+    "base_ghz": 3.8,
+    "boost_ghz": 4.6,
+    "tdp_w": 65,
+    "igpu": "Intel UHD Graphics 630",
+    "ram": "DDR4",
+    "price_usd": "120.00 $",
     "regions": [
       "USA",
       "EU",
