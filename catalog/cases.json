@@ -1,0 +1,2596 @@
+[
+  {
+    "id": "nzxt_h5_flow_black",
+    "brand": "NZXT",
+    "model": "H5 Flow Black",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 365,
+    "max_cpu_cooler_height_mm": 165,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": false,
+    "color": "Black",
+    "price_tr": "3.899 ₺",
+    "price_usd": "109.00 $",
+    "price_eur": "119.00 €",
+    "segment": "Mainstream Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "nzxt_h6_flow_white",
+    "brand": "NZXT",
+    "model": "H6 Flow Dual Chamber",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 365,
+    "max_cpu_cooler_height_mm": 163,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": false,
+    "color": "White",
+    "price_tr": "4.699 ₺",
+    "price_usd": "129.00 $",
+    "price_eur": "139.00 €",
+    "segment": "High-End Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "nzxt_h7_flow_white",
+    "brand": "NZXT",
+    "model": "H7 Flow White",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "E-ATX",
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 400,
+    "max_cpu_cooler_height_mm": 185,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": false,
+    "color": "White",
+    "price_tr": "5.499 ₺",
+    "price_usd": "149.00 $",
+    "price_eur": "159.00 €",
+    "segment": "High-End Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "nzxt_h9_elite_white",
+    "brand": "NZXT",
+    "model": "H9 Elite White",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 435,
+    "max_cpu_cooler_height_mm": 165,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": true,
+    "color": "White",
+    "price_tr": "9.299 ₺",
+    "price_usd": "239.00 $",
+    "price_eur": "259.00 €",
+    "segment": "Premium Enthusiast",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "corsair_4000d_airflow_black",
+    "brand": "Corsair",
+    "model": "4000D Airflow",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 360,
+    "max_cpu_cooler_height_mm": 170,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": false,
+    "color": "Black",
+    "price_tr": "3.999 ₺",
+    "price_usd": "104.00 $",
+    "price_eur": "114.00 €",
+    "segment": "Mainstream Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "corsair_icue_5000x_rgb",
+    "brand": "Corsair",
+    "model": "iCUE 5000X RGB",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 400,
+    "max_cpu_cooler_height_mm": 170,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "7.499 ₺",
+    "price_usd": "214.00 $",
+    "price_eur": "229.00 €",
+    "segment": "High-End Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "corsair_7000d_airflow",
+    "brand": "Corsair",
+    "model": "7000D Airflow",
+    "case_type": "Full Tower",
+    "mb_support": [
+      "E-ATX",
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 450,
+    "max_cpu_cooler_height_mm": 190,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360",
+      "420",
+      "480"
+    ],
+    "has_rgb": false,
+    "color": "Black",
+    "price_tr": "11.200 ₺",
+    "price_usd": "329.00 $",
+    "price_eur": "349.00 €",
+    "segment": "Premium Enthusiast",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "corsair_2500d_airflow",
+    "brand": "Corsair",
+    "model": "2500D Airflow mATX",
+    "case_type": "Mini Tower",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 400,
+    "max_cpu_cooler_height_mm": 180,
+    "radiator_support": [
+      "120",
+      "240",
+      "360"
+    ],
+    "has_rgb": false,
+    "color": "Black",
+    "price_tr": "4.899 ₺",
+    "price_usd": "159.00 $",
+    "price_eur": "169.00 €",
+    "segment": "Compact Performance",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "lian_li_o11_dynamic_evo",
+    "brand": "Lian Li",
+    "model": "PC-O11 Dynamic EVO",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "E-ATX",
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 422,
+    "max_cpu_cooler_height_mm": 167,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": false,
+    "color": "Black",
+    "price_tr": "6.200 ₺",
+    "price_usd": "169.00 $",
+    "price_eur": "179.00 €",
+    "segment": "Premium Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "lian_li_lancool_iii_rgb",
+    "brand": "Lian Li",
+    "model": "Lancool III RGB",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "E-ATX",
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 435,
+    "max_cpu_cooler_height_mm": 187,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360",
+      "420"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "5.900 ₺",
+    "price_usd": "159.00 $",
+    "price_eur": "169.00 €",
+    "segment": "High-End Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "lian_li_o11_vision",
+    "brand": "Lian Li",
+    "model": "O11 Vision Chrome",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "E-ATX",
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 455,
+    "max_cpu_cooler_height_mm": 167,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": false,
+    "color": "Chrome",
+    "price_tr": "7.100 ₺",
+    "price_usd": "179.00 $",
+    "price_eur": "189.00 €",
+    "segment": "Showcase Enthusiast",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "asus_rog_strix_helios",
+    "brand": "ASUS",
+    "model": "ROG Strix Helios",
+    "case_type": "Full Tower",
+    "mb_support": [
+      "E-ATX",
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 450,
+    "max_cpu_cooler_height_mm": 190,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360",
+      "420"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "12.800 ₺",
+    "price_usd": "349.00 $",
+    "price_eur": "369.00 €",
+    "segment": "Premium Enthusiast",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "asus_tuf_gaming_gt502",
+    "brand": "ASUS",
+    "model": "TUF Gaming GT502",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 400,
+    "max_cpu_cooler_height_mm": 163,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": false,
+    "color": "Black",
+    "price_tr": "6.199 ₺",
+    "price_usd": "169.00 $",
+    "price_eur": "179.00 €",
+    "segment": "Premium Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "msi_mpg_gungnir_110r",
+    "brand": "MSI",
+    "model": "MPG GUNGNIR 110R",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 340,
+    "max_cpu_cooler_height_mm": 170,
+    "radiator_support": [
+      "120",
+      "240"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "4.299 ₺",
+    "price_usd": "119.00 $",
+    "price_eur": "129.00 €",
+    "segment": "Mainstream Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "msi_mag_forge_100r",
+    "brand": "MSI",
+    "model": "MAG FORGE 100R",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 330,
+    "max_cpu_cooler_height_mm": 160,
+    "radiator_support": [
+      "120",
+      "240"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "2.499 ₺",
+    "price_usd": "79.00 $",
+    "price_eur": "89.00 €",
+    "segment": "Budget Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "msi_mag_forge_320r_rgb",
+    "brand": "MSI",
+    "model": "MAG FORGE 320R Airflow",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 390,
+    "max_cpu_cooler_height_mm": 160,
+    "radiator_support": [
+      "120",
+      "240",
+      "360"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "3.199 ₺",
+    "price_usd": "99.00 $",
+    "price_eur": "109.00 €",
+    "segment": "Mainstream Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "cooler_master_td500_mesh_v2",
+    "brand": "Cooler Master",
+    "model": "MasterBox TD500 Mesh V2",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "E-ATX",
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 410,
+    "max_cpu_cooler_height_mm": 165,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "4.499 ₺",
+    "price_usd": "109.00 $",
+    "price_eur": "119.00 €",
+    "segment": "Mainstream Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "cooler_master_haf_700_evo",
+    "brand": "Cooler Master",
+    "model": "HAF 700 EVO",
+    "case_type": "Full Tower",
+    "mb_support": [
+      "E-ATX",
+      "ATX",
+      "M-ATX",
+      "ITX",
+      "SSI-CEB",
+      "SSI-EEB"
+    ],
+    "max_gpu_length_mm": 490,
+    "max_cpu_cooler_height_mm": 166,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360",
+      "420",
+      "480"
+    ],
+    "has_rgb": true,
+    "color": "Titanium",
+    "price_tr": "18.500 ₺",
+    "price_usd": "549.00 $",
+    "price_eur": "579.00 €",
+    "segment": "Ultimate Enthusiast",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "fractal_design_north_charcoal",
+    "brand": "Fractal Design",
+    "model": "North Charcoal Black",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 355,
+    "max_cpu_cooler_height_mm": 170,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": false,
+    "color": "Black",
+    "price_tr": "5.199 ₺",
+    "price_usd": "139.00 $",
+    "price_eur": "149.00 €",
+    "segment": "Premium Design",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "fractal_design_meshify_2_compact",
+    "brand": "Fractal Design",
+    "model": "Meshify 2 Compact",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 341,
+    "max_cpu_cooler_height_mm": 169,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": false,
+    "color": "Black",
+    "price_tr": "4.299 ₺",
+    "price_usd": "124.00 $",
+    "price_eur": "134.00 €",
+    "segment": "High-End Compact",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "bequiet_pure_base_500dx_black",
+    "brand": "be quiet!",
+    "model": "Pure Base 500DX Black",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 369,
+    "max_cpu_cooler_height_mm": 190,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "3.799 ₺",
+    "price_usd": "109.00 $",
+    "price_eur": "119.00 €",
+    "segment": "Silent Performance",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "bequiet_dark_base_pro_901",
+    "brand": "be quiet!",
+    "model": "Dark Base Pro 901",
+    "case_type": "Full Tower",
+    "mb_support": [
+      "E-ATX",
+      "XL-ATX",
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 495,
+    "max_cpu_cooler_height_mm": 190,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360",
+      "420"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "11.900 ₺",
+    "price_usd": "299.00 $",
+    "price_eur": "319.00 €",
+    "segment": "Premium Silent",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "thermaltake_ceres_500_tg_argb",
+    "brand": "Thermaltake",
+    "model": "Ceres 500 TG ARGB",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "E-ATX",
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 425,
+    "max_cpu_cooler_height_mm": 185,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360",
+      "420"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "5.800 ₺",
+    "price_usd": "169.00 $",
+    "price_eur": "179.00 €",
+    "segment": "High-End Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "thermaltake_the_tower_200",
+    "brand": "Thermaltake",
+    "model": "The Tower 200 Black",
+    "case_type": "Mini ITX Tower",
+    "mb_support": [
+      "ITX"
+    ],
+    "max_gpu_length_mm": 380,
+    "max_cpu_cooler_height_mm": 200,
+    "radiator_support": [
+      "120",
+      "240",
+      "280"
+    ],
+    "has_rgb": false,
+    "color": "Black",
+    "price_tr": "4.200 ₺",
+    "price_usd": "129.00 $",
+    "price_eur": "139.00 €",
+    "segment": "SFF Performance",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "phanteks_nv7_black",
+    "brand": "Phanteks",
+    "model": "NV7 Black",
+    "case_type": "Full Tower",
+    "mb_support": [
+      "E-ATX",
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 450,
+    "max_cpu_cooler_height_mm": 185,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "8.500 ₺",
+    "price_usd": "219.00 $",
+    "price_eur": "239.00 €",
+    "segment": "Showcase Enthusiast",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "phanteks_eclipse_g360a",
+    "brand": "Phanteks",
+    "model": "Eclipse G360A",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "E-ATX",
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 400,
+    "max_cpu_cooler_height_mm": 162,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "3.600 ₺",
+    "price_usd": "99.00 $",
+    "price_eur": "109.00 €",
+    "segment": "Mainstream Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "deepcool_ch560_digital",
+    "brand": "DeepCool",
+    "model": "CH560 Digital",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "E-ATX",
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 380,
+    "max_cpu_cooler_height_mm": 175,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "4.100 ₺",
+    "price_usd": "109.00 $",
+    "price_eur": "119.00 €",
+    "segment": "High-End Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "deepcool_matrexx_40_3fs",
+    "brand": "DeepCool",
+    "model": "Matrexx 40 3FS",
+    "case_type": "Mini Tower",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 320,
+    "max_cpu_cooler_height_mm": 165,
+    "radiator_support": [
+      "120",
+      "240",
+      "280"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "1.800 ₺",
+    "price_usd": "59.00 $",
+    "price_eur": "69.00 €",
+    "segment": "Budget Compact",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "hyte_y60_black",
+    "brand": "Hyte",
+    "model": "Y60 Modern Aesthetic",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "E-ATX",
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 375,
+    "max_cpu_cooler_height_mm": 160,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": false,
+    "color": "Black",
+    "price_tr": "7.900 ₺",
+    "price_usd": "199.00 $",
+    "price_eur": "219.00 €",
+    "segment": "Showcase Enthusiast",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "bitfenix_nova_mesh_m_argb",
+    "brand": "BitFenix",
+    "model": "Nova Mesh M ARGB",
+    "case_type": "Mini Tower",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 345,
+    "max_cpu_cooler_height_mm": 160,
+    "radiator_support": [
+      "120",
+      "240",
+      "280"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "1.950 ₺",
+    "price_usd": "65.00 $",
+    "price_eur": "75.00 €",
+    "segment": "Budget Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "gamdias_talos_e3_mesh",
+    "brand": "Gamdias",
+    "model": "Talos E3 Mesh",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 300,
+    "max_cpu_cooler_height_mm": 150,
+    "radiator_support": [
+      "120",
+      "240",
+      "360"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "1.750 ₺",
+    "price_usd": "55.00 $",
+    "price_eur": "65.00 €",
+    "segment": "Budget Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "gigabyte_c301_glass",
+    "brand": "Gigabyte",
+    "model": "C301 Glass Black",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "E-ATX",
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 400,
+    "max_cpu_cooler_height_mm": 170,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "3.800 ₺",
+    "price_usd": "99.00 $",
+    "price_eur": "109.00 €",
+    "segment": "Mainstream Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "antec_df700_flux",
+    "brand": "Antec",
+    "model": "DF700 FLUX",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 405,
+    "max_cpu_cooler_height_mm": 175,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "3.400 ₺",
+    "price_usd": "89.00 $",
+    "price_eur": "99.00 €",
+    "segment": "High-Airflow Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "xpg_invader_black",
+    "brand": "XPG",
+    "model": "Invader Mid Tower",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 400,
+    "max_cpu_cooler_height_mm": 170,
+    "radiator_support": [
+      "120",
+      "240",
+      "360"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "2.900 ₺",
+    "price_usd": "79.00 $",
+    "price_eur": "89.00 €",
+    "segment": "Mainstream Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "montech_sky_two_black",
+    "brand": "Montech",
+    "model": "Sky Two Black",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 400,
+    "max_cpu_cooler_height_mm": 168,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "3.900 ₺",
+    "price_usd": "109.00 $",
+    "price_eur": "119.00 €",
+    "segment": "Premium Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "montech_air_903_max",
+    "brand": "Montech",
+    "model": "Air 903 Max",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "E-ATX",
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 400,
+    "max_cpu_cooler_height_mm": 180,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "2.800 ₺",
+    "price_usd": "75.00 $",
+    "price_eur": "85.00 €",
+    "segment": "Budget Airflow",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "sharkoon_tg7_rgb",
+    "brand": "Sharkoon",
+    "model": "TG7 M RGB",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "E-ATX",
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 380,
+    "max_cpu_cooler_height_mm": 172,
+    "radiator_support": [
+      "120",
+      "240",
+      "360"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "3.200 ₺",
+    "price_usd": "89.00 $",
+    "price_eur": "99.00 €",
+    "segment": "Mainstream Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "zalman_z10_plus",
+    "brand": "Zalman",
+    "model": "Z10 Plus High Airflow",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 395,
+    "max_cpu_cooler_height_mm": 173,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "3.500 ₺",
+    "price_usd": "95.00 $",
+    "price_eur": "105.00 €",
+    "segment": "High-Airflow Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "cougar_mx410_mesh_g_rgb",
+    "brand": "Cougar",
+    "model": "MX410 Mesh-G RGB",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 300,
+    "max_cpu_cooler_height_mm": 165,
+    "radiator_support": [
+      "120",
+      "240"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "1.900 ₺",
+    "price_usd": "65.00 $",
+    "price_eur": "75.00 €",
+    "segment": "Budget Compact",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "cougar_conquer_2",
+    "brand": "Cougar",
+    "model": "Conquer 2 Ultimate Gaming",
+    "case_type": "Full Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 400,
+    "max_cpu_cooler_height_mm": 150,
+    "radiator_support": [
+      "120",
+      "240",
+      "360"
+    ],
+    "has_rgb": true,
+    "color": "Orange/Black",
+    "price_tr": "10.500 ₺",
+    "price_usd": "289.00 $",
+    "price_eur": "309.00 €",
+    "segment": "Unique Showcase",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "silverstone_fara_r1_pro",
+    "brand": "SilverStone",
+    "model": "Fara R1 Pro V2",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 340,
+    "max_cpu_cooler_height_mm": 161,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "2.800 ₺",
+    "price_usd": "85.00 $",
+    "price_eur": "95.00 €",
+    "segment": "Mainstream Airflow",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "raijintek_ponos_ms_v2",
+    "brand": "Raijintek",
+    "model": "Ponos MS V2 Black",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "E-ATX",
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 390,
+    "max_cpu_cooler_height_mm": 165,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "2.600 ₺",
+    "price_usd": "75.00 $",
+    "price_eur": "85.00 €",
+    "segment": "Budget High-End",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "inwin_303_black",
+    "brand": "InWin",
+    "model": "303 Black",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 350,
+    "max_cpu_cooler_height_mm": 160,
+    "radiator_support": [
+      "120",
+      "240",
+      "360"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "4.500 ₺",
+    "price_usd": "119.00 $",
+    "price_eur": "129.00 €",
+    "segment": "Premium Design",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "darkflash_dlx21_mesh",
+    "brand": "DarkFlash",
+    "model": "DLX21 Mesh Luxury Black",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "E-ATX",
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 400,
+    "max_cpu_cooler_height_mm": 180,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": false,
+    "color": "Black",
+    "price_tr": "3.100 ₺",
+    "price_usd": "95.00 $",
+    "price_eur": "105.00 €",
+    "segment": "Mainstream Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "gamepower_warcry_argb",
+    "brand": "GamePower",
+    "model": "Warcry 6-Fan ARGB",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 390,
+    "max_cpu_cooler_height_mm": 160,
+    "radiator_support": [
+      "120",
+      "240",
+      "360"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "3.500 ₺",
+    "price_usd": "99.00 $",
+    "price_eur": "109.00 €",
+    "segment": "Budget Showcase",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "gamepower_horizon_rgb",
+    "brand": "GamePower",
+    "model": "Horizon Gaming Case",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 350,
+    "max_cpu_cooler_height_mm": 165,
+    "radiator_support": [
+      "120",
+      "240"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "2.200 ₺",
+    "price_usd": "69.00 $",
+    "price_eur": "79.00 €",
+    "segment": "Budget Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "rampage_x_core_argb",
+    "brand": "Rampage",
+    "model": "X-Core ARGB 4-Fan",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 320,
+    "max_cpu_cooler_height_mm": 160,
+    "radiator_support": [
+      "120",
+      "240"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "1.850 ₺",
+    "price_usd": "59.00 $",
+    "price_eur": "69.00 €",
+    "segment": "Budget Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "rampage_sailor_black",
+    "brand": "Rampage",
+    "model": "Sailor Tempered Glass",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 330,
+    "max_cpu_cooler_height_mm": 160,
+    "radiator_support": [
+      "120",
+      "240"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "1.700 ₺",
+    "price_usd": "55.00 $",
+    "price_eur": "65.00 €",
+    "segment": "Budget Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "gamebooster_gb_g2102b",
+    "brand": "GameBooster",
+    "model": "GB-G2102B ARGB",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 310,
+    "max_cpu_cooler_height_mm": 160,
+    "radiator_support": [
+      "120",
+      "240"
+    ],
+    "has_rgb": true,
+    "color": "Black",
+    "price_tr": "1.650 ₺",
+    "price_usd": "49.00 $",
+    "price_eur": "59.00 €",
+    "segment": "Budget Gaming",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "jonsbo_d41_mesh_black",
+    "brand": "Jonsbo",
+    "model": "D41 Mesh Screen Edition",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 400,
+    "max_cpu_cooler_height_mm": 168,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360"
+    ],
+    "has_rgb": false,
+    "color": "Black",
+    "price_tr": "4.200 ₺",
+    "price_usd": "119.00 $",
+    "price_eur": "129.00 €",
+    "segment": "Premium Design",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "phanteks_enthoo_pro_2",
+    "brand": "Phanteks",
+    "model": "Enthoo Pro 2",
+    "case_type": "Full Tower",
+    "mb_support": [
+      "E-ATX",
+      "ATX",
+      "M-ATX",
+      "ITX",
+      "SSI-EEB"
+    ],
+    "max_gpu_length_mm": 503,
+    "max_cpu_cooler_height_mm": 195,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360",
+      "420",
+      "480"
+    ],
+    "has_rgb": false,
+    "color": "Black",
+    "price_tr": "6.800 ₺",
+    "price_usd": "189.00 $",
+    "price_eur": "209.00 €",
+    "segment": "Premium Workstation",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "fractal_design_meshify_2",
+    "brand": "Fractal Design",
+    "model": "Meshify 2 Black",
+    "case_type": "Mid Tower",
+    "mb_support": [
+      "E-ATX",
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 450,
+    "max_cpu_cooler_height_mm": 185,
+    "radiator_support": [
+      "120",
+      "240",
+      "280",
+      "360",
+      "420"
+    ],
+    "has_rgb": false,
+    "color": "Black",
+    "price_tr": "6.500 ₺",
+    "price_usd": "169.00 $",
+    "price_eur": "189.00 €",
+    "segment": "High-End Airflow",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "cooler_master_q300l",
+    "brand": "Cooler Master",
+    "model": "MasterBox Q300L",
+    "case_type": "Mini Tower",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 360,
+    "max_cpu_cooler_height_mm": 159,
+    "radiator_support": [
+      "120",
+      "240"
+    ],
+    "has_rgb": false,
+    "color": "Black",
+    "price_tr": "1.900 ₺",
+    "price_usd": "59.00 $",
+    "price_eur": "69.00 €",
+    "segment": "Budget Compact",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "cooler_master_nr200p_black",
+    "brand": "Cooler Master",
+    "model": "MasterBox NR200P Black",
+    "case_type": "Mini-ITX",
+    "mb_support": [
+      "ITX"
+    ],
+    "max_gpu_length_mm": 330,
+    "max_cpu_cooler_height_mm": 155,
+    "radiator_support": [
+      "120",
+      "240",
+      "280"
+    ],
+    "has_rgb": false,
+    "color": "Black",
+    "price_tr": "3.800 ₺",
+    "price_usd": "119.00 $",
+    "price_eur": "129.00 €",
+    "segment": "SFF Performance",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "antec_flux_pro_noctua_edition",
+    "brand": "Antec",
+    "model": "FLUX Pro Noctua Edition",
+    "case_type": "Full Tower",
+    "mb_support": [
+      "E-ATX",
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "max_gpu_length_mm": 455,
+    "max_cpu_cooler_height_mm": 190,
+    "radiator_support": [
+      "120",
+      "140",
+      "240",
+      "280",
+      "360",
+      "420"
+    ],
+    "has_rgb": false,
+    "color": "Black/Noctua Brown",
+    "price_tr": "9.500 ₺",
+    "price_usd": "269.00 $",
+    "price_eur": "289.00 €",
+    "segment": "Premium Enthusiast",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ]
+  },
+  {
+    "id": "montech-xr",
+    "brand": "Montech",
+    "model": "XR",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "83.59 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "phanteks-xt-pro",
+    "brand": "Phanteks",
+    "model": "XT PRO",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "67.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "nzxt-h5-flow-2024",
+    "brand": "NZXT",
+    "model": "H5 Flow (2024)",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "84.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-3500x-argb",
+    "brand": "Corsair",
+    "model": "3500X ARGB",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "White",
+    "price_usd": "115.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lian-li-lancool-207",
+    "brand": "Lian Li",
+    "model": "Lancool 207",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Blue",
+    "price_usd": "81.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "nzxt-h9-flow-2023",
+    "brand": "NZXT",
+    "model": "H9 Flow (2023)",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "119.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lian-li-o11-vision-compact",
+    "brand": "Lian Li",
+    "model": "O11 VISION COMPACT",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "White",
+    "price_usd": "124.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "montech-air-100-argb",
+    "brand": "Montech",
+    "model": "AIR 100 ARGB",
+    "case_type": "MicroATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "69.90 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lian-li-a3-matx",
+    "brand": "Lian Li",
+    "model": "A3-mATX",
+    "case_type": "MicroATX Mini Tower",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "72.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "fractal-design-north",
+    "brand": "Fractal Design",
+    "model": "North",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "139.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "hyte-y70-touch-infinite",
+    "brand": "HYTE",
+    "model": "Y70 Touch Infinite",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "White",
+    "price_usd": "439.95 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "fractal-design-north-xl",
+    "brand": "Fractal Design",
+    "model": "North XL",
+    "case_type": "ATX Full Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "179.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "phanteks-xt-pro-ultra",
+    "brand": "Phanteks",
+    "model": "XT PRO ULTRA",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "80.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lian-li-o11d-evo-rgb",
+    "brand": "Lian Li",
+    "model": "O11D EVO RGB",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "159.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "nzxt-h6-flow",
+    "brand": "NZXT",
+    "model": "H6 Flow",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "109.97 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "montech-air-903-base",
+    "brand": "Montech",
+    "model": "AIR 903 BASE",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "64.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-frame-4000d-rs-argb",
+    "brand": "Corsair",
+    "model": "FRAME 4000D RS ARGB",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "104.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "nzxt-h3-flow",
+    "brand": "NZXT",
+    "model": "H3 Flow",
+    "case_type": "MicroATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "69.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "fractal-design-terra",
+    "brand": "Fractal Design",
+    "model": "Terra",
+    "case_type": "Mini ITX Desktop",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black / Brown",
+    "price_usd": "179.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "antec-c5-argb",
+    "brand": "Antec",
+    "model": "C5 ARGB",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "114.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "fractal-design-pop-xl-air",
+    "brand": "Fractal Design",
+    "model": "Pop XL Air",
+    "case_type": "ATX Full Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "119.97 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lian-li-lancool-217",
+    "brand": "Lian Li",
+    "model": "LANCOOL 217",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black / Brown",
+    "price_usd": "127.50 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lian-li-o11-dynamic-evo-xl",
+    "brand": "Lian Li",
+    "model": "O11 Dynamic EVO XL",
+    "case_type": "ATX Full Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "254.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "montech-king-95-pro",
+    "brand": "Montech",
+    "model": "KING 95 PRO",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "148.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "fractal-design-meshify-c",
+    "brand": "Fractal Design",
+    "model": "Meshify C",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "109.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "cooler-master-masterbox-nr200",
+    "brand": "Cooler Master",
+    "model": "MasterBox NR200",
+    "case_type": "Mini ITX Desktop",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "67.29 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "okinos-aqua-3",
+    "brand": "Okinos",
+    "model": "Aqua 3",
+    "case_type": "MicroATX Mini Tower",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "64.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lian-li-lancool-216-rgb",
+    "brand": "Lian Li",
+    "model": "LANCOOL 216 RGB",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "102.97 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "hyte-y70",
+    "brand": "HYTE",
+    "model": "Y70",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "White",
+    "price_usd": "219.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "fractal-design-pop-air",
+    "brand": "Fractal Design",
+    "model": "Pop Air",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "79.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "nzxt-h7-flow-2024",
+    "brand": "NZXT",
+    "model": "H7 Flow (2024)",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "129.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "musetex-y6",
+    "brand": "MUSETEX",
+    "model": "Y6",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "White",
+    "price_usd": "85.48 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-3000d-airflow",
+    "brand": "Corsair",
+    "model": "3000D AIRFLOW",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "94.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lian-li-o11-vision",
+    "brand": "Lian Li",
+    "model": "O11 Vision",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "142.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "montech-x3-mesh",
+    "brand": "Montech",
+    "model": "X3 Mesh",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "54.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "cooler-master-elite-301-lite",
+    "brand": "Cooler Master",
+    "model": "Elite 301 Lite",
+    "case_type": "MicroATX Mini Tower",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "64.94 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-frame-4000d",
+    "brand": "Corsair",
+    "model": "FRAME 4000D",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "104.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "nzxt-h6-flow-rgb",
+    "brand": "NZXT",
+    "model": "H6 Flow RGB",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "White",
+    "price_usd": "129.97 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-prime-ap201",
+    "brand": "Asus",
+    "model": "Prime AP201",
+    "case_type": "MicroATX Mini Tower",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "89.97 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "montech-xr-wood",
+    "brand": "Montech",
+    "model": "XR Wood",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black / Brown",
+    "price_usd": "79.90 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "montech-x5m",
+    "brand": "Montech",
+    "model": "X5M",
+    "case_type": "MicroATX Mini Tower",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "56.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "antec-c8",
+    "brand": "Antec",
+    "model": "C8",
+    "case_type": "ATX Full Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "99.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "thermaltake-versa-h18",
+    "brand": "Thermaltake",
+    "model": "Versa H18",
+    "case_type": "MicroATX Mini Tower",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "118.50 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "silverstone-alta-f2",
+    "brand": "Silverstone",
+    "model": "ALTA F2",
+    "case_type": "ATX Full Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "1062.27 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-5000d-airflow",
+    "brand": "Corsair",
+    "model": "5000D AIRFLOW",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "174.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "fractal-design-ridge-pcie-4-0",
+    "brand": "Fractal Design",
+    "model": "Ridge PCIe 4.0",
+    "case_type": "Mini ITX Tower",
+    "mb_support": [
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "129.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-3500x",
+    "brand": "Corsair",
+    "model": "3500X",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "99.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "nzxt-h9-elite",
+    "brand": "NZXT",
+    "model": "H9 Elite",
+    "case_type": "ATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "White",
+    "price_usd": "169.97 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "zalman-t3-plus",
+    "brand": "Zalman",
+    "model": "T3 PLUS",
+    "case_type": "MicroATX Mid Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black",
+    "price_usd": "39.50 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "antec-flux-pro",
+    "brand": "Antec",
+    "model": "FLUX PRO",
+    "case_type": "ATX Full Tower",
+    "mb_support": [
+      "ATX",
+      "M-ATX",
+      "ITX"
+    ],
+    "color": "Black / Brown",
+    "price_usd": "164.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  }
+]

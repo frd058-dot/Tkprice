@@ -1,0 +1,864 @@
+[
+  {
+    "id": "samsung_odyssey_g5",
+    "brand": "Samsung",
+    "model": "Odyssey G5",
+    "resolution": "2560x1440",
+    "hz": 144,
+    "inch": 27.0,
+    "panel": "VA",
+    "sync": "FreeSync Premium"
+  },
+  {
+    "id": "lg_ultragear_24gn600",
+    "brand": "LG",
+    "model": "UltraGear 24GN600-B",
+    "resolution": "1920x1080",
+    "hz": 144,
+    "inch": 23.8,
+    "panel": "IPS",
+    "sync": "FreeSync Premium"
+  },
+  {
+    "id": "asus_tuf_vg27aq",
+    "brand": "ASUS",
+    "model": "TUF Gaming VG27AQ",
+    "resolution": "2560x1440",
+    "hz": 165,
+    "inch": 27.0,
+    "panel": "IPS",
+    "sync": "G-Sync Compatible",
+    "price_usd": "249.00 $"
+  },
+  {
+    "id": "dell_u2723qe",
+    "brand": "Dell",
+    "model": "UltraSharp U2723QE",
+    "resolution": "3840x2160",
+    "hz": 60,
+    "inch": 27.0,
+    "panel": "IPS Black",
+    "sync": "None"
+  },
+  {
+    "id": "msi_mag274qrf_qd",
+    "brand": "MSI",
+    "model": "Optix MAG274QRF-QD",
+    "resolution": "2560x1440",
+    "hz": 165,
+    "inch": 27.0,
+    "panel": "Rapid IPS",
+    "sync": "G-Sync Compatible",
+    "price_usd": "369.00 $"
+  },
+  {
+    "id": "viewsonic_vx2476",
+    "brand": "ViewSonic",
+    "model": "VX2476-SMH",
+    "resolution": "1920x1080",
+    "hz": 75,
+    "inch": 23.8,
+    "panel": "IPS",
+    "sync": "None"
+  },
+  {
+    "id": "koorui-24e3",
+    "brand": "KOORUI",
+    "model": "24E3",
+    "resolution": "1920x1080",
+    "hz": 165,
+    "inch": 24.0,
+    "panel": "IPS",
+    "price_usd": "109.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lg-65ep5g-b",
+    "brand": "LG",
+    "model": "65EP5G-B",
+    "resolution": "3840x2160",
+    "hz": 120,
+    "inch": 65.0,
+    "panel": "OLED",
+    "price_usd": "9333.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-mag-275qf",
+    "brand": "MSI",
+    "model": "MAG 275QF",
+    "resolution": "2560x1440",
+    "hz": 180,
+    "inch": 27.0,
+    "panel": "IPS",
+    "price_usd": "199.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-rog-swift-oled-pg32ucdm",
+    "brand": "Asus",
+    "model": "ROG Swift OLED PG32UCDM",
+    "resolution": "3840x2160",
+    "hz": 240,
+    "inch": 31.5,
+    "panel": "QD-OLED",
+    "price_usd": "1199.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "acer-acer-nitro-xv272u-w2bmiiprx",
+    "brand": "Acer",
+    "model": "Acer Nitro XV272U W2bmiiprx",
+    "resolution": "2560x1440",
+    "hz": 240,
+    "inch": 27.0,
+    "panel": "IPS",
+    "price_usd": "219.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lg-24mr400-b",
+    "brand": "LG",
+    "model": "24MR400-B",
+    "resolution": "1920x1080",
+    "hz": 100,
+    "inch": 23.8,
+    "panel": "IPS",
+    "price_usd": "96.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-g255f",
+    "brand": "MSI",
+    "model": "G255F",
+    "resolution": "1920x1080",
+    "hz": 180,
+    "inch": 24.5,
+    "panel": "IPS",
+    "price_usd": "119.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-tuf-gaming-vg27aqa1a",
+    "brand": "Asus",
+    "model": "TUF Gaming VG27AQA1A",
+    "resolution": "2560x1440",
+    "hz": 170,
+    "inch": 27.0,
+    "panel": "VA",
+    "price_usd": "259.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-rog-swift-oled-pg27aqdp",
+    "brand": "Asus",
+    "model": "ROG Swift OLED PG27AQDP",
+    "resolution": "2560x1440",
+    "hz": 480,
+    "inch": 26.5,
+    "panel": "OLED",
+    "price_usd": "921.12 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "samsung-odyssey-neo-g95nc",
+    "brand": "Samsung",
+    "model": "Odyssey Neo G95NC",
+    "resolution": "7680x2160",
+    "hz": 240,
+    "inch": 57.0,
+    "panel": "VA",
+    "price_usd": "1599.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "aoc-c27g2z",
+    "brand": "AOC",
+    "model": "C27G2Z",
+    "resolution": "1920x1080",
+    "hz": 240,
+    "inch": 27.0,
+    "panel": "VA",
+    "price_usd": "149.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-tuf-gaming-vg27aq3a",
+    "brand": "Asus",
+    "model": "TUF Gaming VG27AQ3A",
+    "resolution": "2560x1440",
+    "hz": 180,
+    "inch": 27.0,
+    "panel": "IPS",
+    "price_usd": "189.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "samsung-odyssey-g60sd",
+    "brand": "Samsung",
+    "model": "Odyssey G60SD",
+    "resolution": "2560x1440",
+    "hz": 360,
+    "inch": 27.0,
+    "panel": "QD-OLED",
+    "price_usd": "846.27 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "samsung-odyssey-oled-g8",
+    "brand": "Samsung",
+    "model": "Odyssey OLED G8",
+    "resolution": "3840x2160",
+    "hz": 240,
+    "inch": 32.0,
+    "panel": "OLED",
+    "price_usd": "1192.95 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-tuf-gaming-vg279qm",
+    "brand": "Asus",
+    "model": "TUF Gaming VG279QM",
+    "resolution": "1920x1080",
+    "hz": 280,
+    "inch": 27.0,
+    "panel": "IPS",
+    "price_usd": "199.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "samsung-odyssey-g55c",
+    "brand": "Samsung",
+    "model": "Odyssey G55C",
+    "resolution": "2560x1440",
+    "hz": 165,
+    "inch": 32.0,
+    "panel": "VA",
+    "price_usd": "289.90 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "dell-alienware-aw3225qf",
+    "brand": "Dell",
+    "model": "Alienware AW3225QF",
+    "resolution": "3840x2160",
+    "hz": 240,
+    "inch": 31.6,
+    "panel": "QD-OLED",
+    "price_usd": "1199.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "samsung-odyssey-g9-g93sc",
+    "brand": "Samsung",
+    "model": "Odyssey G9 G93SC",
+    "resolution": "5120x1440",
+    "hz": 240,
+    "inch": 49.0,
+    "panel": "QD-OLED",
+    "price_usd": "1599.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-rog-swift-oled-pg27aqdm",
+    "brand": "Asus",
+    "model": "ROG Swift OLED PG27AQDM",
+    "resolution": "2560x1440",
+    "hz": 240,
+    "inch": 26.5,
+    "panel": "OLED",
+    "price_usd": "739.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-mag-27cq6f",
+    "brand": "MSI",
+    "model": "MAG 27CQ6F",
+    "resolution": "2560x1440",
+    "hz": 180,
+    "inch": 27.0,
+    "panel": "VA",
+    "price_usd": "197.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "aoc-agon-pro-ag276qzd2",
+    "brand": "AOC",
+    "model": "Agon PRO AG276QZD2",
+    "resolution": "2560x1440",
+    "hz": 240,
+    "inch": 26.7,
+    "panel": "QD-OLED",
+    "price_usd": "484.49 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-g272qpf-e2",
+    "brand": "MSI",
+    "model": "G272QPF E2",
+    "resolution": "2560x1440",
+    "hz": 180,
+    "inch": 27.0,
+    "panel": "IPS",
+    "price_usd": "209.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-rog-strix-xg27acs",
+    "brand": "Asus",
+    "model": "ROG Strix XG27ACS",
+    "resolution": "2560x1440",
+    "hz": 180,
+    "inch": 27.0,
+    "panel": "IPS",
+    "price_usd": "267.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "viewsonic-elite-xg321ug",
+    "brand": "ViewSonic",
+    "model": "ELITE XG321UG",
+    "resolution": "3840x2160",
+    "hz": 144,
+    "inch": 32.0,
+    "panel": "IPS",
+    "price_usd": "2499.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-g244pf-e2",
+    "brand": "MSI",
+    "model": "G244PF E2",
+    "resolution": "1920x1080",
+    "hz": 180,
+    "inch": 23.8,
+    "panel": "IPS",
+    "price_usd": "109.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gigabyte-m27q",
+    "brand": "Gigabyte",
+    "model": "M27Q",
+    "resolution": "2560x1440",
+    "hz": 170,
+    "inch": 27.0,
+    "panel": "IPS",
+    "price_usd": "299.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "samsung-c24f390",
+    "brand": "Samsung",
+    "model": "C24F390",
+    "resolution": "1920x1080",
+    "hz": 60,
+    "inch": 24.0,
+    "panel": "VA",
+    "price_usd": "69.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lg-ultragear-32gs95ue-b",
+    "brand": "LG",
+    "model": "UltraGear 32GS95UE-B",
+    "resolution": "3840x2160",
+    "hz": 240,
+    "inch": 31.5,
+    "panel": "OLED",
+    "price_usd": "999.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-rog-swift-oled-pg27ucdm",
+    "brand": "Asus",
+    "model": "ROG Swift OLED PG27UCDM",
+    "resolution": "3840x2160",
+    "hz": 240,
+    "inch": 26.5,
+    "panel": "QD-OLED",
+    "price_usd": "1149.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "dell-alienware-aw3423dwf",
+    "brand": "Dell",
+    "model": "Alienware AW3423DWF",
+    "resolution": "3440x1440",
+    "hz": 165,
+    "inch": 34.2,
+    "panel": "QD-OLED",
+    "price_usd": "899.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "benq-xl2586x",
+    "brand": "BenQ",
+    "model": "XL2586X+",
+    "resolution": "1920x1080",
+    "hz": 600,
+    "inch": 24.1,
+    "panel": "TN",
+    "price_usd": "999.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "dell-alienware-aw3425dw",
+    "brand": "Dell",
+    "model": "Alienware AW3425DW",
+    "resolution": "3440x1440",
+    "hz": 240,
+    "inch": 34.2,
+    "panel": "QD-OLED",
+    "price_usd": "799.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-mag-274qrfw",
+    "brand": "MSI",
+    "model": "MAG 274QRFW",
+    "resolution": "2560x1440",
+    "hz": 180,
+    "inch": 27.0,
+    "panel": "IPS",
+    "price_usd": "259.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-tuf-gaming-vg27aqml1a",
+    "brand": "Asus",
+    "model": "TUF Gaming VG27AQML1A",
+    "resolution": "2560x1440",
+    "hz": 260,
+    "inch": 27.0,
+    "panel": "IPS",
+    "price_usd": "279.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "acer-nitro-xv1-xv271u-m3bmiiprx",
+    "brand": "Acer",
+    "model": "Nitro XV1 XV271U M3bmiiprx",
+    "resolution": "2560x1440",
+    "hz": 180,
+    "inch": 27.0,
+    "panel": "IPS",
+    "price_usd": "199.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lg-ultragear-27gr75q-b",
+    "brand": "LG",
+    "model": "UltraGear 27GR75Q-B",
+    "resolution": "2560x1440",
+    "hz": 165,
+    "inch": 27.0,
+    "panel": "IPS",
+    "price_usd": "264.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asrock-phantom-gaming-oled-pgo27qfv",
+    "brand": "ASRock",
+    "model": "Phantom Gaming OLED PGO27QFV",
+    "resolution": "2560x1440",
+    "hz": 360,
+    "inch": 27.0,
+    "panel": "QD-OLED",
+    "price_usd": "549.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-rog-strix-oled-xg27acdng",
+    "brand": "Asus",
+    "model": "ROG Strix OLED XG27ACDNG",
+    "resolution": "2560x1440",
+    "hz": 360,
+    "inch": 26.5,
+    "panel": "QD-OLED",
+    "price_usd": "669.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "dell-alienware-aw2725df",
+    "brand": "Dell",
+    "model": "Alienware AW2725DF",
+    "resolution": "2560x1440",
+    "hz": 360,
+    "inch": 26.7,
+    "panel": "QD-OLED",
+    "price_usd": "607.12 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asrock-pg27qft1b",
+    "brand": "ASRock",
+    "model": "PG27QFT1B",
+    "resolution": "2560x1440",
+    "hz": 180,
+    "inch": 27.0,
+    "panel": "IPS",
+    "price_usd": "155.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "pixio-px257p",
+    "brand": "Pixio",
+    "model": "PX257P",
+    "resolution": "1920x1080",
+    "hz": 144,
+    "inch": 24.5,
+    "panel": "IPS",
+    "price_usd": "99.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-rog-strix-xg27aqdmg",
+    "brand": "Asus",
+    "model": "ROG Strix XG27AQDMG",
+    "resolution": "2560x1440",
+    "hz": 240,
+    "inch": 26.5,
+    "panel": "WOLED",
+    "price_usd": "679.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-mpg-271qrx-qd-oled",
+    "brand": "MSI",
+    "model": "MPG 271QRX QD-OLED",
+    "resolution": "2560x1440",
+    "hz": 360,
+    "inch": 27.0,
+    "panel": "QD-OLED",
+    "price_usd": "1016.40 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "samsung-odyssey-g4",
+    "brand": "Samsung",
+    "model": "Odyssey G4",
+    "resolution": "1920x1080",
+    "hz": 240,
+    "inch": 27.0,
+    "panel": "IPS",
+    "price_usd": "219.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-mpg-322urx-qd-oled",
+    "brand": "MSI",
+    "model": "MPG 322URX QD-OLED",
+    "resolution": "3840x2160",
+    "hz": 240,
+    "inch": 32.0,
+    "panel": "QD-OLED",
+    "price_usd": "1299.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lg-ultragear-34gs95qe-b",
+    "brand": "LG",
+    "model": "UltraGear 34GS95QE-B",
+    "resolution": "3440x1440",
+    "hz": 240,
+    "inch": 34.0,
+    "panel": "OLED",
+    "price_usd": "1149.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lg-ultragear-oled-45gx950a-b",
+    "brand": "LG",
+    "model": "UltraGear OLED 45GX950A-B",
+    "resolution": "5120x2160",
+    "hz": 165,
+    "inch": 44.5,
+    "panel": "OLED",
+    "price_usd": "1997.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lg-ultragear-27gr83q-b",
+    "brand": "LG",
+    "model": "UltraGear 27GR83Q-B",
+    "resolution": "2560x1440",
+    "hz": 240,
+    "inch": 27.0,
+    "panel": "IPS",
+    "price_usd": "349.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lg-ultragear-oled-27gx790a-b",
+    "brand": "LG",
+    "model": "UltraGear OLED 27GX790A-B",
+    "resolution": "2560x1440",
+    "hz": 480,
+    "inch": 27.0,
+    "panel": "OLED",
+    "price_usd": "937.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lg-27gl83a-b",
+    "brand": "LG",
+    "model": "27GL83A-B",
+    "resolution": "2560x1440",
+    "hz": 144,
+    "inch": 27.0,
+    "panel": "IPS",
+    "price_usd": "242.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  }
+]

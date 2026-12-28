@@ -1,0 +1,37 @@
+name: Weekly FX & Price Sync
+
+on:
+  schedule:
+    # Her Pazartesi saat 04:00 UTC (Türkiye saatiyle 07:00)
+    - cron: '0 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-prices:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Sync Weekly FX Rates & Regional Prices
+        env:
+          AFFILIATE_FEED_URL: ${{ secrets.AFFILIATE_FEED_URL }}
+          TR_TAX_FACTOR: '1.20'
+          EU_TAX_FACTOR: '1.15'
+        run: python scripts/sync_prices.py
+
+      - name: Commit Updated Prices & Manifest
+        run: |
+          git config --global user.name 'Techlyzer Data Bot'
+          git config --global user.email 'bot@techlyzer.app'
+          git add prices.json updates.json manifest.json
+          git diff --staged --quiet || (git commit -m "chore(data): weekly FX and price sync [skip ci]" && git push)
