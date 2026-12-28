@@ -59,7 +59,15 @@ def parse_price_value(raw):
         clean = clean.replace(".", "").replace(",", ".") if clean.index(".") < clean.index(",") else clean.replace(",", "")
     elif "," in clean:
         parts = clean.split(",")
-        clean = clean.replace(",", "") if len(parts) == 2 and len(parts[1]) == 3 else clean.replace(",", ".")
+        if len(parts) > 2 or (len(parts) == 2 and len(parts[1]) == 3):
+            clean = clean.replace(",", "")
+        else:
+            clean = clean.replace(",", ".")
+    elif "." in clean:
+        # TR binlik ayırıcı (örn. "14.950" -> 14950, "1.234.567" -> 1234567)
+        parts = clean.split(".")
+        if len(parts) > 2 or (len(parts) == 2 and len(parts[1]) == 3):
+            clean = clean.replace(".", "")
     try:
         val = float(clean)
         return val if val > 0 else 0.0
@@ -377,7 +385,7 @@ def main():
     }
 
     manifest["schema_version"] = 2
-    manifest["prices_version"] = now_iso[:10]
+    manifest["prices_version"] = now_iso
     manifest["prices_updated_at"] = now_iso
     manifest["fx"] = fx
     manifest["prices_url"] = f"{PUBLIC_BASE_URL}/prices.json"

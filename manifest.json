@@ -42,8 +42,8 @@
   },
   "prices_url": "https://raw.githubusercontent.com/frd058-dot/Tkprice/main/prices.json",
   "legacy_updates_url": "https://raw.githubusercontent.com/frd058-dot/Tkprice/main/updates.json",
-  "prices_version": "2026-12-28",
-  "prices_updated_at": "2026-12-28T22:18:07Z",
+  "prices_version": "2026-12-28T22:27:46Z",
+  "prices_updated_at": "2026-12-28T22:27:46Z",
   "fx": {
     "usd_try": 51.648,
     "usd_eur": 0.9366,

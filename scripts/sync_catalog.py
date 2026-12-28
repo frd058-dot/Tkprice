@@ -60,7 +60,14 @@ def parse_positive_float(val):
         clean = clean.replace(".", "").replace(",", ".") if clean.index(".") < clean.index(",") else clean.replace(",", "")
     elif "," in clean:
         parts = clean.split(",")
-        clean = clean.replace(",", "") if len(parts) == 2 and len(parts[1]) == 3 else clean.replace(",", ".")
+        if len(parts) > 2 or (len(parts) == 2 and len(parts[1]) == 3):
+            clean = clean.replace(",", "")
+        else:
+            clean = clean.replace(",", ".")
+    elif "." in clean:
+        parts = clean.split(".")
+        if len(parts) > 2 or (len(parts) == 2 and len(parts[1]) == 3):
+            clean = clean.replace(".", "")
     try:
         num = float(clean)
         return num if num > 0 else 0.0
