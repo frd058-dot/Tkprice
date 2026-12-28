@@ -25,8 +25,8 @@ jobs:
       - name: Sync Weekly FX Rates & Regional Prices
         env:
           AFFILIATE_FEED_URL: ${{ secrets.AFFILIATE_FEED_URL }}
-          TR_TAX_FACTOR: '1.20'
-          EU_TAX_FACTOR: '1.15'
+          TR_TAX_FACTOR: '1.25'
+          EU_TAX_FACTOR: '1.18'
         run: python scripts/sync_prices.py
 
       - name: Commit Updated Prices & Manifest

@@ -39,9 +39,9 @@ PUBLIC_BASE_URL = os.environ.get(
     "https://raw.githubusercontent.com/frd058-dot/Tkprice/main",
 ).rstrip("/")
 
-# TR tahmini fiyatında %20 KDV düzeltme katsayısı (istemezsen env ile TR_TAX_FACTOR=1.0 yap)
-TR_TAX_FACTOR = float(os.environ.get("TR_TAX_FACTOR", "1.20"))
-EU_TAX_FACTOR = float(os.environ.get("EU_TAX_FACTOR", "1.15"))
+# TR tahmini fiyatında %20 KDV + ~%5 dağıtım/perakende marjı (env ile TR_TAX_FACTOR=1.20 gibi özelleştirilebilir)
+TR_TAX_FACTOR = float(os.environ.get("TR_TAX_FACTOR", "1.25"))
+EU_TAX_FACTOR = float(os.environ.get("EU_TAX_FACTOR", "1.18"))
 
 
 def parse_price_value(raw):
@@ -326,9 +326,10 @@ def main():
             }
             estimated_count += 1
 
-        # TR
+        # TR: Önce canlı feed; yoksa eski/düşük kalmış katalog TL fiyatı yerine güncel USD*kur*vergi tabanını kullan
         prev_tr = prev_entry.get("tr") if isinstance(prev_entry.get("tr"), dict) else {}
         feed_tr_val = parse_price_value(feed_entry.get("tr_price") or feed_entry.get("price_tr"))
+        fx_tr_val = round(cat_usd * usd_try * TR_TAX_FACTOR) if (cat_usd > 0 and usd_try > 0) else 0
         if is_sane_price(feed_tr_val, parse_price_value(prev_tr.get("price"))):
             regions_out["tr"] = {
                 "price": round(feed_tr_val),
@@ -342,6 +343,15 @@ def main():
             feed_count += 1
         elif prev_tr.get("source") == "feed" and parse_price_value(prev_tr.get("price")) > 0:
             regions_out["tr"] = prev_tr
+        elif fx_tr_val > 0 and (cat_tr <= 0 or cat_tr < fx_tr_val * 0.95):
+            # Eski JSON'lardaki eski kur (33-42 TL) kaynaklı düşük fiyatları güncel kurla yenile
+            regions_out["tr"] = {
+                "price": fx_tr_val,
+                "currency": "TRY",
+                "source": "estimated_fx",
+                "updated_at": now_iso,
+            }
+            estimated_count += 1
         elif cat_tr > 0:
             regions_out["tr"] = {
                 "price": round(cat_tr),
@@ -349,14 +359,6 @@ def main():
                 "source": "catalog",
                 "updated_at": now_iso,
             }
-        elif cat_usd > 0 and usd_try > 0:
-            regions_out["tr"] = {
-                "price": round(cat_usd * usd_try * TR_TAX_FACTOR),
-                "currency": "TRY",
-                "source": "estimated_fx",
-                "updated_at": now_iso,
-            }
-            estimated_count += 1
 
         if not regions_out:
             continue
