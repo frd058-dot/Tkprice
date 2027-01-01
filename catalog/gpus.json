@@ -8493,5 +8493,445 @@
       "power_pins": ""
     },
     "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-geforce-gt-710-gt-710-2gd3-lp",
+    "brand": "MSI",
+    "model": "GeForce GT 710 GT 710 2GD3 LP",
+    "chipset": "GeForce GT 710",
+    "vram": "2 GB",
+    "price_usd": "59.95 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "length_mm": 146,
+      "slot_thickness": 2.0,
+      "pcie_version": "4.0",
+      "recommended_psu_watt": 550,
+      "tdp_w": 247,
+      "power_pins": ""
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "zotac-geforce-rtx-5060-ti-twin-edge-oc",
+    "brand": "Zotac",
+    "model": "GeForce RTX 5060 Ti Twin Edge OC",
+    "chipset": "GeForce RTX 5060 Ti",
+    "vram": "16 GB",
+    "price_usd": "479.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "length_mm": 220,
+      "slot_thickness": 2.0,
+      "pcie_version": "4.0",
+      "recommended_psu_watt": 550,
+      "tdp_w": 247,
+      "power_pins": ""
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-radeon-rx-9070-xt-tuf-gaming-oc",
+    "brand": "Asus",
+    "model": "Radeon RX 9070 XT TUF GAMING OC",
+    "chipset": "Radeon RX 9070 XT",
+    "vram": "16 GB",
+    "price_usd": "945.20 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "length_mm": 330,
+      "slot_thickness": 2.0,
+      "pcie_version": "4.0",
+      "recommended_psu_watt": 750,
+      "tdp_w": 337,
+      "power_pins": ""
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "onix-arc-b580-odyssey",
+    "brand": "ONIX",
+    "model": "Arc B580 ODYSSEY",
+    "chipset": "Arc B580",
+    "vram": "12 GB",
+    "price_usd": "259.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "length_mm": 260,
+      "slot_thickness": 2.0,
+      "pcie_version": "4.0",
+      "recommended_psu_watt": 550,
+      "tdp_w": 247,
+      "power_pins": ""
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-geforce-rtx-4060-ti-dual-evo-oc",
+    "brand": "Asus",
+    "model": "GeForce RTX 4060 Ti DUAL EVO OC",
+    "chipset": "GeForce RTX 4060 Ti",
+    "vram": "8 GB",
+    "price_usd": "439.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "length_mm": 227,
+      "slot_thickness": 2.0,
+      "pcie_version": "4.0",
+      "recommended_psu_watt": 550,
+      "tdp_w": 247,
+      "power_pins": ""
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lenovo-rtx-a5000-4x61d97085",
+    "brand": "Lenovo",
+    "model": "RTX A5000 4X61D97085",
+    "chipset": "RTX A5000",
+    "vram": "24 GB",
+    "price_usd": "7516.34 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "length_mm": 267,
+      "slot_thickness": 2.0,
+      "pcie_version": "4.0",
+      "recommended_psu_watt": 550,
+      "tdp_w": 247,
+      "power_pins": ""
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-geforce-gtx-1660-super-ventus-xs-oc",
+    "brand": "MSI",
+    "model": "GeForce GTX 1660 SUPER VENTUS XS OC",
+    "chipset": "GeForce GTX 1660 SUPER",
+    "vram": "6 GB",
+    "price_usd": "339.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "length_mm": 204,
+      "slot_thickness": 2.0,
+      "pcie_version": "4.0",
+      "recommended_psu_watt": 550,
+      "tdp_w": 247,
+      "power_pins": ""
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asrock-radeon-rx-9070-xt-taichi-oc",
+    "brand": "ASRock",
+    "model": "Radeon RX 9070 XT Taichi OC",
+    "chipset": "Radeon RX 9070 XT",
+    "vram": "16 GB",
+    "price_usd": "799.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "length_mm": 330,
+      "slot_thickness": 2.0,
+      "pcie_version": "4.0",
+      "recommended_psu_watt": 750,
+      "tdp_w": 337,
+      "power_pins": ""
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gigabyte-geforce-rtx-5090-aorus-xtreme-waterforce",
+    "brand": "Gigabyte",
+    "model": "GeForce RTX 5090 AORUS XTREME WATERFORCE",
+    "chipset": "GeForce RTX 5090",
+    "vram": "32 GB",
+    "price_usd": "3762.26 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "length_mm": 246,
+      "slot_thickness": 2.0,
+      "pcie_version": "4.0",
+      "recommended_psu_watt": 850,
+      "tdp_w": 382,
+      "power_pins": ""
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-geforce-rtx-5090-ventus-3x-oc",
+    "brand": "MSI",
+    "model": "GeForce RTX 5090 VENTUS 3X OC",
+    "chipset": "GeForce RTX 5090",
+    "vram": "32 GB",
+    "price_usd": "2699.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "length_mm": 325,
+      "slot_thickness": 2.0,
+      "pcie_version": "4.0",
+      "recommended_psu_watt": 850,
+      "tdp_w": 382,
+      "power_pins": ""
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "xfx-radeon-rx-7900-xt-rx-79tmbabf9",
+    "brand": "XFX",
+    "model": "Radeon RX 7900 XT RX-79TMBABF9",
+    "chipset": "Radeon RX 7900 XT",
+    "vram": "20 GB",
+    "price_usd": "700.26 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "length_mm": 276,
+      "slot_thickness": 2.0,
+      "pcie_version": "4.0",
+      "recommended_psu_watt": 650,
+      "tdp_w": 292,
+      "power_pins": ""
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gigabyte-geforce-rtx-5070-aero-oc",
+    "brand": "Gigabyte",
+    "model": "GeForce RTX 5070 AERO OC",
+    "chipset": "GeForce RTX 5070",
+    "vram": "12 GB",
+    "price_usd": "694.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "length_mm": 324,
+      "slot_thickness": 2.0,
+      "pcie_version": "4.0",
+      "recommended_psu_watt": 650,
+      "tdp_w": 292,
+      "power_pins": ""
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gigabyte-geforce-rtx-5060-eagle-oc-ice",
+    "brand": "Gigabyte",
+    "model": "GeForce RTX 5060 EAGLE OC ICE",
+    "chipset": "GeForce RTX 5060",
+    "vram": "8 GB",
+    "price_usd": "329.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "length_mm": 208,
+      "slot_thickness": 2.0,
+      "pcie_version": "4.0",
+      "recommended_psu_watt": 550,
+      "tdp_w": 247,
+      "power_pins": ""
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "evga-geforce-rtx-3080-10gb-ftw3-ultra-gaming",
+    "brand": "EVGA",
+    "model": "GeForce RTX 3080 10GB FTW3 ULTRA GAMING",
+    "chipset": "GeForce RTX 3080 10GB",
+    "vram": "10 GB",
+    "price_usd": "899.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "length_mm": 300,
+      "slot_thickness": 2.0,
+      "pcie_version": "4.0",
+      "recommended_psu_watt": 550,
+      "tdp_w": 247,
+      "power_pins": ""
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "xfx-radeon-rx-7700-xt-speedster-qick-319-black",
+    "brand": "XFX",
+    "model": "Radeon RX 7700 XT Speedster QICK 319 BLACK",
+    "chipset": "Radeon RX 7700 XT",
+    "vram": "12 GB",
+    "price_usd": "569.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "length_mm": 335,
+      "slot_thickness": 2.0,
+      "pcie_version": "4.0",
+      "recommended_psu_watt": 550,
+      "tdp_w": 247,
+      "power_pins": ""
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gigabyte-geforce-rtx-4060-gaming-oc",
+    "brand": "Gigabyte",
+    "model": "GeForce RTX 4060 GAMING OC",
+    "chipset": "GeForce RTX 4060",
+    "vram": "8 GB",
+    "price_usd": "439.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "length_mm": 281,
+      "slot_thickness": 2.0,
+      "pcie_version": "4.0",
+      "recommended_psu_watt": 550,
+      "tdp_w": 247,
+      "power_pins": ""
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "pny-geforce-rtx-5080-vcg508016tfxpb1",
+    "brand": "PNY",
+    "model": "GeForce RTX 5080 VCG508016TFXPB1",
+    "chipset": "GeForce RTX 5080",
+    "vram": "16 GB",
+    "price_usd": "1349.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "length_mm": 329,
+      "slot_thickness": 2.0,
+      "pcie_version": "4.0",
+      "recommended_psu_watt": 750,
+      "tdp_w": 337,
+      "power_pins": ""
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "powercolor-radeon-rx-9070-xt-red-devil-oc",
+    "brand": "PowerColor",
+    "model": "Radeon RX 9070 XT Red Devil OC",
+    "chipset": "Radeon RX 9070 XT",
+    "vram": "16 GB",
+    "price_usd": "819.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "length_mm": 340,
+      "slot_thickness": 2.0,
+      "pcie_version": "4.0",
+      "recommended_psu_watt": 750,
+      "tdp_w": 337,
+      "power_pins": ""
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gigabyte-radeon-rx-9060-xt-gaming",
+    "brand": "Gigabyte",
+    "model": "Radeon RX 9060 XT GAMING",
+    "chipset": "Radeon RX 9060 XT",
+    "vram": "16 GB",
+    "price_usd": "349.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "length_mm": 281,
+      "slot_thickness": 2.0,
+      "pcie_version": "4.0",
+      "recommended_psu_watt": 550,
+      "tdp_w": 247,
+      "power_pins": ""
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-geforce-rtx-5070-shadow-3x-oc",
+    "brand": "MSI",
+    "model": "GeForce RTX 5070 SHADOW 3X OC",
+    "chipset": "GeForce RTX 5070",
+    "vram": "12 GB",
+    "price_usd": "599.44 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "length_mm": 303,
+      "slot_thickness": 2.0,
+      "pcie_version": "4.0",
+      "recommended_psu_watt": 650,
+      "tdp_w": 292,
+      "power_pins": ""
+    },
+    "source": "pc-part-dataset"
   }
 ]

@@ -1660,5 +1660,325 @@
       "TR"
     ],
     "source": "pc-part-dataset"
+  },
+  {
+    "id": "philips-evnia-34m2c6500",
+    "brand": "Philips",
+    "model": "Evnia 34M2C6500",
+    "resolution": "3440x1440",
+    "hz": 175,
+    "inch": 34.0,
+    "panel": "QD-OLED",
+    "price_usd": "603.89 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "dell-g2725d",
+    "brand": "Dell",
+    "model": "G2725D",
+    "resolution": "2560x1440",
+    "hz": 180,
+    "inch": 27.0,
+    "panel": "IPS",
+    "price_usd": "199.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-va24ehf",
+    "brand": "Asus",
+    "model": "VA24EHF",
+    "resolution": "1920x1080",
+    "hz": 100,
+    "inch": 23.8,
+    "panel": "IPS",
+    "price_usd": "109.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-rog-strix-xg27aqmr",
+    "brand": "Asus",
+    "model": "ROG Strix XG27AQMR",
+    "resolution": "2560x1440",
+    "hz": 300,
+    "inch": 27.0,
+    "panel": "IPS",
+    "price_usd": "449.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "dell-alienware-aw2724dm",
+    "brand": "Dell",
+    "model": "Alienware AW2724DM",
+    "resolution": "2560x1440",
+    "hz": 165,
+    "inch": 27.0,
+    "panel": "IPS",
+    "price_usd": "231.97 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-proart-display-pa32dc",
+    "brand": "Asus",
+    "model": "ProArt Display PA32DC",
+    "resolution": "3840x2160",
+    "hz": 60,
+    "inch": 31.5,
+    "panel": "OLED",
+    "price_usd": "3199.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-mag-256f",
+    "brand": "MSI",
+    "model": "MAG 256F",
+    "resolution": "1920x1080",
+    "hz": 180,
+    "inch": 24.5,
+    "panel": "IPS",
+    "price_usd": "119.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-g2422c",
+    "brand": "MSI",
+    "model": "G2422C",
+    "resolution": "1920x1080",
+    "hz": 180,
+    "inch": 24.0,
+    "panel": "VA",
+    "price_usd": "169.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gigabyte-aorus-fo27q2",
+    "brand": "Gigabyte",
+    "model": "AORUS FO27Q2",
+    "resolution": "2560x1440",
+    "hz": 240,
+    "inch": 27.0,
+    "panel": "QD-OLED",
+    "price_usd": "599.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "samsung-odyssey-oled-g8-g81sf",
+    "brand": "Samsung",
+    "model": "Odyssey OLED G8 G81SF",
+    "resolution": "3840x2160",
+    "hz": 240,
+    "inch": 27.0,
+    "panel": "QD-OLED",
+    "price_usd": "1299.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asrock-phantom-gaming-pg25fft",
+    "brand": "ASRock",
+    "model": "Phantom Gaming PG25FFT",
+    "resolution": "1920x1080",
+    "hz": 180,
+    "inch": 24.5,
+    "panel": "IPS",
+    "price_usd": "104.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-tuf-gaming-vg259qm",
+    "brand": "Asus",
+    "model": "TUF GAMING VG259QM",
+    "resolution": "1920x1080",
+    "hz": 280,
+    "inch": 24.5,
+    "panel": "IPS",
+    "price_usd": "229.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "dell-alienware-aw2725dm",
+    "brand": "Dell",
+    "model": "Alienware AW2725DM",
+    "resolution": "2560x1440",
+    "hz": 180,
+    "inch": 27.0,
+    "panel": "IPS",
+    "price_usd": "224.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asrock-pg27fft1b",
+    "brand": "ASRock",
+    "model": "PG27FFT1B",
+    "resolution": "1920x1080",
+    "hz": 180,
+    "inch": 27.0,
+    "panel": "IPS",
+    "price_usd": "108.76 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "acer-vg272u-w2",
+    "brand": "Acer",
+    "model": "VG272U W2",
+    "resolution": "2560x1440",
+    "hz": 240,
+    "inch": 27.0,
+    "panel": "IPS",
+    "price_usd": "229.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gigabyte-mo34wqc2",
+    "brand": "Gigabyte",
+    "model": "MO34WQC2",
+    "resolution": "3440x1440",
+    "hz": 240,
+    "inch": 34.0,
+    "panel": "QD-OLED",
+    "price_usd": "679.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-mpg-321curx-qd-oled",
+    "brand": "MSI",
+    "model": "MPG 321CURX QD-OLED",
+    "resolution": "3840x2160",
+    "hz": 240,
+    "inch": 31.5,
+    "panel": "QD-OLED",
+    "price_usd": "1047.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asrock-pg27fft1a",
+    "brand": "ASRock",
+    "model": "PG27FFT1A",
+    "resolution": "1920x1080",
+    "hz": 180,
+    "inch": 27.0,
+    "panel": "IPS",
+    "price_usd": "112.77 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-tuf-gaming-vg279qm1a",
+    "brand": "Asus",
+    "model": "TUF Gaming VG279QM1A",
+    "resolution": "1920x1080",
+    "hz": 280,
+    "inch": 27.0,
+    "panel": "IPS",
+    "price_usd": "229.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lg-ultragear-32gr93u-b",
+    "brand": "LG",
+    "model": "UltraGear 32GR93U-B",
+    "resolution": "3840x2160",
+    "hz": 144,
+    "inch": 32.0,
+    "panel": "IPS",
+    "price_usd": "588.00 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
   }
 ]

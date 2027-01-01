@@ -6327,5 +6327,405 @@
       "kit_type": "Dual Channel"
     },
     "source": "pc-part-dataset"
+  },
+  {
+    "id": "kingston-fury-beast-128-gb",
+    "model": "Kingston FURY Beast 128 GB",
+    "capacity": "128 GB (4x32)",
+    "price_usd": "402.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "type": "DDR5",
+      "speed_mts": 5600,
+      "latency_cl": 40
+    },
+    "performance": {
+      "kit_type": "Quad Channel"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-vengeance-48-gb",
+    "model": "Corsair Vengeance 48 GB",
+    "capacity": "48 GB (2x24)",
+    "price_usd": "179.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "type": "DDR5",
+      "speed_mts": 6000,
+      "latency_cl": 30
+    },
+    "performance": {
+      "kit_type": "Dual Channel"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "g-skill-trident-z5-royal-neo-rgb-96-gb",
+    "model": "G.Skill Trident Z5 Royal Neo RGB 96 GB",
+    "capacity": "96 GB (2x48)",
+    "price_usd": "449.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "type": "DDR5",
+      "speed_mts": 6000,
+      "latency_cl": 28
+    },
+    "performance": {
+      "kit_type": "Dual Channel"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "g-skill-ripjaws-s5-96-gb",
+    "model": "G.Skill Ripjaws S5 96 GB",
+    "capacity": "96 GB (2x48)",
+    "price_usd": "284.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "type": "DDR5",
+      "speed_mts": 6400,
+      "latency_cl": 32
+    },
+    "performance": {
+      "kit_type": "Dual Channel"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "silicon-power-sp016gblfu320b22-16-gb",
+    "model": "Silicon Power SP016GBLFU320B22 16 GB",
+    "capacity": "16 GB (2x8)",
+    "price_usd": "39.97 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "type": "DDR4",
+      "speed_mts": 3200,
+      "latency_cl": 22
+    },
+    "performance": {
+      "kit_type": "Dual Channel"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "g-skill-aegis-32-gb",
+    "model": "G.Skill Aegis 32 GB",
+    "capacity": "32 GB (2x16)",
+    "price_usd": "69.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "type": "DDR4",
+      "speed_mts": 3200,
+      "latency_cl": 16
+    },
+    "performance": {
+      "kit_type": "Dual Channel"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "lexar-thor-oc-32-gb",
+    "model": "Lexar THOR OC 32 GB",
+    "capacity": "32 GB (2x16)",
+    "price_usd": "104.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "type": "DDR5",
+      "speed_mts": 6000,
+      "latency_cl": 32
+    },
+    "performance": {
+      "kit_type": "Dual Channel"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "silicon-power-xpower-zenith-rgb-gaming-64-gb",
+    "model": "Silicon Power XPOWER Zenith RGB Gaming 64 GB",
+    "capacity": "64 GB (2x32)",
+    "price_usd": "169.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "type": "DDR5",
+      "speed_mts": 6000,
+      "latency_cl": 30
+    },
+    "performance": {
+      "kit_type": "Dual Channel"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "teamgroup-t-create-expert-64-gb",
+    "model": "TEAMGROUP T-Create Expert 64 GB",
+    "capacity": "64 GB (2x32)",
+    "price_usd": "176.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "type": "DDR5",
+      "speed_mts": 6000,
+      "latency_cl": 34
+    },
+    "performance": {
+      "kit_type": "Dual Channel"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "kingston-kcp424ns6-4-4-gb",
+    "model": "Kingston KCP424NS6/4 4 GB",
+    "capacity": "4 GB",
+    "price_usd": "9.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "type": "DDR4",
+      "speed_mts": 2400,
+      "latency_cl": 17
+    },
+    "performance": {
+      "kit_type": "Single Channel"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "g-skill-trident-z5-royal-48-gb",
+    "model": "G.Skill Trident Z5 Royal 48 GB",
+    "capacity": "48 GB (2x24)",
+    "price_usd": "279.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "type": "DDR5",
+      "speed_mts": 8400,
+      "latency_cl": 40
+    },
+    "performance": {
+      "kit_type": "Dual Channel"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "kingston-fury-beast-rgb-128-gb",
+    "model": "Kingston FURY Beast RGB 128 GB",
+    "capacity": "128 GB (4x32)",
+    "price_usd": "399.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "type": "DDR5",
+      "speed_mts": 5200,
+      "latency_cl": 40
+    },
+    "performance": {
+      "kit_type": "Quad Channel"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "teamgroup-elite-32-gb",
+    "model": "TEAMGROUP Elite 32 GB",
+    "capacity": "32 GB (2x16)",
+    "price_usd": "78.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "type": "DDR4",
+      "speed_mts": 3200,
+      "latency_cl": 22
+    },
+    "performance": {
+      "kit_type": "Dual Channel"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "adata-xpg-spectrix-d35g-rgb-16-gb",
+    "model": "ADATA XPG SPECTRIX D35G RGB 16 GB",
+    "capacity": "16 GB (2x8)",
+    "price_usd": "54.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "type": "DDR4",
+      "speed_mts": 3200,
+      "latency_cl": 16
+    },
+    "performance": {
+      "kit_type": "Dual Channel"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "g-skill-trident-z-rgb-64-gb",
+    "model": "G.Skill Trident Z RGB 64 GB",
+    "capacity": "64 GB (2x32)",
+    "price_usd": "149.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "type": "DDR4",
+      "speed_mts": 3600,
+      "latency_cl": 18
+    },
+    "performance": {
+      "kit_type": "Dual Channel"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "crucial-ct51264ba160b-4-gb",
+    "model": "Crucial CT51264BA160B 4 GB",
+    "capacity": "4 GB",
+    "price_usd": "10.29 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "type": "DDR3",
+      "speed_mts": 1600,
+      "latency_cl": 11
+    },
+    "performance": {
+      "kit_type": "Single Channel"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "silicon-power-xpower-turbine-32-gb",
+    "model": "Silicon Power XPOWER Turbine 32 GB",
+    "capacity": "32 GB (2x16)",
+    "price_usd": "60.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "type": "DDR4",
+      "speed_mts": 3200,
+      "latency_cl": 16
+    },
+    "performance": {
+      "kit_type": "Dual Channel"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "g-skill-flare-x5-96-gb",
+    "model": "G.Skill Flare X5 96 GB",
+    "capacity": "96 GB (2x48)",
+    "price_usd": "184.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "type": "DDR5",
+      "speed_mts": 5200,
+      "latency_cl": 40
+    },
+    "performance": {
+      "kit_type": "Dual Channel"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "klevv-bolt-v-32-gb",
+    "model": "Klevv BOLT V 32 GB",
+    "capacity": "32 GB (2x16)",
+    "price_usd": "93.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "type": "DDR5",
+      "speed_mts": 6000,
+      "latency_cl": 30
+    },
+    "performance": {
+      "kit_type": "Dual Channel"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "g-skill-ripjaws-m5-neo-rgb-32-gb",
+    "model": "G.Skill Ripjaws M5 Neo RGB 32 GB",
+    "capacity": "32 GB (2x16)",
+    "price_usd": "94.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "type": "DDR5",
+      "speed_mts": 6000,
+      "latency_cl": 36
+    },
+    "performance": {
+      "kit_type": "Dual Channel"
+    },
+    "source": "pc-part-dataset"
   }
 ]

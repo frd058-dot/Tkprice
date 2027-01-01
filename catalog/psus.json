@@ -2950,5 +2950,325 @@
       "TR"
     ],
     "source": "pc-part-dataset"
+  },
+  {
+    "id": "cooler-master-v-sfx-platinum",
+    "brand": "Cooler Master",
+    "model": "V SFX Platinum",
+    "watt": 1100,
+    "efficiency": "80+ Platinum",
+    "modular": "Full-Modular",
+    "type": "SFX",
+    "price_usd": "207.49 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "segotep-gm",
+    "brand": "Segotep",
+    "model": "GM",
+    "watt": 850,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "94.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "silverstone-sfx",
+    "brand": "Silverstone",
+    "model": "SFX",
+    "watt": 500,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "SFX",
+    "price_usd": "127.25 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "coolmax-v-400",
+    "brand": "CoolMax",
+    "model": "V-400",
+    "watt": 400,
+    "efficiency": "80+ Bronze",
+    "modular": "Non-Modular",
+    "type": "ATX",
+    "price_usd": "24.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gigabyte-aorus-elite-p850",
+    "brand": "Gigabyte",
+    "model": "AORUS ELITE P850",
+    "watt": 850,
+    "efficiency": "80+ Platinum",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "164.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "asus-prime-ap-850g",
+    "brand": "Asus",
+    "model": "Prime AP-850G",
+    "watt": 850,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "139.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-mpg-a1000gs-pcie5",
+    "brand": "MSI",
+    "model": "MPG A1000GS PCIE5",
+    "watt": 1000,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "149.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "evga-supernova-750-gt",
+    "brand": "EVGA",
+    "model": "SuperNOVA 750 GT",
+    "watt": 750,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "115.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "msi-mag-a1250gl-pcie5",
+    "brand": "MSI",
+    "model": "MAG A1250GL PCIE5",
+    "watt": 1250,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "209.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gigabyte-ud-gm-pg5",
+    "brand": "Gigabyte",
+    "model": "UD-GM PG5",
+    "watt": 750,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "146.72 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "seasonic-vertex-gx-1000",
+    "brand": "SeaSonic",
+    "model": "VERTEX GX-1000",
+    "watt": 1000,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "199.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-rm650-2019",
+    "brand": "Corsair",
+    "model": "RM650 (2019)",
+    "watt": 650,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "229.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "coolmax-i-500",
+    "brand": "CoolMax",
+    "model": "I-500",
+    "watt": 500,
+    "efficiency": "80+ Bronze",
+    "modular": "Non-Modular",
+    "type": "ATX",
+    "price_usd": "26.14 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "seasonic-core-gx-atx-3-2024",
+    "brand": "SeaSonic",
+    "model": "CORE GX ATX 3 (2024)",
+    "watt": 650,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "99.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "seasonic-vertex-px-1200",
+    "brand": "SeaSonic",
+    "model": "VERTEX PX-1200",
+    "watt": 1200,
+    "efficiency": "80+ Platinum",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "319.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "thermaltake-toughpower-gf-a3-tt-premium-edition",
+    "brand": "Thermaltake",
+    "model": "Toughpower GF A3 - TT Premium Edition",
+    "watt": 1050,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "136.72 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "evga-700-br",
+    "brand": "EVGA",
+    "model": "700 BR",
+    "watt": 700,
+    "efficiency": "80+ Bronze",
+    "modular": "Non-Modular",
+    "type": "ATX",
+    "price_usd": "94.46 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "be-quiet-sfx-l-power",
+    "brand": "be quiet!",
+    "model": "SFX L Power",
+    "watt": 500,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "SFX",
+    "price_usd": "142.05 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "be-quiet-pure-power-13-m",
+    "brand": "be quiet!",
+    "model": "Pure Power 13 M",
+    "watt": 850,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "134.90 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "rosewill-cmg850",
+    "brand": "Rosewill",
+    "model": "CMG850",
+    "watt": 850,
+    "efficiency": "80+ Gold",
+    "modular": "Full-Modular",
+    "type": "ATX",
+    "price_usd": "79.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "source": "pc-part-dataset"
   }
 ]

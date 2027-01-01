@@ -2968,5 +2968,365 @@
       "protocol": "NVMe"
     },
     "source": "pc-part-dataset"
+  },
+  {
+    "id": "samsung-960-evo",
+    "brand": "Samsung",
+    "model": "960 Evo",
+    "capacity": "250 GB",
+    "price_usd": "87.95 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "form_factor": "M.2-2280",
+      "interface": "M.2 PCIe 3.0 X4",
+      "protocol": "NVMe"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-mp600-pro-lpx",
+    "brand": "Corsair",
+    "model": "MP600 PRO LPX",
+    "capacity": "2 TB",
+    "price_usd": "159.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "form_factor": "M.2-2280",
+      "interface": "M.2 PCIe 4.0 X4",
+      "protocol": "NVMe"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "sk-hynix-platinum-p51",
+    "brand": "SK",
+    "model": "Hynix Platinum P51",
+    "capacity": "2 TB",
+    "price_usd": "269.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "form_factor": "M.2-2280",
+      "interface": "M.2 PCIe 5.0 X4",
+      "protocol": "NVMe"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "sandisk-ssd-plus",
+    "brand": "SanDisk",
+    "model": "SSD PLUS",
+    "capacity": "1 TB",
+    "price_usd": "62.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "form_factor": "M.2-2280",
+      "interface": "M.2 PCIe 3.0 X4",
+      "protocol": "NVMe"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "corsair-mp700-pro-se-with-air-cooler",
+    "brand": "Corsair",
+    "model": "MP700 PRO SE with Air Cooler",
+    "capacity": "4 TB",
+    "price_usd": "559.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "form_factor": "M.2-2280",
+      "interface": "M.2 PCIe 5.0 X4",
+      "protocol": "NVMe"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "teamgroup-cardea-a440",
+    "brand": "TEAMGROUP",
+    "model": "Cardea A440",
+    "capacity": "2 TB",
+    "price_usd": "128.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "form_factor": "M.2-2280",
+      "interface": "M.2 PCIe 4.0 X4",
+      "protocol": "NVMe"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "samsung-970-pro",
+    "brand": "Samsung",
+    "model": "970 Pro",
+    "capacity": "512 GB",
+    "price_usd": "239.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "form_factor": "M.2-2280",
+      "interface": "M.2 PCIe 3.0 X4",
+      "protocol": "NVMe"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "fanxiang-s500-pro",
+    "brand": "FanXiang",
+    "model": "S500 Pro",
+    "capacity": "512 GB",
+    "price_usd": "39.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "form_factor": "M.2-2280",
+      "interface": "M.2 PCIe 3.0 X4",
+      "protocol": "NVMe"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "gigabyte-aorus-gen5-14000",
+    "brand": "Gigabyte",
+    "model": "AORUS Gen5 14000",
+    "capacity": "2 TB",
+    "price_usd": "360.54 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "form_factor": "M.2-2280",
+      "interface": "M.2 PCIe 5.0 X4",
+      "protocol": "NVMe"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "western-digital-black-sn850",
+    "brand": "Western Digital",
+    "model": "Black SN850",
+    "capacity": "1 TB",
+    "price_usd": "119.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "form_factor": "M.2-2280",
+      "interface": "M.2 PCIe 4.0 X4",
+      "protocol": "NVMe"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "kingspec-xf",
+    "brand": "KingSpec",
+    "model": "XF",
+    "capacity": "2 TB",
+    "price_usd": "92.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "form_factor": "M.2-2280",
+      "interface": "M.2 PCIe 4.0 X4",
+      "protocol": "NVMe"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "inland-qn450",
+    "brand": "Inland",
+    "model": "QN450",
+    "capacity": "1 TB",
+    "price_usd": "64.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "form_factor": "M.2-2280",
+      "interface": "M.2 PCIe 4.0 X4",
+      "protocol": "NVMe"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "teamgroup-t-force-gc-pro",
+    "brand": "TEAMGROUP",
+    "model": "T-Force GC PRO",
+    "capacity": "2 TB",
+    "price_usd": "199.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "form_factor": "M.2-2280",
+      "interface": "M.2 PCIe 5.0 X4",
+      "protocol": "NVMe"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "adata-legend-900",
+    "brand": "ADATA",
+    "model": "LEGEND 900",
+    "capacity": "1 TB",
+    "price_usd": "79.98 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "form_factor": "M.2-2280",
+      "interface": "M.2 PCIe 4.0 X4",
+      "protocol": "NVMe"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "adata-mars-980-blade",
+    "brand": "ADATA",
+    "model": "MARS 980 BLADE",
+    "capacity": "4 TB",
+    "price_usd": "334.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "form_factor": "M.2-2280",
+      "interface": "M.2 PCIe 5.0 X4",
+      "protocol": "NVMe"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "crucial-t700-w-heatsink",
+    "brand": "Crucial",
+    "model": "T700 W/Heatsink",
+    "capacity": "4 TB",
+    "price_usd": "379.95 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "form_factor": "M.2-2280",
+      "interface": "M.2 PCIe 5.0 X4",
+      "protocol": "NVMe"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "verbatim-vi5000",
+    "brand": "Verbatim",
+    "model": "Vi5000",
+    "capacity": "2 TB",
+    "price_usd": "127.59 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "form_factor": "M.2-2280",
+      "interface": "M.2 PCIe 4.0 X4",
+      "protocol": "NVMe"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "crucial-t710",
+    "brand": "Crucial",
+    "model": "T710",
+    "capacity": "4 TB",
+    "price_usd": "429.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "form_factor": "M.2-2280",
+      "interface": "M.2 PCIe 5.0 X4",
+      "protocol": "NVMe"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "intel-670p",
+    "brand": "Intel",
+    "model": "670p",
+    "capacity": "1 TB",
+    "price_usd": "91.90 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "form_factor": "M.2-2280",
+      "interface": "M.2 PCIe 3.0 X4",
+      "protocol": "NVMe"
+    },
+    "source": "pc-part-dataset"
+  },
+  {
+    "id": "sabrent-rocket-4",
+    "brand": "Sabrent",
+    "model": "Rocket 4",
+    "capacity": "1 TB",
+    "price_usd": "99.99 $",
+    "regions": [
+      "USA",
+      "EU",
+      "TR"
+    ],
+    "specs": {
+      "form_factor": "M.2-2280",
+      "interface": "M.2 PCIe 4.0 X4",
+      "protocol": "NVMe"
+    },
+    "source": "pc-part-dataset"
   }
 ]
